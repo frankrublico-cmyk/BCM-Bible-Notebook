@@ -902,9 +902,10 @@ function goRead(r){stopFx();$('#mDev').classList.remove('show');$('#mDevM').clas
 function openDev(){
   const p=today(),s=st();
   $('#dvD').textContent=p.label;
-  $('#dvL').innerHTML=rows(p).map(([t,r],i)=>`<div class="dvR${s.r[i]?' ok':''}"><span><small>${t}</small><b>${esc(nm(r))}</b></span><button class="${s.r[i]?'':'pri'}" data-i="${i}">${s.r[i]?'Basaha usab':'Basaha ▸'}</button></div>`).join('');
+  const dn=rows(p).filter((x,i)=>s.r[i]).map(x=>esc(nm(x[1])));
+  $('#dvL').innerHTML=rows(p).map(([t,r],i)=>s.r[i]?'':`<div class="dvR"><span><small>${t}</small><b>${esc(nm(r))}</b></span><button class="pri" data-i="${i}">Basaha ▸</button></div>`).join('')+(dn.length?`<div class="dvR ok" style="justify-content:center"><span><small>Nahuman na karon</small><b>${dn.join(', ')}</b></span></div>`:'');
   $$('#dvL button').forEach(b=>b.onclick=()=>goRead(rows(p)[+b.dataset.i][1]));
-  $('#dvP').textContent=cnt()==3?'🎉 Nahuman na nimo ang tulo ka basahon karong adlawa. Salamat sa Ginoo!':'Nahuman: '+cnt()+' sa 3. Human nimo sa matag kapitulo, pislita ang "Nahuman na nako" sa ubos.';
+  $('#dvP').textContent=cnt()==3?'🎉 Nahuman na nimo ang tulo ka basahon karong adlawa ug na-✓ na ang imong adlaw sa simana. Ayaw kalimot sa pag-ampo! 🙏':'Nahuman: '+cnt()+' sa 3. Human nimo sa matag kapitulo, pislita ang "Nahuman na nako" sa ubos.';
   renderWk();
   $('#mDev').classList.add('show');
 }
@@ -985,7 +986,7 @@ const MAN=[
 const rnd=(L,k)=>{let i;do{i=Math.floor(Math.random()*L.length)}while(i===S[k]&&L.length>1);S[k]=i;save();return L[i]};
 function showWeekWin(ws){
   const M=$('#mDevM'),w=rnd(WKWIN,'wkLast');stopFx();M.classList.remove('sad');M.classList.add('win');
-  $('#dmT').textContent=w.t;$('#dmB').innerHTML=w.b;
+  $('#dmT').textContent=w.t;$('#dmB').innerHTML=w.b+'<br><br>🙏 <b>Nahuman nimo ang pagbasa karon. Apan sa dili pa ka mopadayon, ayaw kalimot sa pag-ampo alang sa pagtapos.</b>';
   $('#dmL').innerHTML='<div class="wk">'+wkHtml(DL(),ws,ws+6,1)+'</div><p>'+w.p+'</p>';
   $('#dmX').textContent='Amen 🙏';M.classList.add('show');runFx('epic');
 }
@@ -1057,7 +1058,9 @@ function showMsg(i){
   if(!left.length){
     const w=winPick();
     $('#dmT').textContent=w.t;
-    $('#dmB').innerHTML=w.b+'<br><br>Nahuman nimo: <b>'+R.map(x=>esc(nm(x[1]))).join(', ')+'</b>.<br><br>'+w.p;
+    const tn=today().n;
+    $('#dmB').innerHTML=w.b+'<br><br>Nahuman nimo ang pagbasa karon: <b>'+R.map(x=>esc(nm(x[1]))).join(', ')+'</b>.<br><br>🙏 <b>Apan sa dili pa ka mopadayon, ayaw kalimot sa pag-ampo alang sa pagtapos</b> sa imong devotion.<br><br>'+w.p;
+    L.innerHTML='<div class="wk">'+wkHtml(DL(),wsOf(tn),tn,1)+'</div><p>✅ Awtomatiko nang na-✓ ang adlaw karon sa imong devotion karong simana.</p>';
     $('#dmX').textContent='Amen 🙏';
     win=w;
   }else{
