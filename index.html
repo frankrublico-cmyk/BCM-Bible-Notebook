@@ -159,6 +159,28 @@ nav button.dvB.dn::after{content:" ✓";color:#3cb371}
 #mDev .dvR>span{flex:1}
 #mDev .dvR small{display:block;opacity:.7;font-size:.78em}
 #mDev .dvR b{font-size:1.1em}
+/* Weekly devotion tracker */
+.wkBox{text-align:left;padding:10px 12px;border-radius:12px;border:1px solid var(--bd);background:var(--card);display:grid;gap:8px}
+.wkBox.man{border-color:rgba(60,140,200,.45)}
+.wkH{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}.wkH span{font-size:.8em;color:var(--ac);font-weight:700}
+.wk{display:flex;gap:0}
+.wk i{position:relative;flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;font-style:normal}
+.wk i em{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:16px;border:2px dashed var(--bd);color:var(--mu)}
+.wk i small{font-size:.7em;color:var(--mu)}
+.wk i.ok em{background:#2f9e63;border:2px solid #2f9e63;color:#fff;box-shadow:0 0 10px rgba(60,179,113,.55)}
+.wk i.ms em{background:rgba(214,60,60,.14);border:2px solid #d63c3c;color:#d63c3c}
+.wk i.td em{border:2px solid var(--ac);color:var(--ac);animation:wkP 1.6s ease-in-out infinite}
+.wk i.ok+i.ok::before{content:"";position:absolute;top:16px;left:calc(-50% + 17px);width:calc(100% - 34px);height:3px;border-radius:2px;background:#2f9e63;box-shadow:0 0 6px rgba(60,179,113,.7)}
+@keyframes wkP{50%{box-shadow:0 0 0 6px rgba(180,87,31,.2)}}
+#mnB:disabled{opacity:.75}
+#mDevM .wk i small{color:#e9d9b0}
+#mDevM .wk i em{color:#e9d9b0;border-color:rgba(255,255,255,.35)}
+#mDevM .wk i.ok em{color:#fff;border-color:#2f9e63}
+#mDevM .wk i.ms em{color:#ff8a8a;border-color:#ff6b6b}
+#mDevM .wk i.td em{color:#ffd76a;border-color:#ffd76a}
+#mDevM.sad>div{background:radial-gradient(circle at 50% 0,#27355e 0,#0e1424 75%);color:#dbe7ff;border:1px solid #6c8cff;box-shadow:0 0 26px rgba(108,140,255,.45);animation:dvUp .7s ease-out both}
+#mDevM.sad h3{color:#bcd0ff}
+@media (prefers-reduced-motion:reduce){.wk i.td em{animation:none}}
 #qk{display:none}@media(max-width:900px),(pointer:coarse){#qk{display:flex}#ed>.tb#qk{position:sticky;top:0;z-index:3;flex-wrap:nowrap;overflow-x:auto}#qk>*{flex:0 0 auto}}
 </style></head><body class="bg0">
 <header><svg width="32" height="32" viewBox="0 0 100 100" aria-label="Logo"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34246e"/><stop offset="1" stop-color="#be5a23"/></linearGradient></defs><rect width="100" height="100" rx="22" fill="url(#lg)"/><path d="M50 77 14 67V42l36 10zM50 77l36-10V42L50 52z" fill="#fff6e0"/><path d="M50 52v25" stroke="#be8c50" stroke-width="1.5"/><rect x="46" y="13" width="8" height="38" rx="2" fill="#ffd670"/><rect x="37" y="21" width="26" height="8" rx="2" fill="#ffd670"/></svg><h1>BCM Notebook &amp; Bible</h1><button id="bTh" title="Dark/Light">🌓</button><button id="bSet">⚙️</button></header>
@@ -198,7 +220,7 @@ nav button.dvB.dn::after{content:" ✓";color:#3cb371}
 <button id="bk">⬇ Download tanang notes (backup)</button><button id="ri">⬆ I-restore gikan sa backup</button><input type="file" id="rif" accept=".json" class="hide">
 <p class="mu">Ang notes ug highlights naka-save sa imong browser. Para sa Google Drive/Gmail: i-download ang file ug i-upload o i-share (sa phone, mogawas ang share sheet).</p><button id="o_x" class="pri">Human na</button></div></div>
 <div id="vw"><div class="vh"><b id="vT"></b><span id="vP" class="mu"></span><button id="vPr" title="Nauna">◀</button><button id="vNx" title="Sunod">▶</button><button id="vZo" title="Gamay">−</button><button id="vZi" title="Dako">＋</button><button id="vDl" title="I-download">⬇</button><button id="vSh" title="Share">📤</button><button id="vX" class="pri" title="Isira">✕</button></div><div id="vB"></div></div>
-<div class="modal" id="mDev"><div><b style="font-size:1.15em">🙏 Daily Devotional</b><p class="dvD" id="dvD"></p><div class="dvW">🕊️ <b>Pahimangno:</b> Ayaw pag-devotion nga dili nimo sugdan sa pag-ampo. Pangayoa ang presensya sa <b>Balaang Espiritu</b>, sa ngalan ni Jesus, aron siya ang mo-giya nimo nga masabtan ang imong basahon karong adlawa.</div><p class="dvI">Mao kini ang imong basahon sa Bibliya karong adlawa (bisan asa nimo mauna):</p><div id="dvL" style="display:grid;gap:8px"></div><p class="dvI" id="dvP"></p><button id="dvX">Sirado</button></div></div>
+<div class="modal" id="mDev"><div><b style="font-size:1.15em">🙏 Daily Devotional</b><p class="dvD" id="dvD"></p><div class="dvW">🕊️ <b>Pahimangno:</b> Ayaw pag-devotion nga dili nimo sugdan sa pag-ampo. Pangayoa ang presensya sa <b>Balaang Espiritu</b>, sa ngalan ni Jesus, aron siya ang mo-giya nimo nga masabtan ang imong basahon karong adlawa.</div><p class="dvI">Mao kini ang imong basahon sa Bibliya karong adlawa (bisan asa nimo mauna):</p><div id="dvL" style="display:grid;gap:8px"></div><p class="dvI" id="dvP"></p><div class="wkBox"><div class="wkH"><b>📅 Imong devotion karong simana</b><span id="wkS"></span></div><div class="wk" id="wkR"></div><p class="dvI" style="margin:0">Mo-✓ ang adlaw kung nahuman nimo ang tulo ka basahon. Kung wala, mo-✕.</p></div><div class="wkBox man"><div class="wkH"><b>📖 Manual nga pagbasa</b></div><p class="dvI" style="margin:0">Kung sa Bibliya ra ka nagbasa (dili pinaagi sa devotional), pislita ang button.</p><div class="wk" id="mnR"></div><button class="pri" id="mnB">✋ Nakabasa ko karon</button></div><button id="dvX">Sirado</button></div></div>
 <div class="modal" id="mDevM"><div><h3 id="dmT"></h3><p id="dmB"></p><div class="dvB2" id="dmL"></div><button id="dmX">Sirado</button></div></div>
 <canvas id="dvFx"></canvas>
 <div id="dvDock"><div id="dvPop"></div><div id="dvTick"><div id="dvTk"></div></div><div id="dvBar"><span id="dvBt"></span><button class="pri" id="dvDone">✅ Nahuman na nako</button></div></div>
@@ -400,11 +422,11 @@ function sv(q){const c=$('#body').cloneNode(true);c.querySelectorAll('img[data-i
 let tm;['#et','#body'].forEach(s=>$(s).oninput=()=>{clearTimeout(tm);tm=setTimeout(()=>sv(1),600)});$('#ef').onchange=()=>sv(1);$('#eFont').onchange=()=>{sv(1);applyEd()};
 $('#eS').onclick=()=>sv();$('#eb').onclick=()=>{if(!cur.lock)sv(1);exitFs();$('#ed').classList.remove('show');notes()};
 $('#ed1').onclick=()=>{if(cur.lock)return toast('I-unlock una ang note');if(confirm('Papason kini nga note?')){S.notes=S.notes.filter(n=>n!=cur);save();$('#ed').classList.remove('show');notes()}};
-const TYPES=[['note','\u{1F4DD}','Topic / Sermon Note','Ordinaryong note ug sermon outline'],['letter','\u2709\uFE0F','Sulat (Letter)','Letterhead, petsa, para kang'],['reminder','\u{1F514}','Paalala (Reminder)','Petsa, oras, lugar'],['invite','\u{1F389}','Imbitasyon','Elegante nga imbitasyon'],['announce','\u{1F4E2}','Pahibalo','Announcement nga naay detalye'],['sermon','\u{1F3A4}','Sermon (Outline)','Pasiuna, mga punto, konklusyon, altar call'],['thanks','\u{1F49B}','Pasalamat','Thank-you nga sulat'],['msgr','\u{1F4AC}','Messenger (GC)','Mubo nga mensahe para sa group chat (JPG/PDF)']];
-const TE=Object.fromEntries(TYPES.map(t=>[t[0],t[1]])),TT={note:'',letter:'Sulat',reminder:'Paalala',invite:'Imbitasyon',announce:'Pahibalo',thanks:'Pasalamat',sermon:'Bag-ong Sermon',msgr:'Mensahe sa GC'};
+const TYPES=[['note','\u{1F4DD}','Topic / Sermon Note','Ordinaryong note ug sermon outline'],['letter','\u2709\uFE0F','Sulat (Letter)','Letterhead, petsa, para kang'],['reminder','\u{1F514}','Paalala (Reminder)','Petsa, oras, lugar'],['invite','\u{1F389}','Imbitasyon','Elegante nga imbitasyon'],['announce','\u{1F4E2}','Pahibalo','Announcement nga naay detalye'],['sermon','\u{1F3A4}','Sermon (Outline)','Pasiuna, mga punto, konklusyon, altar call'],['thanks','\u{1F49B}','Pasalamat','Thank-you nga sulat'],['msgr','\u{1F4AC}','Messenger (GC)','Mubo nga mensahe para sa group chat (JPG/PDF)'],['lyrics','\u{1F3B5}','Lyrics sa Kanta','Isulat ang lyrics: verse, chorus, bridge'],['plain','\u{1F4C4}','Plain Note','Blangko nga note — isulat bisan unsa']];
+const TE=Object.fromEntries(TYPES.map(t=>[t[0],t[1]])),TT={note:'',letter:'Sulat',reminder:'Paalala',invite:'Imbitasyon',announce:'Pahibalo',thanks:'Pasalamat',sermon:'Bag-ong Sermon',msgr:'Mensahe sa GC',lyrics:'Lyrics sa Kanta',plain:''};
 const MF={letter:[['date','Petsa'],['to','Para kang'],['subj','Hilisgutan'],['from','Gikan kang']],reminder:[['date','Petsa'],['time','Oras'],['place','Lugar'],['contact','Kontak']],invite:[['date','Petsa'],['time','Oras'],['place','Lugar'],['contact','Kontak'],['from','Gihangyo sa']],announce:[['date','Petsa'],['time','Oras'],['place','Lugar'],['contact','Kontak']],thanks:[['date','Petsa'],['to','Para kang'],['from','Gikan kang']],sermon:[['verse','Main Text'],['who','Magwawali'],['date','Petsa'],['place','Serbisyo / Lugar']]};
 const dv=a=>a.map(t=>'<div>'+(t||'<br>')+'</div>').join('');
-const TPL={note:'',msgr:dv(['\u{1F64F} Maayong adlaw, mga igsoon!','','Roma 8:14 "Isulat dinhi ang verse."','','[Isulat dinhi ang mubo nga pagpamalandong o mensahe.]','','\u{1F4CC} Hinumdomi: [isulat ang mubo nga aplikasyon]','','Dios nga mopanalangin kanato tanan! \u{1F49B}','','#BCM #Pagpamalandong']),sermon:dv(['"Isulat dinhi ang mubo nga tema sa sermon"','','Main Text:','Roma 8:14 "Isulat dinhi ang verse."','','PASIUNA','Isulat dinhi ang pasiuna.','','I. UNANG PUNTO','Isulat dinhi ang verse (pananglit: Roma 8:16)','"Ang verse..."','Isulat dinhi ang pasabot sa unang punto.','Illustration','Isulat dinhi ang pananglit o istorya.','','II. IKADUHANG PUNTO','Isulat dinhi ang ikaduha nga punto.','','III. IKATULONG PUNTO','Isulat dinhi ang ikatulo nga punto.','','KONKLUSYON','Isulat dinhi ang katapusan nga mensahe.','','ALTAR CALL','Isulat dinhi ang pag-aghat.','','Closing Quote','"Isulat dinhi ang katapusang kinutlo."']),letter:dv(['Minahal nga igsoon,','','Pagyukbo ug pangomusta diha sa ngalan sa Ginoong Jesu-Cristo. [Isulat dinhi ang sulod sa sulat.]','','Hinaut nga kanunay kang gipanalanginan sa Ginoo.','','Sa Ginoo,','']),reminder:dv(['Mga igsoon, kini usa ka mubo nga pahinumdom:','','[Isulat dinhi ang importante nga mensahe o buluhaton.]','','Palihog dad-a ang inyong Bibliya ug ayaw kalimti ang pag-ampo.']),invite:dv(['Uban sa kalipay, gihangyo ka namo nga mopakigbahin sa among espesyal nga panghitabo.','','[Isulat dinhi ang mubo nga paghulagway sa panghitabo.]','','Kami maghulat kanimo ug sa imong pamilya.']),announce:dv(['Kini usa ka pahibalo alang sa tanang miyembro:','','[Isulat dinhi ang tibuok pahibalo.]','','Salamat ug Dios nga mopanalangin kanato tanan.']),thanks:dv(['Minahal nga igsoon,','','Among gipasalamatan ka gikan sa kinahiladman sa among kasingkasing alang sa imong gugma, pag-ampo, ug tabang.','','[Isulat dinhi ang dugang nga mensahe.]','','Dios nga mopanalangin kanimo.'])};
+const TPL={note:'',msgr:dv(['\u{1F64F} Maayong adlaw, mga igsoon!','','Roma 8:14 "Isulat dinhi ang verse."','','[Isulat dinhi ang mubo nga pagpamalandong o mensahe.]','','\u{1F4CC} Hinumdomi: [isulat ang mubo nga aplikasyon]','','Dios nga mopanalangin kanato tanan! \u{1F49B}','','#BCM #Pagpamalandong']),sermon:dv(['"Isulat dinhi ang mubo nga tema sa sermon"','','Main Text:','Roma 8:14 "Isulat dinhi ang verse."','','PASIUNA','Isulat dinhi ang pasiuna.','','I. UNANG PUNTO','Isulat dinhi ang verse (pananglit: Roma 8:16)','"Ang verse..."','Isulat dinhi ang pasabot sa unang punto.','Illustration','Isulat dinhi ang pananglit o istorya.','','II. IKADUHANG PUNTO','Isulat dinhi ang ikaduha nga punto.','','III. IKATULONG PUNTO','Isulat dinhi ang ikatulo nga punto.','','KONKLUSYON','Isulat dinhi ang katapusan nga mensahe.','','ALTAR CALL','Isulat dinhi ang pag-aghat.','','Closing Quote','"Isulat dinhi ang katapusang kinutlo."']),letter:dv(['Minahal nga igsoon,','','Pagyukbo ug pangomusta diha sa ngalan sa Ginoong Jesu-Cristo. [Isulat dinhi ang sulod sa sulat.]','','Hinaut nga kanunay kang gipanalanginan sa Ginoo.','','Sa Ginoo,','']),reminder:dv(['Mga igsoon, kini usa ka mubo nga pahinumdom:','','[Isulat dinhi ang importante nga mensahe o buluhaton.]','','Palihog dad-a ang inyong Bibliya ug ayaw kalimti ang pag-ampo.']),invite:dv(['Uban sa kalipay, gihangyo ka namo nga mopakigbahin sa among espesyal nga panghitabo.','','[Isulat dinhi ang mubo nga paghulagway sa panghitabo.]','','Kami maghulat kanimo ug sa imong pamilya.']),announce:dv(['Kini usa ka pahibalo alang sa tanang miyembro:','','[Isulat dinhi ang tibuok pahibalo.]','','Salamat ug Dios nga mopanalangin kanato tanan.']),lyrics:dv(['[Verse 1]','Isulat dinhi ang lyrics sa unang verse.','','[Chorus]','Isulat dinhi ang chorus.','','[Verse 2]','Isulat dinhi ang ikaduhang verse.','','[Bridge]','Isulat dinhi ang bridge (kung naa).']),plain:'',thanks:dv(['Minahal nga igsoon,','','Among gipasalamatan ka gikan sa kinahiladman sa among kasingkasing alang sa imong gugma, pag-ampo, ug tabang.','','[Isulat dinhi ang dugang nga mensahe.]','','Dios nga mopanalangin kanimo.'])};
 const today=()=>new Date().toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'});
 function newNote(type){const n={id:uid(),f:fa=='all'?S.folders[0].id:fa,t:TT[type]||'',h:TPL[type]||'',type,meta:(type=='letter'||type=='thanks')?{date:today()}:{},ts:Date.now()};S.notes.unshift(n);save();$('#m3').classList.remove('show');openNote(n.id)}
 $('#tgrid').innerHTML=TYPES.map(t=>`<button data-ty="${t[0]}"><b>${t[1]} ${t[2]}</b><small>${t[3]}</small></button>`).join('');$$('#tgrid [data-ty]').forEach(b=>b.onclick=()=>newNote(b.dataset.ty));$('#m3x').onclick=()=>$('#m3').classList.remove('show');
@@ -468,9 +490,9 @@ $('#vSh').onclick=async()=>{try{const b=await vwBlob(),f=new File([b],VWname,{ty
 $('#body').addEventListener('click',e=>{const i=e.target;if(!i||i.tagName!='IMG')return;const all=[...$('#body').querySelectorAll('img')].filter(x=>x.getAttribute('src'));const k=all.indexOf(i);if(k>=0)vwImgs(all.map(x=>x.src),k)});
 document.addEventListener('keydown',e=>{if(e.key=='Escape'&&$('#vw').classList.contains('show'))vwClose()});
 
-$('#bk').onclick=async()=>{const imgs={};for(const n of S.notes)for(const m of n.h.matchAll(/data-(?:img|pdf)="([^"]+)"/g)){try{const u=await idb.get(m[1]);if(u)imgs[m[1]]=u}catch(e){}}dl('bcm-notebook-backup.json',JSON.stringify({folders:S.folders,notes:S.notes,hl:S.hl,sup:S.sup,imgs}))};
+$('#bk').onclick=async()=>{const imgs={};for(const n of S.notes)for(const m of n.h.matchAll(/data-(?:img|pdf)="([^"]+)"/g)){try{const u=await idb.get(m[1]);if(u)imgs[m[1]]=u}catch(e){}}dl('bcm-notebook-backup.json',JSON.stringify({folders:S.folders,notes:S.notes,hl:S.hl,sup:S.sup,dlog:S.dlog||{},mlog:S.mlog||{},dstart:S.dstart,imgs}))};
 $('#ri').onclick=()=>$('#rif').click();
-$('#rif').onchange=e=>{const f=e.target.files[0];if(!f)return;f.text().then(t=>{const d=JSON.parse(t);if(d.folders&&d.notes){S.folders=d.folders;S.notes=d.notes;S.hl=d.hl||{};S.sup=d.sup||{};if(d.imgs)for(const k in d.imgs){idb.set(k,d.imgs[k]).catch(()=>{})}save();redraw();notes();toast('Na-restore')}}).catch(()=>toast('Sayop ang file'))};
+$('#rif').onchange=e=>{const f=e.target.files[0];if(!f)return;f.text().then(t=>{const d=JSON.parse(t);if(d.folders&&d.notes){S.folders=d.folders;S.notes=d.notes;S.hl=d.hl||{};S.sup=d.sup||{};if(d.dlog){S.dlog=d.dlog;S.mlog=d.mlog||{};if(d.dstart!=null)S.dstart=d.dstart}if(d.imgs)for(const k in d.imgs){idb.set(k,d.imgs[k]).catch(()=>{})}save();redraw();notes();toast('Na-restore')}}).catch(()=>toast('Sayop ang file'))};
 // ---- PDF ----
 function mkpdf(jpgs,W,H,pw,ph){W=W||1240;H=H||1754;pw=pw||595.28;ph=ph||841.89;const enc=new TextEncoder(),parts=[],xr=[];let off=0;const push=b=>{const u=typeof b=='string'?enc.encode(b):b;parts.push(u);off+=u.length};const obj=(n,fn)=>{xr[n]=off;push(n+' 0 obj\n');fn();push('\nendobj\n')};
 push('%PDF-1.4\n');const n=jpgs.length;
@@ -883,6 +905,7 @@ function openDev(){
   $('#dvL').innerHTML=rows(p).map(([t,r],i)=>`<div class="dvR${s.r[i]?' ok':''}"><span><small>${t}</small><b>${esc(nm(r))}</b></span><button class="${s.r[i]?'':'pri'}" data-i="${i}">${s.r[i]?'Basaha usab':'Basaha ▸'}</button></div>`).join('');
   $$('#dvL button').forEach(b=>b.onclick=()=>goRead(rows(p)[+b.dataset.i][1]));
   $('#dvP').textContent=cnt()==3?'🎉 Nahuman na nimo ang tulo ka basahon karong adlawa. Salamat sa Ginoo!':'Nahuman: '+cnt()+' sa 3. Human nimo sa matag kapitulo, pislita ang "Nahuman na nako" sa ubos.';
+  renderWk();
   $('#mDev').classList.add('show');
 }
 const TK=[
@@ -934,6 +957,52 @@ function devBar(){
 }
 try{new MutationObserver(layout).observe($('#act'),{attributes:true,attributeFilter:['class']});new ResizeObserver(layout).observe($('#act'));new ResizeObserver(layout).observe($('#dvDock'))}catch(e){}
 addEventListener('resize',layout);
+// ---- Weekly tracker (Lunes-Domingo) ----
+const WD=['Lun','Mar','Miy','Huw','Biy','Sab','Dom'],WDF=['Lunes','Martes','Miyerkules','Huwebes','Biyernes','Sabado','Domingo'];
+const DL=()=>S.dlog=S.dlog||{},ML=()=>S.mlog=S.mlog||{};
+const wsOf=n=>n-((new Date(n*864e5).getUTCDay()+6)%7);
+if(S.dstart==null){S.dstart=today().n;save()}
+function wkHtml(log,ws,tn,miss){let h='';for(let i=0;i<7;i++){const d=ws+i,ok=log[d],c=ok?'ok':d==tn?'td':(miss&&d<tn&&d>=S.dstart)?'ms':'';h+=`<i class="${c}"><em>${ok?'✓':c=='ms'?'✕':d==tn?'•':''}</em><small>${WD[i]}</small></i>`}return h}
+function renderWk(){
+  const tn=today().n,ws=wsOf(tn);
+  $('#wkR').innerHTML=wkHtml(DL(),ws,tn,1);$('#mnR').innerHTML=wkHtml(ML(),ws,tn,0);
+  let k=0,d=DL()[tn]?tn:tn-1;while(DL()[d]){k++;d--}
+  $('#wkS').textContent=k?'🔥 '+k+' ka adlaw nga sunod-sunod':'Sugdi karon ang imong streak';
+  const mb=$('#mnB'),md=!!ML()[tn];mb.textContent=md?'✅ Natala na karon':'✋ Nakabasa ko karon';mb.disabled=md;
+}
+const WKWIN=[
+ {t:'🏆 Congratulations! Perfect nga Simana!',b:'Na-streak nimo ang pagbasa niining tibuok simana — gikan sa Lunes hangtod Domingo, walay absent! Keep up the good work! 🙌',p:'Ipadayon ang kalayo sa sunod nga simana. Hinaut nga padayon ka nga panalanginan sa Ginoo. 🙏'},
+ {t:'🔥 Pito Ka Adlaw, Walay Absent!',b:'Nagmalampuson ka sa pagbasa sa Pulong sa Dios niining tibuok simana. Keep up the good work!',p:'Ampo ta sa pagpasalamat ug pangayoa ang kusog alang sa sunod nga simana. 🙏'},
+ {t:'👑 Matinud-anon Ka Kaayo!',b:'Gikan sa Lunes hangtod Domingo, wala nimo biyaan ang Pulong sa Dios. Mao kana ang timaan sa tinuod nga tinun-an. Keep up the good work!',p:'Hinaut nga magpabilin kang uhaw sa Pulong sa Dios sa matag adlaw. 🙏'}
+];
+const MAN=[
+ 'Dili botbot ang imong gibuhat — nakita kini sa Dios! Ang imong pagbasa sa Iyang Pulong may bili ug bunga.',
+ 'Nakita sa Dios ang imong gibuhat. Dili walay pulos ang matag minuto nga gigahin nimo alang sa Iyang Pulong.',
+ 'Maayo kaayo! Ang Pulong nga imong nabasa gitanom sa imong kasingkasing. Padayon lang, kay nakita kini sa Dios.',
+ 'Dili ka nag-inusara — nagtan-aw ang Dios ug nalipay Siya nga gipangita nimo Siya.',
+ 'Padayon! Ang matag pagbasa usa ka lakang palapit sa Ginoo. Dili botbot ning imong gibuhat.'
+];
+const rnd=(L,k)=>{let i;do{i=Math.floor(Math.random()*L.length)}while(i===S[k]&&L.length>1);S[k]=i;save();return L[i]};
+function showWeekWin(ws){
+  const M=$('#mDevM'),w=rnd(WKWIN,'wkLast');stopFx();M.classList.remove('sad');M.classList.add('win');
+  $('#dmT').textContent=w.t;$('#dmB').innerHTML=w.b;
+  $('#dmL').innerHTML='<div class="wk">'+wkHtml(DL(),ws,ws+6,1)+'</div><p>'+w.p+'</p>';
+  $('#dmX').textContent='Amen 🙏';M.classList.add('show');runFx('epic');
+}
+function showWeekMiss(ws,miss){
+  const M=$('#mDevM');stopFx();M.classList.remove('win');M.classList.add('sad');
+  $('#dmT').textContent='💙 Nagkulang Ka Karong Simana';
+  $('#dmB').innerHTML='Gikasubo nako nga nagkulang ka sa pag-devotion niining nangagi nga simana. Wala nahuman: <b>'+miss.join(', ')+'</b>.<br><br>Apan ayaw ka ma-discourage! Padayon lang, kay dili ka pasagdan sa Dios. Keep praying! 🙏';
+  $('#dmL').innerHTML='<div class="wk">'+wkHtml(DL(),ws,ws+7,1)+'</div><p>Ang bag-ong simana usa ka bag-ong higayon. Sugdi karon — usa ka kapitulo matag adlaw.</p>';
+  $('#dmX').textContent='Padayon ta 💪';M.classList.add('show');
+}
+function showManual(){
+  const M=$('#mDevM'),tn=today().n;stopFx();M.classList.remove('sad');M.classList.add('win');
+  $('#dmT').textContent='🙏 Salamat sa Imong Pagbasa!';$('#dmB').innerHTML=rnd(MAN,'mnLast');
+  $('#dmL').innerHTML='<div class="wk">'+wkHtml(ML(),wsOf(tn),tn,0)+'</div>';
+  $('#dmX').textContent='Amen 🙏';M.classList.add('show');runFx('gold');
+}
+$('#mnB').onclick=()=>{const tn=today().n;if(ML()[tn])return;ML()[tn]=1;save();renderWk();showManual()};
 // ---- Congratulations FX ----
 const WIN=[
  {fx:'fw',t:'🎉 Congratulations!',b:'Nagmalampuson ka karong adlawa sa pag-devotion!',p:'Tapusa kini sa <b>pag-ampo</b> 🙏 — pasalamati ang Ginoo sa Iyang pulong ug ihangyo nga mapadapat nimo kini sa imong kinabuhi.'},
@@ -951,25 +1020,25 @@ function stopFx(){cancelAnimationFrame(fxRaf);fxRaf=0;const cv=$('#dvFx');cv.get
 function chime(){try{const A=new(window.AudioContext||window.webkitAudioContext)(),t=A.currentTime;[523.25,659.25,783.99,1046.5,1318.5].forEach((f,i)=>{const o=A.createOscillator(),g=A.createGain();o.type='triangle';o.frequency.value=f;g.gain.setValueAtTime(0,t+i*.11);g.gain.linearRampToValueAtTime(.07,t+i*.11+.03);g.gain.exponentialRampToValueAtTime(.0001,t+i*.11+1.1);o.connect(g);g.connect(A.destination);o.start(t+i*.11);o.stop(t+i*.11+1.2)});setTimeout(()=>A.close(),2200)}catch(e){}}
 function runFx(kind){
   const M=$('#mDevM');
-  for(let i=0;i<3;i++){const d=document.createElement('i');d.className='sw';d.style.animationDelay=(i*.35)+'s';M.appendChild(d)}
+  for(let i=0;i<(kind=='epic'?6:3);i++){const d=document.createElement('i');d.className='sw';d.style.animationDelay=(i*.35)+'s';M.appendChild(d)}
   const fl=document.createElement('i');fl.className='fl';M.appendChild(fl);
   try{navigator.vibrate&&navigator.vibrate([80,50,80,50,160])}catch(e){}
   chime();
   if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
   const cv=$('#dvFx'),c=cv.getContext('2d'),W=cv.width=innerWidth,H=cv.height=innerHeight;cv.style.display='block';
-  let P=[],T0=performance.now(),last=T0,nextFw=0,rainAcc=0;const R=(a,b)=>a+Math.random()*(b-a),DUR=6500;
+  let P=[],T0=performance.now(),last=T0,nextFw=0,rainAcc=0;const R=(a,b)=>a+Math.random()*(b-a),DUR=(kind=='epic'?9500:6500);
   const hue=()=>R(0,360);
   const spark=(x,y,n,sp,h,g,fr,life)=>{for(let i=0;i<n;i++){const a=R(0,6.283),v=R(.2,1)*sp;P.push({k:'s',x,y,px:x,py:y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,g,fr,l:0,L:R(life*.6,life),h:h+R(-18,18),w:R(1.2,2.6)})}};
   const cannon=(x,dir)=>{for(let i=0;i<110;i++){const a=-Math.PI/2+dir*R(.05,.65),v=R(9,20);P.push({k:'c',x,y:H,vx:Math.cos(a)*v,vy:Math.sin(a)*v,g:.28,fr:.985,rot:R(0,6.28),vr:R(-.3,.3),l:0,L:R(120,210),h:hue(),w:R(6,11),hh:R(4,8)})}};
   const orb=()=>P.push({k:'o',x:R(0,W),y:H+30,vx:R(-.3,.3),vy:-R(.8,2.2),g:0,fr:1,l:0,L:R(260,420),h:R(35,60),r:R(10,34),ph:R(0,6.28)});
   const gold=()=>P.push({k:'g',x:R(0,W),y:-10,vx:R(-.4,.4),vy:R(1,3.2),g:.01,fr:1,l:0,L:R(180,320),h:R(40,52),r:R(1.2,3.6),ph:R(0,6.28)});
-  if(/conf/.test(kind)){cannon(0,1);cannon(W,-1);setTimeout(()=>{cannon(0,1);cannon(W,-1)},900)}
-  if(kind=='burst'){[0,350,700].forEach((d,i)=>setTimeout(()=>spark(W/2,H*.42,200,i?15:19,i*120+30,.05,.955,95),d))}
+  if(/conf/.test(kind)||kind=='epic'){cannon(0,1);cannon(W,-1);setTimeout(()=>{cannon(0,1);cannon(W,-1)},900)}
+  if(kind=='burst'||kind=='epic'){[0,350,700].forEach((d,i)=>setTimeout(()=>spark(W/2,H*.42,200,i?15:19,i*120+30,.05,.955,95),d))}
   function frame(now){
     const el=now-T0,dt=Math.min(2.2,(now-last)/16.67);last=now;
     c.clearRect(0,0,W,H);c.globalCompositeOperation='lighter';
-    if(/fw/.test(kind)&&el<DUR-1800&&el>=nextFw){nextFw=el+R(280,520);const x=R(W*.12,W*.88),y=R(H*.12,H*.5),h=hue();spark(x,y,95,R(4,7.5),h,.07,.975,R(60,90));spark(x,y,35,R(1.5,3),h+180,.05,.97,R(50,70))}
-    if(kind=='gold'&&el<DUR-2000){rainAcc+=dt*5;while(rainAcc>1){gold();rainAcc--}}
+    if((/fw/.test(kind)||kind=='epic')&&el<DUR-1800&&el>=nextFw){nextFw=el+R(280,520);const x=R(W*.12,W*.88),y=R(H*.12,H*.5),h=hue();spark(x,y,95,R(4,7.5),h,.07,.975,R(60,90));spark(x,y,35,R(1.5,3),h+180,.05,.97,R(50,70))}
+    if((kind=='gold'||kind=='epic')&&el<DUR-2000){rainAcc+=dt*5;while(rainAcc>1){gold();rainAcc--}}
     if(kind=='orbs'&&el<DUR-2500){rainAcc+=dt*.9;while(rainAcc>1){orb();rainAcc--}}
     P=P.filter(q=>{q.l+=dt;if(q.l>q.L)return false;q.vx*=Math.pow(q.fr,dt);q.vy=q.vy*Math.pow(q.fr,dt)+q.g*dt;q.px=q.x;q.py=q.y;q.x+=q.vx*dt;q.y+=q.vy*dt;const f=1-q.l/q.L;
       if(q.k=='s'){c.strokeStyle=`hsla(${q.h},100%,${55+f*25}%,${f})`;c.lineWidth=q.w;c.lineCap='round';c.beginPath();c.moveTo(q.px-q.vx*1.5,q.py-q.vy*1.5);c.lineTo(q.x,q.y);c.stroke()}
@@ -984,7 +1053,7 @@ function runFx(kind){
 function showMsg(i){
   const p=today(),s=st(),R=rows(p),left=R.map((x,k)=>[k,x[1]]).filter(x=>!s.r[x[0]]),done=nm(R[i][1]);
   const L=$('#dmL');L.innerHTML='';let win=null;
-  stopFx();$('#mDevM').classList.toggle('win',!left.length);
+  stopFx();$('#mDevM').classList.remove('sad');$('#mDevM').classList.toggle('win',!left.length);
   if(!left.length){
     const w=winPick();
     $('#dmT').textContent=w.t;
@@ -1003,11 +1072,16 @@ function showMsg(i){
 $('#bDev').onclick=openDev;
 $('#dvX').onclick=()=>$('#mDev').classList.remove('show');
 $('#dmX').onclick=()=>{stopFx();$('#mDevM').classList.remove('show')};
-$('#dvDone').onclick=()=>{const i=+$('#dvBar').dataset.i,s=st();s.r[i]=1;save();mark();devBar();showMsg(i)};
+$('#dvDone').onclick=()=>{const i=+$('#dvBar').dataset.i,s=st();s.r[i]=1;let wk=0;
+  if(cnt()==3){const tn=today().n,ws=wsOf(tn);DL()[tn]=1;if([0,1,2,3,4,5,6].every(k=>DL()[ws+k])&&S.wkWin!==ws){S.wkWin=ws;wk=ws}}
+  save();mark();devBar();renderWk();wk?showWeekWin(wk):showMsg(i)};
 $$('nav button').forEach(b=>b.addEventListener('click',()=>setTimeout(devBar,0)));
 window.devBar=devBar;window.devPlan=plan;
 mark();
 // awtomatik nga mo-pop up kausa matag adlaw
 const t=today();if(S.devSeen!==t.n){S.devSeen=t.n;save();setTimeout(openDev,500)}
+// check sa miaging simana: kung naay absent, mo-pop up ang pagdasig
+{const pw=wsOf(today().n)-7;
+ if(S.wkSeen!==pw){S.wkSeen=pw;const miss=[];let tr=0;for(let i=0;i<7;i++){const d=pw+i;if(d>=S.dstart){tr++;if(!DL()[d])miss.push(WDF[i])}}save();if(tr&&miss.length)setTimeout(()=>showWeekMiss(pw,miss),1100)}}
 })();
 </script></body></html>
