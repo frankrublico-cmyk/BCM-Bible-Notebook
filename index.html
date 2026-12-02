@@ -185,7 +185,55 @@ nav button.dvB.dn::after{content:" ✓";color:#3cb371}
 #mDevM.sad h3{color:#bcd0ff}
 @media (prefers-reduced-motion:reduce){.wk i.td em{animation:none}}
 #qk{display:none}@media(max-width:900px),(pointer:coarse){#qk{display:flex}#ed>.tb#qk{position:sticky;top:0;z-index:3;flex-wrap:nowrap;overflow-x:auto}#qk>*{flex:0 0 auto}}
+</style><style id="homeCss">
+#home{position:fixed;inset:0;z-index:20;overflow-y:auto;color:#f4ecff;font-family:var(--f);background:radial-gradient(120% 80% at 50% -10%,#3a2a7c 0%,#1b1440 45%,#0d0a20 100%);padding:calc(env(safe-area-inset-top,0px) + 22px) 18px calc(env(safe-area-inset-bottom,0px) + 28px);transition:opacity .45s,transform .45s}
+#home.out{opacity:0;transform:scale(1.04);pointer-events:none}
+#home .au{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+#home .au i{position:absolute;width:60vmax;height:60vmax;border-radius:50%;filter:blur(70px);opacity:.38;animation:hAu 16s ease-in-out infinite alternate}
+#home .au i:nth-child(1){background:#7b4dff;left:-20vmax;top:-18vmax}
+#home .au i:nth-child(2){background:#ff8a3d;right:-26vmax;top:30vh;animation-delay:-6s;opacity:.28}
+#home .au i:nth-child(3){background:#12b5b0;left:10vw;bottom:-34vmax;animation-delay:-11s;opacity:.24}
+@keyframes hAu{to{transform:translate(8vmax,6vmax) scale(1.18)}}
+#home .sp{position:fixed;inset:0;pointer-events:none}
+#home .sp b{position:absolute;bottom:-12px;width:3px;height:3px;border-radius:50%;background:#ffd98a;box-shadow:0 0 8px 2px #ffc45c;opacity:0;animation:hUp linear infinite}
+@keyframes hUp{10%{opacity:.9}to{transform:translateY(-105vh) translateX(var(--dx));opacity:0}}
+#home .w{position:relative;max-width:560px;margin:0 auto}
+#home .hero{text-align:center;padding:14px 0 18px}
+#home .cr{width:92px;height:92px;margin:0 auto 10px;filter:drop-shadow(0 0 22px rgba(255,196,92,.7));animation:hFl 5s ease-in-out infinite}
+@keyframes hFl{50%{transform:translateY(-6px);filter:drop-shadow(0 0 34px rgba(255,196,92,.95))}}
+#home .gr{font-size:.95em;letter-spacing:.18em;text-transform:uppercase;color:#cdbdf2;opacity:.9}
+#home h2{margin:6px 0 4px;font-size:2.05em;line-height:1.1;font-weight:800;background:linear-gradient(100deg,#fff2c9 20%,#ffb454 40%,#fff2c9 60%,#ffd670 80%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:hSh 6s linear infinite}
+@keyframes hSh{to{background-position:-250% 0}}
+#home .sb{color:#cdbdf2;font-size:.95em}
+#home .vd{position:relative;margin:6px 0 18px;padding:18px 20px 16px;border-radius:22px;background:linear-gradient(135deg,rgba(255,255,255,.12),rgba(255,255,255,.04));border:1px solid rgba(255,214,112,.35);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 10px 40px rgba(0,0,0,.35),inset 0 0 30px rgba(255,196,92,.06)}
+#home .vd small{display:block;color:#ffd670;letter-spacing:.14em;font-size:.72em;text-transform:uppercase;margin-bottom:8px}
+#home .vd q{display:block;quotes:none;font-size:1.06em;line-height:1.55;font-style:italic;color:#fff7e6}
+#home .vd em{display:block;margin-top:10px;text-align:right;color:#ffb454;font-style:normal;font-weight:700;font-size:.92em}
+#home .gd{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#home .cd{position:relative;text-align:left;border:1px solid rgba(255,255,255,.16);border-radius:20px;padding:16px 14px 14px;color:#f4ecff;font:inherit;cursor:pointer;background:linear-gradient(160deg,rgba(255,255,255,.12),rgba(255,255,255,.03));backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);overflow:hidden;opacity:0;transform:translateY(22px);animation:hIn .6s cubic-bezier(.2,.8,.2,1) forwards;transition:transform .25s,box-shadow .25s,border-color .25s}
+#home .cd::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,rgba(255,255,255,.22) 50%,transparent 60%);transform:translateX(-120%);transition:transform .7s}
+#home .cd:hover::after,#home .cd:active::after{transform:translateX(120%)}
+#home .cd:hover,#home .cd:active{transform:translateY(-3px) scale(1.02);border-color:var(--c);box-shadow:0 8px 30px var(--c2)}
+@keyframes hIn{to{opacity:1;transform:none}}
+#home .ic{width:46px;height:46px;border-radius:15px;display:grid;place-items:center;font-size:1.55em;margin-bottom:10px;background:linear-gradient(140deg,var(--c),var(--c3));box-shadow:0 6px 20px var(--c2),inset 0 1px 0 rgba(255,255,255,.45)}
+#home .cd b{display:block;font-size:1.02em}
+#home .cd span{display:block;margin-top:3px;font-size:.78em;color:#cdbdf2;line-height:1.35}
+#home .cd.wide{grid-column:1/-1;display:flex;align-items:center;gap:14px}
+#home .cd.wide .ic{margin:0;flex:0 0 auto}
+#home .ft{text-align:center;margin-top:20px;color:#9c8cc8;font-size:.78em;letter-spacing:.06em}
+#bHome{display:inline-flex}
+@media(prefers-reduced-motion:reduce){#home *{animation-duration:.01s!important}}
+</style><style id="css3d">
+#home .cd{box-shadow:inset 0 1px 0 rgba(255,255,255,.3),inset 0 -3px 8px rgba(0,0,0,.25),0 5px 0 rgba(0,0,0,.38),0 12px 26px rgba(0,0,0,.35)}
+#home .cd:active{transform:translateY(3px) scale(.99);box-shadow:inset 0 2px 8px rgba(0,0,0,.4),0 1px 0 rgba(0,0,0,.4)}
+button:not(.cd){background-image:linear-gradient(180deg,rgba(255,255,255,.32),rgba(255,255,255,0) 52%,rgba(0,0,0,.16));box-shadow:inset 0 1px 0 rgba(255,255,255,.6),inset 0 -2px 0 rgba(0,0,0,.2),0 3px 0 rgba(0,0,0,.3),0 6px 12px rgba(0,0,0,.18);transition:transform .08s,box-shadow .08s}
+button:not(.cd):active{transform:translateY(2px);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),inset 0 2px 5px rgba(0,0,0,.25),0 1px 0 rgba(0,0,0,.3)}
+.pri{text-shadow:0 1px 0 rgba(0,0,0,.4)}
+
+#home .ic{width:54px;height:54px;border-radius:16px;font-size:1.9em;margin-bottom:12px;background:radial-gradient(circle at 30% 20%,rgba(255,255,255,.28),transparent 60%),linear-gradient(150deg,var(--c3),#150f33);border:1px solid rgba(255,255,255,.22);box-shadow:0 8px 20px var(--c2)}
 </style></head><body class="bg0">
+<div id="home"><div class="au"><i></i><i></i><i></i></div><div class="sp" id="hSp"></div><div class="w"><div class="hero"><svg class="cr" viewBox="0 0 100 100"><defs><linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5a3fd1"/><stop offset="1" stop-color="#ff8a3d"/></linearGradient></defs><rect width="100" height="100" rx="24" fill="url(#hg)"/><path d="M50 77 14 67V42l36 10zM50 77l36-10V42L50 52z" fill="#fff6e0"/><rect x="46" y="13" width="8" height="38" rx="2" fill="#ffd670"/><rect x="37" y="21" width="26" height="8" rx="2" fill="#ffd670"/></svg><div class="gr" id="hGr"></div><h2>BCM Notebook &amp; Bible</h2><div class="sb">Ang Pulong sa Dios, tapad nimo matag adlaw</div></div><div class="vd"><small>✦ Bersikulo karon</small><q id="hVq"></q><em id="hVr"></em></div><div class="gd"><button class="cd wide" data-h="bDev" style="--c:#ffb454;--c2:rgba(255,180,84,.45);--c3:#e0661f;animation-delay:0.15s"><div class="ic">🙏</div><div><b>Devotional Karon</b><span id="hDvS">Basaha ang gisugo karong adlawa</span></div></button><button class="cd" data-h="read" style="--c:#7b8cff;--c2:rgba(123,140,255,.45);--c3:#4b3fd6;animation-delay:0.23s"><div class="ic">📖</div><div><b>Bibliya</b><span>Cebuano, Tagalog, KJV, NIV</span></div></button><button class="cd" data-h="find" style="--c:#2fd0c4;--c2:rgba(47,208,196,.45);--c3:#0f8f9a;animation-delay:0.31s"><div class="ic">🔍</div><div><b>Pangita</b><span>Pangitaa ang bersikulo</span></div></button><button class="cd" data-h="note" style="--c:#ff7ab6;--c2:rgba(255,122,182,.45);--c3:#b3326f;animation-delay:0.39s"><div class="ic">📒</div><div><b>Notebook</b><span>Notes, letters, lyrics</span></div></button><button class="cd" data-h="aiSer" style="--c:#ffd670;--c2:rgba(255,214,112,.45);--c3:#c9871a;animation-delay:0.47s"><div class="ic">🎤</div><div><b>Biblical Sermon</b><span>Himoa ang sermon nga outline</span></div></button><button class="cd" data-h="nPdf" style="--c:#9be36b;--c2:rgba(155,227,107,.4);--c3:#3f9a2f;animation-delay:0.55s"><div class="ic">📎</div><div><b>Mga PDF</b><span>I-upload ug tan-awa sa app</span></div></button><button class="cd" data-h="bell" style="--c:#c58bff;--c2:rgba(197,139,255,.45);--c3:#6d35c9;animation-delay:0.63s"><div class="ic">🔔</div><div><b>Pahinumdom</b><span>I-on ang notification matag adlaw</span></div></button></div><div class="ft">Breaking Chain Ministry</div></div></div>
+
 <header><svg width="32" height="32" viewBox="0 0 100 100" aria-label="Logo"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34246e"/><stop offset="1" stop-color="#be5a23"/></linearGradient></defs><rect width="100" height="100" rx="22" fill="url(#lg)"/><path d="M50 77 14 67V42l36 10zM50 77l36-10V42L50 52z" fill="#fff6e0"/><path d="M50 52v25" stroke="#be8c50" stroke-width="1.5"/><rect x="46" y="13" width="8" height="38" rx="2" fill="#ffd670"/><rect x="37" y="21" width="26" height="8" rx="2" fill="#ffd670"/></svg><h1>BCM Notebook &amp; Bible</h1><button id="bTh" title="Dark/Light">🌓</button><button id="bSet">⚙️</button></header>
 <nav><button data-t="read" class="on">📖 Bibliya</button><button data-t="find">🔍 Pangita</button><button data-t="note">📒 Notebook</button><button id="bDev" class="dvB" title="Daily Devotional">🙏 Karon</button></nav>
 <main>
@@ -1359,4 +1407,16 @@ const t=today();if(S.devSeen!==t.n){S.devSeen=t.n;save();setTimeout(openDev,500)
 {const pw=wsOf(today().n)-7;
  if(S.wkSeen!==pw){S.wkSeen=pw;const miss=[];let tr=0;for(let i=0;i<7;i++){const d=pw+i;if(d>=S.dstart){tr++;if(!rd(d))miss.push(WDF[i])}}save();if(tr&&miss.length)setTimeout(()=>showWeekMiss(pw,miss),1100)}}
 })();
-</script></body></html>
+</script>
+<script>(function(){
+const q=x=>document.querySelector(x),H=q('#home');
+const sp=q('#hSp');for(let i=0;i<26;i++){const b=document.createElement('b');b.style.cssText='left:'+Math.random()*100+'%;--dx:'+(Math.random()*80-40)+'px;animation-duration:'+(9+Math.random()*12)+'s;animation-delay:-'+Math.random()*14+'s';sp.appendChild(b)}
+const REF=[['Psalms',23,1],['John',3,16],['Philippians',4,13],['Isaiah',41,10],['Proverbs',3,5],['Jeremiah',29,11],['Romans',8,28],['Joshua',1,9],['Psalms',46,1],['Matthew',11,28],['Psalms',91,1],['Isaiah',40,31],['Romans',12,2],['Psalms',121,1]];
+const BN={Psalms:'Salmo',John:'Juan',Philippians:'Filipos',Isaiah:'Isaias',Proverbs:'Panultihon',Jeremiah:'Jeremias',Romans:'Roma',Joshua:'Josue',Matthew:'Mateo'};
+function vod(){try{const d=Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5),r=REF[d%REF.length],bk=myBibleData.books.find(b=>b.name===r[0]),v=bk.chapters.find(c=>c.chapter===r[1]).verses.find(v=>v.verse===r[2]);q('#hVq').textContent='“'+v.text.trim()+'”';q('#hVr').textContent='— '+(BN[r[0]]||r[0])+' '+r[1]+':'+r[2]}catch(e){q('.vd').style.display='none'}}
+function show(){const h=new Date().getHours();q('#hGr').textContent=h<12?'Maayong buntag':h<18?'Maayong hapon':'Maayong gabii';const dn=q('#bDev').classList.contains('dn');q('#hDvS').textContent=dn?'✔ Nahuman na karon. Salamat sa Ginoo!':'Basaha ang gisugo karong adlawa';H.style.display='';requestAnimationFrame(()=>H.classList.remove('out'));H.scrollTop=0}
+function hide(){H.classList.add('out');setTimeout(()=>{H.style.display='none'},450)}
+H.querySelectorAll('[data-h]').forEach(b=>b.onclick=()=>{const k=b.dataset.h;hide();setTimeout(()=>{if(k==='read'||k==='find'||k==='note')q('nav button[data-t="'+k+'"]').click();else if(k==='bell')q('#bDev').click();else q('#'+k).click()},k==='bDev'||k==='bell'?120:200)});
+const hb=document.createElement('button');hb.id='bHome';hb.title='Home';hb.textContent='🏠';hb.onclick=show;q('header').insertBefore(hb,q('#bTh'));
+vod();show();
+})();</script></body></html>
