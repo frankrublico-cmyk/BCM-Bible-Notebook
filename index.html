@@ -1336,8 +1336,8 @@ window.devBar=devBar;window.devPlan=plan;
 mark();
 // ---- Push notification (phone reminders) ----
 // I-paste dinhi ang URL sa imong Cloudflare Worker (tan-awa ang PUSH-SETUP.md). Kung wala, tagoon ang feature.
-const PUSH_URL='';
-const VAPID_PUB='BBYDMbs0OKHmjAG92g-JXQUpyR3ZHQkzDWbC_XWmIe5FCKA_r9ClIES6qaBG9Rq010h4_NzAkyrkpyg64HUxbhk';
+const PUSH_URL='https://bcm-notifier.frankrublico.workers.dev';
+const VAPID_PUB='BCWmEIuTsTos5ul2Xw98u0WHytrTVbWUbGYxwQnuqSRs8LK1ivVkBEJo92wikP-xtCWRC6qiYMuS6gxNHreWn3A';
 const u8k=b=>{const p='='.repeat((4-b.length%4)%4),r=atob((b+p).replace(/-/g,'+').replace(/_/g,'/'));return Uint8Array.from(r,c=>c.charCodeAt(0))};
 const pnSupported=()=>'serviceWorker' in navigator&&'PushManager' in window&&'Notification' in window;
 const isIOS=/iphone|ipad|ipod/i.test(navigator.userAgent);
