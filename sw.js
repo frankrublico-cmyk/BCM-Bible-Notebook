@@ -106,3 +106,34 @@ self.addEventListener('fetch', e => {
     })());
   }
 });
+
+// ---- Push notifications (pahinumdom sa devotion) ----
+const MSG_AM = [
+  ['🙏 Maayong buntag!', 'Nakabasa ka na ba sa imong devotion karong adlawa? Sugdi ang adlaw uban sa Pulong sa Dios.'],
+  ['📖 Panahon na sa devotion', 'Tulo lang ka kapitulo karon. Ablihi ang BCM Notebook ug basaha ang Pulong sa Dios.'],
+  ['🌅 Bag-ong adlaw, bag-ong grasya', 'Ayaw kalimot sa imong devotion karon. Pag-ampo una, unya basaha.']
+];
+const MSG_PM = [
+  ['🌙 Wala pa natala ang imong devotion', 'Hatagi og panahon ang Pulong sa Dios sa dili pa matulog. Pislita ang "Nahuman na" kung nahuman na.'],
+  ['📖 Dili pa ulahi', 'Naa pa ka og gamay nga panahon karong gabii. Ablihi ang app ug basaha ang imong devotion.'],
+  ['🕊️ Kumusta ang imong devotion?', 'Kung nakabasa ka na, pislita ang button sa app. Kung wala pa, basaha una ug ayaw kalimot pag-ampo.']
+];
+
+self.addEventListener('push', e => {
+  const d = new Date(), h = d.getHours();
+  const day = Math.floor((d.getTime() - d.getTimezoneOffset() * 60000) / 864e5);
+  const set = h < 12 ? MSG_AM : MSG_PM;
+  const [title, body] = set[day % set.length];
+  e.waitUntil(self.registration.showNotification(title, {
+    body, icon: 'icon-192.png', badge: 'icon-192.png', tag: 'bcm-devo', renotify: true, data: { url: './' }
+  }));
+});
+
+self.addEventListener('notificationclick', e => {
+  e.notification.close();
+  e.waitUntil((async () => {
+    const all = await clients.matchAll({ type: 'window', includeUncontrolled: true });
+    for (const c of all) { if ('focus' in c) return c.focus(); }
+    return clients.openWindow('./');
+  })());
+});

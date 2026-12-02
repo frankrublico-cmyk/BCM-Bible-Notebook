@@ -32,7 +32,8 @@ main{max-width:860px;margin:auto;padding:10px 12px 140px}
 .v.s{outline:2px dashed var(--ac)}.v mark{background:#ffe066;color:#222;border-radius:3px}
 .h0{background:rgba(255,255,51,.7)}.h4{background:rgba(255,138,0,.7)}.h5{background:rgba(255,40,70,.65)}.h1{background:rgba(57,255,20,.6)}.h2{background:rgba(255,16,240,.5)}.h3{background:rgba(31,100,255,.55)}
 .act{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--card);backdrop-filter:blur(12px);border-top:1px solid var(--bd);padding:8px 12px calc(8px + env(safe-area-inset-bottom,0px));display:none;gap:6px;flex-wrap:wrap;justify-content:center;align-items:center}
-.act.show{display:flex}.dot{width:28px;height:28px;border-radius:50%;padding:0}
+.act.show{display:flex}.dot{width:28px;height:28px;border-radius:50%;padding:0}#lyAs{position:fixed;left:14px;bottom:22px;z-index:21;display:none;gap:6px;align-items:center;background:var(--card);border:1px solid var(--bd);border-radius:26px;padding:6px 10px;box-shadow:0 4px 18px rgba(0,0,0,.25);backdrop-filter:blur(6px)}#ed.show #lyAs.on{display:flex}#lyAs button{min-width:40px;min-height:40px;border-radius:50%;padding:0;font-size:16px}#lyAs b{min-width:44px;text-align:center;font-size:13px}
+.fcb{min-width:30px;padding:2px 8px;font-weight:800;background:#fff}#tbLy{display:flex;gap:6px;flex-wrap:wrap;align-items:center;padding:6px 8px}#tbLy button{background:#fff}#tbLy button.pri{background:var(--ac);color:#fff;border-color:var(--ac)}
 .note{display:block;width:100%;text-align:left;margin-bottom:8px;padding:12px}.note b{display:block}.note small{color:var(--mu)}
 .chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:8px}.chips button{white-space:nowrap}
 #ed{position:fixed;inset:0;z-index:20;background:var(--bg);display:none;flex-direction:column;padding-top:env(safe-area-inset-top,0px)}#ed.show{display:flex}
@@ -93,7 +94,7 @@ label{font-size:13px;color:var(--mu);display:grid;gap:4px}
 @media(max-width:600px){#m6{padding:0}#m6>div{width:100%;height:100%;max-height:100%;border-radius:0;padding:max(12px,env(safe-area-inset-top)) 12px max(12px,env(safe-area-inset-bottom))}#srOut{max-height:none;flex:1}}
 /* scrollbar + jump buttons sa notebook */
 #ed{overflow-y:auto}
-#body{min-height:180px;overflow-y:scroll;scrollbar-width:auto;scrollbar-color:var(--ac) rgba(128,128,128,.25)}
+#body{min-height:180px;overflow-x:auto;overflow-y:scroll;scrollbar-width:auto;scrollbar-color:var(--ac) rgba(128,128,128,.25)}
 #body::-webkit-scrollbar{width:14px}#body::-webkit-scrollbar-track{background:rgba(128,128,128,.18);border-radius:10px}#body::-webkit-scrollbar-thumb{background:var(--ac);border-radius:10px;border:3px solid transparent;background-clip:padding-box}
 #esc{position:fixed;right:26px;bottom:22px;z-index:21;display:none;flex-direction:column;gap:8px}#ed.show #esc{display:flex}#ed.locked #esc{display:flex}
 #esc button{width:44px;height:44px;border-radius:50%;padding:0;font-size:18px;background:var(--card);border:1px solid var(--bd);box-shadow:0 3px 12px rgba(0,0,0,.25);opacity:.92}
@@ -168,6 +169,7 @@ nav button.dvB.dn::after{content:" ✓";color:#3cb371}
 .wk i em{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:800;font-size:16px;border:2px dashed var(--bd);color:var(--mu)}
 .wk i small{font-size:.7em;color:var(--mu)}
 .wk i.ok em{background:#2f9e63;border:2px solid #2f9e63;color:#fff;box-shadow:0 0 10px rgba(60,179,113,.55)}
+.wk i.mn em{background:#2f78c8;border:2px solid #2f78c8;color:#fff;box-shadow:0 0 10px rgba(60,140,220,.5)}
 .wk i.ms em{background:rgba(214,60,60,.14);border:2px solid #d63c3c;color:#d63c3c}
 .wk i.td em{border:2px solid var(--ac);color:var(--ac);animation:wkP 1.6s ease-in-out infinite}
 .wk i.ok+i.ok::before{content:"";position:absolute;top:16px;left:calc(-50% + 17px);width:calc(100% - 34px);height:3px;border-radius:2px;background:#2f9e63;box-shadow:0 0 6px rgba(60,179,113,.7)}
@@ -176,6 +178,7 @@ nav button.dvB.dn::after{content:" ✓";color:#3cb371}
 #mDevM .wk i small{color:#e9d9b0}
 #mDevM .wk i em{color:#e9d9b0;border-color:rgba(255,255,255,.35)}
 #mDevM .wk i.ok em{color:#fff;border-color:#2f9e63}
+#mDevM .wk i.mn em{color:#fff;border-color:#2f78c8}
 #mDevM .wk i.ms em{color:#ff8a8a;border-color:#ff6b6b}
 #mDevM .wk i.td em{color:#ffd76a;border-color:#ffd76a}
 #mDevM.sad>div{background:radial-gradient(circle at 50% 0,#27355e 0,#0e1424 75%);color:#dbe7ff;border:1px solid #6c8cff;box-shadow:0 0 26px rgba(108,140,255,.45);animation:dvUp .7s ease-out both}
@@ -194,7 +197,7 @@ nav button.dvB.dn::after{content:" ✓";color:#3cb371}
 <div id="ed"><div class="tb"><button id="eb">←</button><input type="text" id="et" placeholder="Titulo sa note" style="flex:1;min-width:70px"><button id="eBib" class="eo" title="Bibliya">📖<span class="lg"> Bibliya</span></button><button id="eLock">🔒 Lock</button><button id="eFs" title="Full screen">⛶</button><button id="eTool" class="eo" title="Ipakita/tagoa ang tools">🛠 Tools</button></div>
 <div class="tb eo" id="qk"><button data-c="bold" title="Bold"><b>B</b></button><button data-c="italic" title="Italic"><i>I</i></button><button data-c="underline" title="Underline"><u>U</u></button><button class="pri" id="qS">💾 Save</button><button class="pri" id="qSP">💾📄 Save + PDF</button></div>
 <div class="tb" id="meta"></div>
-<div class="tb eo" id="tb2"><button id="eAi" title="Biblical Sermon">🎤<span class="lg"> Biblical Sermon</span></button><button id="eMore">⬇ Download ▾</button><select id="eType" title="Klase sa note"></select><select id="ef" title="Folder"></select><select id="eFont" title="Font style"></select><button data-c="bold"><b>B</b></button><button data-c="italic"><i>I</i></button><button data-c="underline"><u>U</u></button><button class="dot h0" data-hc="#ffff33" title="Neon yellow"></button><button class="dot h1" data-hc="#39ff14" title="Neon green"></button><button class="dot h4" data-hc="#ff8a00" title="Neon orange"></button><button class="dot h5" data-hc="#ff2846" title="Neon red"></button><button class="dot h3" data-hc="#3d7bff" title="Neon blue"></button><button class="dot h2" data-hc="#ff10f0" title="Neon pink"></button><button data-hc="transparent">✕</button><button id="eImg">🖼 Hulagway</button><input type="file" id="eImgF" accept="image/*" multiple class="hide"><button id="eCp">📋 Copy</button><button id="ePa">📥 Paste</button><button class="pri" id="eS" title="I-save lang sa notebook (dili PDF)">💾 Save</button><button class="pri" id="eSP" title="I-save ug i-download dayon isip PDF">💾📄 Save + PDF</button><button id="ePdfA" title="Mag-attach og PDF nga gikan sa uban">📎 PDF</button><input type="file" id="ePdfF" accept="application/pdf,.pdf" multiple class="hide"><button id="ed1">🗑</button></div>
+<div class="tb eo" id="tb2"><button id="eAi" title="Biblical Sermon">🎤<span class="lg"> Biblical Sermon</span></button><button id="eMore">⬇ Download ▾</button><select id="eType" title="Klase sa note"></select><select id="ef" title="Folder"></select><select id="eFont" title="Font style"></select><button data-c="bold"><b>B</b></button><button data-c="italic"><i>I</i></button><button data-c="underline"><u>U</u></button><button class="dot h0" data-hc="#ffff33" title="Neon yellow"></button><button class="dot h1" data-hc="#39ff14" title="Neon green"></button><button class="dot h4" data-hc="#ff8a00" title="Neon orange"></button><button class="dot h5" data-hc="#ff2846" title="Neon red"></button><button class="dot h3" data-hc="#3d7bff" title="Neon blue"></button><button class="dot h2" data-hc="#ff10f0" title="Neon pink"></button><button data-hc="transparent">✕</button><button class="fcb" data-fc="#2a2118" title="Itom (normal)" style="color:#2a2118">A</button><button class="fcb" data-fc="#d62828" title="Pula" style="color:#d62828">A</button><button class="fcb" data-fc="#1f5fd6" title="Asul" style="color:#1f5fd6">A</button><button class="fcb" data-fc="#1e8e4e" title="Berde" style="color:#1e8e4e">A</button><button class="fcb" data-fc="#7a3fc4" title="Lila" style="color:#7a3fc4">A</button><button class="fcb" data-fc="#d9660a" title="Orange" style="color:#d9660a">A</button><button id="eImg">🖼 Hulagway</button><input type="file" id="eImgF" accept="image/*" multiple class="hide"><button id="eCp">📋 Copy</button><button id="ePa">📥 Paste</button><button class="pri" id="eS" title="I-save lang sa notebook (dili PDF)">💾 Save</button><button class="pri" id="eSP" title="I-save ug i-download dayon isip PDF">💾📄 Save + PDF</button><button id="ePdfA" title="Mag-attach og PDF nga gikan sa uban">📎 PDF</button><input type="file" id="ePdfF" accept="application/pdf,.pdf" multiple class="hide"><button id="ed1">🗑</button></div><div class="tb eo hide" id="tbLy"><b style="font-size:13px">🎵 Lyrics:</b><button data-ly="verse" style="border-color:#2f6fdb;color:#2f6fdb">Verse</button><button data-ly="pre" style="border-color:#2a9d5c;color:#2a9d5c">Pre-Chorus</button><button data-ly="chorus" style="border-color:#e0562e;color:#e0562e">Chorus</button><button data-ly="bridge" style="border-color:#9b4fe0;color:#9b4fe0">Bridge</button><button data-ly="end" style="border-color:#1a97a6;color:#1a97a6">Intro/Outro</button><button data-ly="tag" style="border-color:#d63b7c;color:#d63b7c">Tag</button><button class="pri" id="lyAuto" title="Kulayan ang tanang seksyon base sa [Verse], [Chorus] ug uban pa">🎨 Auto-kulay</button><button id="lyClr" title="Kuhaa ang kulay sa lyrics">🧹 Kuhaa</button><span style="display:inline-flex;gap:4px;align-items:center;border:1px solid var(--bd);border-radius:12px;padding:2px 6px;background:var(--card)"><b style="font-size:13px">🎸 Key:</b><button id="lyDn" title="Ubos og 1 semitone">♭ −1</button><span id="lyTr" style="min-width:26px;text-align:center;font-weight:700">0</span><button id="lyUp" title="Taas og 1 semitone">♯ +1</button><button id="lyRs" title="Ibalik sa orihinal nga key">↺</button></span><button id="lyBook" title="PDF sa tanang kanta (Lyrics) sa kini nga folder: usa ka kanta kada papel">📚 Songbook PDF</button></div>
 <div id="dl"><div class="tb"><select id="eFmt" title="Klase sa file"><option value="pdf">📄 PDF (patindog)</option><option value="spdf">🎤 Sermon PDF (pahiluna)</option><option value="pptx">📊 PowerPoint (pahiluna)</option><option value="jpg">🖼 JPG (patindog)</option><option value="sjpg">🖼 Sermon JPG (pahiluna)</option><option value="mjpg">💬 Messenger JPG (GC)</option><option value="mpdf">💬 Messenger PDF (GC)</option></select><button class="pri" id="eP">⬇ I-download</button><button id="eSh">📤 Share</button></div>
 <div class="hide"><input type="checkbox" id="eStudy"><button id="eGen" type="button"></button></div></div>
 <div id="body" contenteditable="true"></div><div id="esc"><button type="button" id="escT" title="Sa taas">▲</button><button type="button" id="escB" title="Sa ubos">▼</button></div></div>
@@ -220,7 +223,7 @@ nav button.dvB.dn::after{content:" ✓";color:#3cb371}
 <button id="bk">⬇ Download tanang notes (backup)</button><button id="ri">⬆ I-restore gikan sa backup</button><input type="file" id="rif" accept=".json" class="hide">
 <p class="mu">Ang notes ug highlights naka-save sa imong browser. Para sa Google Drive/Gmail: i-download ang file ug i-upload o i-share (sa phone, mogawas ang share sheet).</p><button id="o_x" class="pri">Human na</button></div></div>
 <div id="vw"><div class="vh"><b id="vT"></b><span id="vP" class="mu"></span><button id="vPr" title="Nauna">◀</button><button id="vNx" title="Sunod">▶</button><button id="vZo" title="Gamay">−</button><button id="vZi" title="Dako">＋</button><button id="vDl" title="I-download">⬇</button><button id="vSh" title="Share">📤</button><button id="vX" class="pri" title="Isira">✕</button></div><div id="vB"></div></div>
-<div class="modal" id="mDev"><div><b style="font-size:1.15em">🙏 Daily Devotional</b><p class="dvD" id="dvD"></p><div class="dvW">🕊️ <b>Pahimangno:</b> Ayaw pag-devotion nga dili nimo sugdan sa pag-ampo. Pangayoa ang presensya sa <b>Balaang Espiritu</b>, sa ngalan ni Jesus, aron siya ang mo-giya nimo nga masabtan ang imong basahon karong adlawa.</div><p class="dvI">Mao kini ang imong basahon sa Bibliya karong adlawa (bisan asa nimo mauna):</p><div id="dvL" style="display:grid;gap:8px"></div><p class="dvI" id="dvP"></p><div class="wkBox"><div class="wkH"><b>📅 Imong devotion karong simana</b><span id="wkS"></span></div><div class="wk" id="wkR"></div><p class="dvI" style="margin:0">Mo-✓ ang adlaw kung nahuman nimo ang tulo ka basahon. Kung wala, mo-✕.</p></div><div class="wkBox man"><div class="wkH"><b>📖 Manual nga pagbasa</b></div><p class="dvI" style="margin:0">Kung sa Bibliya ra ka nagbasa (dili pinaagi sa devotional), pislita ang button.</p><div class="wk" id="mnR"></div><button class="pri" id="mnB">✋ Nakabasa ko karon</button></div><button id="dvX">Sirado</button></div></div>
+<div class="modal" id="mDev"><div><b style="font-size:1.15em">🙏 Daily Devotional</b><p class="dvD" id="dvD"></p><div class="dvW">🕊️ <b>Pahimangno:</b> Ayaw pag-devotion nga dili nimo sugdan sa pag-ampo. Pangayoa ang presensya sa <b>Balaang Espiritu</b>, sa ngalan ni Jesus, aron siya ang mo-giya nimo nga masabtan ang imong basahon karong adlawa.</div><p class="dvI">Mao kini ang imong basahon sa Bibliya karong adlawa (bisan asa nimo mauna):</p><div id="dvL" style="display:grid;gap:8px"></div><p class="dvI" id="dvP"></p><div class="wkBox"><div class="wkH"><b>📅 Imong devotion karong simana</b><span id="wkS"></span></div><div class="wk" id="wkR"></div><p class="dvI" style="margin:0">Mo-✓ (berde) ang adlaw kung nahuman nimo ang tulo ka basahon. Kung nagbasa ka sa manual, asul nga ✓ ang makita. Kung walay nabasa, mo-✕.</p></div><div class="wkBox man"><div class="wkH"><b>📖 Manual nga pagbasa</b></div><p class="dvI" style="margin:0">Kung sa Bibliya ra ka nagbasa (dili pinaagi sa devotional), pislita ang button.</p><div class="wk" id="mnR"></div><button class="pri" id="mnB">✋ Nakabasa ko karon</button></div><div class="wkBox" id="pnBox" style="display:none"><div class="wkH"><b>🔔 Pahinumdom sa phone</b><span id="pnS"></span></div><p class="dvI" style="margin:0" id="pnT">Mo-notify sa buntag (6:00 AM) ug gabii (7:00 PM) kung wala pa nimo natala ang imong pagbasa. Mohunong kini kung nahuman na nimo ang devotional o napislit ang manual.</p><button class="pri" id="pnB">🔔 I-on ang pahinumdom</button></div><button id="dvX">Sirado</button></div></div>
 <div class="modal" id="mDevM"><div><h3 id="dmT"></h3><p id="dmB"></p><div class="dvB2" id="dmL"></div><button id="dmX">Sirado</button></div></div>
 <canvas id="dvFx"></canvas>
 <div id="dvDock"><div id="dvPop"></div><div id="dvTick"><div id="dvTk"></div></div><div id="dvBar"><span id="dvBt"></span><button class="pri" id="dvDone">✅ Nahuman na nako</button></div></div>
@@ -412,7 +415,7 @@ $('#nn').onclick=()=>$('#m3').classList.add('show');
 $('#rf').onclick=()=>{const f=S.folders.find(x=>x.id==fa);if(!f)return toast('Pili anang folder una');const n=prompt('Bag-ong ngalan:',f.name);if(n){f.name=n;save();notes()}};
 $('#df').onclick=()=>{const f=S.folders.find(x=>x.id==fa);if(!f)return toast('Pili anang folder una');if(S.folders.length<2)return toast('Kinahanglan naay usa ka folder');if(S.notes.some(n=>n.f==fa&&n.lock))return toast('Naay naka-lock nga note niini nga folder. I-unlock una.');if(confirm('Papason ang folder “'+f.name+'” ug ang tanan niyang notes?')){S.notes=S.notes.filter(n=>n.f!=fa);S.folders=S.folders.filter(x=>x.id!=fa);fa='all';save();notes()}};
 const NFONT=()=>(cur&&cur.font)||S.set.font;
-function applyEd(){const L=!!cur.lock;$('#ed').classList.toggle('locked',L);$('#body').contentEditable=!L;$('#et').disabled=L;$('#eLock').innerHTML=L?'🔓<span class="lg"> Unlock</span>':'🔒<span class="lg"> Lock</span>';$('#tb2').classList.toggle('hide',L||S.set.tools===false);$('#eTool').innerHTML=S.set.tools===false?'🛠<span class="lg"> Ipakita</span>':'🛠<span class="lg"> Tagoa</span>';$('#body').style.fontFamily=NFONT();$('#eType').value=cur.type||'note';metaUI()}
+function applyEd(){lyShow();const L=!!cur.lock;$('#ed').classList.toggle('locked',L);$('#body').contentEditable=!L;$('#et').disabled=L;$('#eLock').innerHTML=L?'🔓<span class="lg"> Unlock</span>':'🔒<span class="lg"> Lock</span>';$('#tb2').classList.toggle('hide',L||S.set.tools===false);$('#eTool').innerHTML=S.set.tools===false?'🛠<span class="lg"> Ipakita</span>':'🛠<span class="lg"> Tagoa</span>';$('#body').style.fontFamily=NFONT();$('#eType').value=cur.type||'note';metaUI()}
 function hydrate(){$$('#body img[data-img]').forEach(i=>{if(!i.getAttribute('src'))idb.get(i.dataset.img).then(u=>{if(u){i.src=u;stored.add(i.dataset.img)}}).catch(()=>{})})}
 const fsEl=()=>document.fullscreenElement||document.webkitFullscreenElement;
 function fs(){const e=document.documentElement,f=e.requestFullscreen||e.webkitRequestFullscreen;if(f){try{const p=f.call(e);p&&p.catch&&p.catch(()=>{})}catch(x){}}else if(/iPhone|iPod/.test(navigator.userAgent))toast('Sa iPhone: i-install ang app (Add to Home Screen) para full screen')}
@@ -426,7 +429,207 @@ const TYPES=[['note','\u{1F4DD}','Topic / Sermon Note','Ordinaryong note ug serm
 const TE=Object.fromEntries(TYPES.map(t=>[t[0],t[1]])),TT={note:'',letter:'Sulat',reminder:'Paalala',invite:'Imbitasyon',announce:'Pahibalo',thanks:'Pasalamat',sermon:'Bag-ong Sermon',msgr:'Mensahe sa GC',lyrics:'Lyrics sa Kanta',plain:''};
 const MF={letter:[['date','Petsa'],['to','Para kang'],['subj','Hilisgutan'],['from','Gikan kang']],reminder:[['date','Petsa'],['time','Oras'],['place','Lugar'],['contact','Kontak']],invite:[['date','Petsa'],['time','Oras'],['place','Lugar'],['contact','Kontak'],['from','Gihangyo sa']],announce:[['date','Petsa'],['time','Oras'],['place','Lugar'],['contact','Kontak']],thanks:[['date','Petsa'],['to','Para kang'],['from','Gikan kang']],sermon:[['verse','Main Text'],['who','Magwawali'],['date','Petsa'],['place','Serbisyo / Lugar']]};
 const dv=a=>a.map(t=>'<div>'+(t||'<br>')+'</div>').join('');
+// ---- Lyrics: kulay kada seksyon ----
+const LYC={verse:['#2f6fdb','Verse'],pre:['#2a9d5c','Pre-Chorus'],chorus:['#e0562e','Chorus'],bridge:['#9b4fe0','Bridge'],end:['#1a97a6','Intro/Outro'],tag:['#d63b7c','Tag']};
+const LYR=/^\s*[\[\(\{]?\s*(intro|verse|pre[\s-]?chorus|chorus|refrain|koro|bridge|interlude|instrumental|solo|outro|ending|tag|vamp)\s*(\d{1,2})?\s*[\]\)\}]?\s*:?\s*$/i;
+function lyKind(t){const m=(t||'').match(LYR);if(!m)return null;const w=m[1].toLowerCase().replace(/[\s-]/g,''),k=w=='verse'?'verse':w=='prechorus'?'pre':(w=='chorus'||w=='refrain'||w=='koro')?'chorus':w=='bridge'?'bridge':w=='tag'?'tag':'end';
+  const nm={intro:'Intro',interlude:'Interlude',instrumental:'Instrumental',solo:'Solo',outro:'Outro',ending:'Ending',vamp:'Vamp'}[w];
+  const label=k=='verse'?'Verse'+(m[2]?' '+m[2]:''):k=='pre'?'Pre-Chorus':k=='chorus'?(w=='koro'?'Koro':'Chorus'):k=='bridge'?'Bridge':k=='tag'?'Tag':(nm+(m[2]?' '+m[2]:''));return{k,label}}
+const lyPill=(k,label)=>'<span data-ly="'+label+'" data-k="'+k+'" style="background:'+LYC[k][0]+';color:#fff;font-weight:700;padding:1px 12px;border-radius:10px;letter-spacing:.04em;text-transform:uppercase">'+label+'</span>';
+function lyColorDom(root){
+  [...root.childNodes].forEach(n=>{if(n.nodeType==3&&n.nodeValue.trim()){const d=document.createElement('div');n.replaceWith(d);d.appendChild(n)}});
+  let col=null;
+  [...root.children].forEach(n=>{
+    if(n.tagName!='DIV'||n.querySelector('img,.pdfatt'))return;
+    const pl=n.querySelector('[data-ly]'),txt=n.textContent.trim(),m=lyKind(pl?pl.dataset.ly:txt);
+    if(m){col=LYC[m.k][0];n.style.removeProperty('color');n.innerHTML=lyPill(m.k,m.label)}
+    else if(col&&txt)n.style.color=col;
+  });
+}
+function lyClearDom(root){
+  [...root.children].forEach(n=>{if(n.tagName!='DIV')return;const pl=n.querySelector('[data-ly]');if(pl)n.textContent='['+pl.dataset.ly+']';n.style.removeProperty('color');if(!n.getAttribute('style'))n.removeAttribute('style')});
+}
+function lyBuild(html){const d=document.createElement('div');d.innerHTML=html;lyColorDom(d);return d.innerHTML}
+function lyShow(){const e=document.getElementById('tbLy');if(e)e.classList.toggle('hide',!(cur&&cur.type=='lyrics'&&!cur.lock&&S.set.tools!==false));const a=document.getElementById('lyAs');if(a){a.classList.toggle('on',!!(cur&&cur.type=='lyrics'));if(!(cur&&cur.type=='lyrics'))asStop();else asShow()}if(document.getElementById('lyTr'))trShow()}
+// ---- Transpose + Auto-scroll ----
+const NI={C:0,'C#':1,Db:1,D:2,'D#':3,Eb:3,E:4,F:5,'F#':6,Gb:6,G:7,'G#':8,Ab:8,A:9,'A#':10,Bb:10,B:11},SHN=['C','C#','D','D#','E','F','F#','G','G#','A','A#','B'],FLN=['C','Db','D','Eb','E','F','Gb','G','Ab','A','Bb','B'];
+const trChord=(t,n)=>t.split('/').map(p=>{const m=p.match(/^([A-G][#b]?)(.*)$/);if(!m||!(m[1] in NI))return p;return (n>=0?SHN:FLN)[(NI[m[1]]+n+1200)%12]+m[2]}).join('/');
+function trLine(line,n){
+  let out='';const re=/\S+/g;let m;
+  while((m=re.exec(line))){
+    const tok=CHR.test(m[0])?trChord(m[0],n):m[0],start=Math.max(m.index,out?out.length+1:0);
+    out+=' '.repeat(start-out.length)+tok;
+  }
+  return out;
+}
+const trShow=()=>{const t=((cur&&cur.tr)||0),v=t>6?t-12:t;$('#lyTr').textContent=v>0?'+'+v:String(v)};
+function lyTranspose(n){
+  if(!cur||cur.lock||!n)return;let c=0;
+  [...$('#body').children].forEach(d=>{
+    if(d.tagName!='DIV')return;const txt=d.textContent.replace(/\u00a0/g,' ');
+    if(!(d.dataset.ch||isChordLine(txt))||!txt.trim())return;
+    const tg=d.querySelector('span')||d,nt=trLine(txt,n);tg.textContent=nt;c++;
+  });
+  if(!c){toast('Walay chords nga makita');return}
+  cur.tr=(((cur.tr||0)+n)%12+12)%12;trShow();sv(1);toast('Key '+$('#lyTr').textContent);
+}
+$('#lyUp').onpointerdown=$('#lyDn').onpointerdown=$('#lyRs').onpointerdown=e=>e.preventDefault();
+$('#lyUp').onclick=()=>lyTranspose(1);$('#lyDn').onclick=()=>lyTranspose(-1);
+$('#lyRs').onclick=()=>{const t=(cur&&cur.tr)||0;if(!t)return toast('Orihinal na ang key');lyTranspose(t>6?12-t:-t)};
+// auto-scroll (floating control, naa bisan naka-lock ang note)
+const lyAs=document.createElement('div');lyAs.id='lyAs';
+lyAs.innerHTML='<button id="asSl" title="Hinay">🐢</button><button class="pri" id="asGo" title="Auto-scroll">▶</button><button id="asFs" title="Paspas">🐇</button><b id="asLv"></b>';
+$('#ed').appendChild(lyAs);
+let asOn=false,asPos=0,asLast=0,asRaf=0;
+const asLv=()=>Math.min(10,Math.max(1,(cur&&cur.sp)||3));
+function asShow(){$('#asLv').textContent='Speed '+asLv();$('#asGo').textContent=asOn?'⏸':'▶'}
+function asStop(){asOn=false;cancelAnimationFrame(asRaf);if(document.getElementById('asGo'))asShow()}
+function asTick(t){
+  if(!asOn)return;const b=$('#body');
+  if(!$('#ed').classList.contains('show')||!cur||cur.type!='lyrics'){asStop();return}
+  if(Math.abs(b.scrollTop-asPos)>3)asPos=b.scrollTop;
+  asPos+=(t-asLast)/1000*asLv()*10;asLast=t;b.scrollTop=asPos;
+  if(b.scrollTop+b.clientHeight>=b.scrollHeight-1&&asPos>b.scrollTop+2){asStop();return}
+  asRaf=requestAnimationFrame(asTick);
+}
+$('#asGo').onclick=()=>{if(asOn){asStop();return}const b=$('#body');if(b.scrollTop+b.clientHeight>=b.scrollHeight-2)b.scrollTop=0;asOn=true;asPos=b.scrollTop;asLast=performance.now();asShow();asRaf=requestAnimationFrame(asTick)};
+$('#asSl').onclick=()=>{if(!cur)return;cur.sp=Math.max(1,asLv()-1);save();asShow()};
+$('#asFs').onclick=()=>{if(!cur)return;cur.sp=Math.min(10,asLv()+1);save();asShow()};
+// ---- Chords: paste nga dili mabungkag + export (1 kanta = 1 papel, 1-3 kolum) ----
+const MONO_ED="ui-monospace,'DejaVu Sans Mono',Consolas,'Courier New',monospace";
+const MONO_CV="'DejaVu Sans Mono','Liberation Mono',Consolas,'Courier New',monospace";
+const CHR=/^[A-G][#b]?(?:maj|min|dim|aug|sus|add|m|M|\+|-)?\d{0,2}(?:\((?:[#b+-]?\d+|add\d+|sus\d?)\))*(?:(?:sus|add|dim|aug|maj)\d*)*(?:\/[A-G][#b]?)?$/;
+const CHX=/^(?:N\.?C\.?|x\d+|\(?x\d+\)?|\||\|\||-|%|\/|\.{2,}|~|\(|\))$/i;
+function isChordLine(t){const w=t.trim().split(/\s+/).filter(Boolean);if(!w.length)return false;let c=0;for(const x of w){if(CHR.test(x))c++;else if(!CHX.test(x))return false}return c>0}
+function cleanSheet(raw){
+  let L=raw.replace(/\r/g,'').replace(/\t/g,'    ').split('\n').map(l=>l.replace(/\s+$/,''));
+  L=L.filter(l=>!/^\s*Page\s+\d+\s*\/\s*\d+\s*$/i.test(l)&&!/^\s*(Difficulty|Tuning)\s*:/i.test(l));
+  const mi=L.findIndex(l=>lyKind(l)),ci=L.findIndex(l=>/^\s*chords\s*$/i.test(l));
+  if(mi>0&&ci>=0&&ci<mi)L.splice(ci,mi-ci);
+  return L;
+}
+function chordPaste(txt){
+  if(!cur)return null;
+  let L=txt.replace(/\r/g,'').split('\n');
+  const nChord=L.filter(l=>isChordLine(l)&&l.trim().length).length,isLy=cur.type=='lyrics';
+  if(!isLy&&!(nChord>=2&&(cur.type=='note'||cur.type=='plain'||!cur.type)))return null;
+  L=cleanSheet(txt);
+  if(!isLy){cur.type='lyrics';$('#eType').value='lyrics';applyEd()}
+  const t=$('#et');
+  if(!t.value.trim()||t.value==TT.lyrics){const k=L.findIndex(l=>l.trim());if(k>=0&&!lyKind(L[k])&&!isChordLine(L[k])&&L[k].length<90){t.value=L[k].trim();L.splice(k,1)}}
+  const st='white-space:pre;font-family:'+MONO_ED+';font-size:14px';
+  const html=L.map(l=>{if(!l.trim())return'<div><br></div>';const k=lyKind(l);if(k)return'<div>'+lyPill(k.k,k.label)+'</div>';
+    return isChordLine(l)?'<div data-ch="1" style="'+st+'"><span style="color:#b3261e;font-weight:800">'+esc(l)+'</span></div>':'<div style="'+st+'">'+esc(l)+'</div>'}).join('');
+  return html;
+}
+function songItems(html){
+  const d=document.createElement('div');d.innerHTML=html;const out=[];let col=null;
+  const addLine=(l,n)=>{l=l.replace(/\u00a0/g,' ').replace(/\s+$/,'');
+    if(!l.trim()){out.push({t:'blank'});return}
+    const k=lyKind(l);if(k){col=LYC[k.k][0];out.push({t:'sec',s:k.label,c:col});return}
+    out.push(isChordLine(l)||(n&&n.dataset&&n.dataset.ch)?{t:'chord',s:l}:{t:'lyric',s:l,c:(n&&n.style&&n.style.color)||col||'#2a2118'})};
+  [...d.childNodes].forEach(n=>{
+    if(n.nodeType==3){n.nodeValue.split('\n').forEach(l=>addLine(l,null));return}
+    if(n.nodeType!=1||n.tagName=='IMG'||n.querySelector('img,.pdfatt'))return;
+    const c=n.cloneNode(true);c.querySelectorAll('br').forEach(b=>b.replaceWith('\n'));
+    const pl=c.querySelector('[data-ly]');
+    if(pl){addLine(pl.dataset.ly,n);return}
+    c.textContent.split('\n').forEach(l=>addLine(l,n));
+  });
+  const r=[];out.forEach(o=>{if(o.t=='blank'&&(!r.length||r[r.length-1].t=='blank'))return;r.push(o)});
+  while(r.length&&r[r.length-1].t=='blank')r.pop();return r;
+}
+function songLayout(items,z,colW,H,g){
+  g.font='400 '+z+'px '+MONO_CV;const cw=g.measureText('M').width,maxCh=Math.floor(colW/cw);
+  const lines=[];let prev=null;
+  for(const it of items){
+    if(it.t=='sec')lines.push({...it,h:z*1.9,sec:1});
+    else if(it.t=='blank')lines.push({t:'blank',h:z*.7});
+    else if(it.t=='chord'){if(it.s.length>maxCh)return null;lines.push({...it,h:z*1.28})}
+    else{
+      if(it.s.length<=maxCh)lines.push({...it,h:z*1.28});
+      else if(prev&&prev.t=='chord')return null;
+      else{let cur2='';for(const w of it.s.trim().split(/\s+/)){if((cur2+' '+w).trim().length>maxCh&&cur2){lines.push({...it,s:cur2,h:z*1.28});cur2=w}else cur2=(cur2+' '+w).trim()}if(cur2)lines.push({...it,s:cur2,h:z*1.28})}
+    }
+    prev=it;
+  }
+  const blocks=[];let b=[];lines.forEach(l=>{if(l.sec&&b.length){blocks.push(b);b=[]}b.push(l)});if(b.length)blocks.push(b);
+  const cols=[[]];let used=0;
+  const place=l=>{cols[cols.length-1].push(l);used+=l.h};
+  const nextCol=()=>{cols.push([]);used=0};
+  for(const bl of blocks){
+    while(bl.length&&bl[bl.length-1].t=='blank')bl.pop();
+    const bh=bl.reduce((a,l)=>a+l.h,0),gap=used>0?z*.7:0;
+    if(used+gap+bh<=H){if(gap)place({t:'blank',h:gap});bl.forEach(place)}
+    else if(used>0&&bh<=H){nextCol();bl.forEach(place)}
+    else{if(used>0&&bl[0].h+(bl[1]?bl[1].h:0)>H-used)nextCol();else if(used>0)place({t:'blank',h:gap});
+      for(let i=0;i<bl.length;i++){const l=bl[i],need=l.t=='chord'&&bl[i+1]?l.h+bl[i+1].h:l.h;if(used+need>H&&used>0)nextCol();place(l)}}
+  }
+  cols.forEach(c=>{while(c.length&&c[0].t=='blank')c.shift()});
+  return cols.filter(c=>c.length);
+}
+function songFit(items,g,W,H){
+  const GAP=44,ZMAX=34,ZMIN=22;let best=null;
+  for(let n=1;n<=3;n++){const colW=(W-(n-1)*GAP)/n;
+    for(let z=ZMAX;z>=14;z--){const cols=songLayout(items,z,colW,H,g);
+      if(cols&&cols.length<=n){const r={n,z,cols,colW};if(z>=ZMIN)return r;if(!best||z>best.z)best=r;break}}}
+  if(best)return best;
+  const colW=(W-2*GAP)/3,cols=songLayout(items,16,colW,H,g)||songLayout(items,12,colW,H,g)||[];return{n:3,z:16,cols,colW};
+}
+async function makeSongPdf(notes,mode){
+  try{await Promise.all(['400','600','700'].map(w=>document.fonts.load(w+' 30px Outfit')))}catch(e){}
+  const cv=document.createElement('canvas');cv.width=PW;cv.height=PH;const g=cv.getContext('2d'),jp=[];
+  const SANSF="Outfit,'Segoe UI',system-ui,sans-serif",MX=70,W=PW-2*MX,Y0=186,H=PH-Y0-120;
+  const pages=[];
+  for(const nt of notes){
+    const items=songItems(nt.h||''),fit=songFit(items,g,W,H),ttl=(nt.t||'Kanta').trim()||'Kanta';
+    if(!fit.cols.length){pages.push({ttl,fit:{n:1,z:20,cols:[],colW:W},cont:0});continue}
+    for(let i=0;i<fit.cols.length;i+=fit.n)pages.push({ttl,fit:{...fit,cols:fit.cols.slice(i,i+fit.n)},cont:i>0})}
+  const rr=(x,y,w,h,r)=>{g.beginPath();g.moveTo(x+r,y);g.arcTo(x+w,y,x+w,y+h,r);g.arcTo(x+w,y+h,x,y+h,r);g.arcTo(x,y+h,x,y,r);g.arcTo(x,y,x+w,y,r);g.closePath()};
+  for(let p=0;p<pages.length;p++){
+    const pg=pages[p],{fit}=pg;
+    const bg=g.createLinearGradient(0,0,0,PH);bg.addColorStop(0,'#fffbf2');bg.addColorStop(1,'#fff2dd');g.fillStyle=bg;g.fillRect(0,0,PW,PH);
+    const gr=g.createLinearGradient(0,0,PW,0);gr.addColorStop(0,'#34246e');gr.addColorStop(.6,'#6a3f9a');gr.addColorStop(1,'#be5a23');g.fillStyle=gr;g.fillRect(0,0,PW,140);
+    g.textBaseline='top';g.textAlign='left';g.fillStyle='rgba(255,255,255,.8)';g.font='300 22px '+SANSF;g.fillText('\u266A  BCM Notebook & Bible'+(pg.cont?'  \u2022  (tuloy)':''),MX,22);
+    let tz=56;g.font='700 '+tz+'px '+SANSF;while(g.measureText(pg.ttl).width>W&&tz>30){tz-=2;g.font='700 '+tz+'px '+SANSF}
+    let tt=pg.ttl;if(g.measureText(tt).width>W){while(tt.length>4&&g.measureText(tt+'\u2026').width>W)tt=tt.slice(0,-1);tt+='\u2026'}
+    g.fillStyle='#fff';g.fillText(tt,MX,66);
+    const n=fit.n,colW=fit.colW,GAP=44,z=fit.z;
+    fit.cols.forEach((col,ci)=>{
+      const x=MX+ci*(colW+GAP);let y=Y0;
+      if(ci>0){g.fillStyle='rgba(180,140,90,.35)';g.fillRect(x-GAP/2-1,Y0,2,H)}
+      for(const l of col){
+        if(l.t=='blank'){y+=l.h;continue}
+        if(l.t=='sec'){g.font='700 '+Math.round(z*.72)+'px '+SANSF;const lw=g.measureText(l.s.toUpperCase()).width+26;g.fillStyle=l.c;rr(x,y+z*.15,lw,z*1.45,z*.72);g.fill();g.fillStyle='#fff';g.fillText(l.s.toUpperCase(),x+13,y+z*.15+z*.36);y+=l.h;continue}
+        if(l.t=='chord'){g.font='700 '+z+'px '+MONO_CV;g.fillStyle='#b3261e';g.fillText(l.s,x,y+z*.12)}
+        else{g.font='400 '+z+'px '+MONO_CV;g.fillStyle=l.c||'#2a2118';g.fillText(l.s,x,y+z*.12)}
+        y+=l.h;
+      }
+    });
+    g.fillStyle='#e6d3a8';g.fillRect(MX,PH-96,W,2);g.font='22px '+SANSF;g.fillStyle='#9a8466';g.textAlign='center';g.fillText('BCM Notebook & Bible  \u2022  '+(p+1)+' / '+pages.length,PW/2,PH-72);g.textAlign='left';
+    const b64=atob(cv.toDataURL('image/jpeg',.92).split(',')[1]),u=new Uint8Array(b64.length);for(let i=0;i<u.length;i++)u[i]=b64.charCodeAt(i);jp.push(u);await new Promise(r=>setTimeout(r));
+  }
+  return mode=='jpg'?jp:mkpdf(jp);
+}
 const TPL={note:'',msgr:dv(['\u{1F64F} Maayong adlaw, mga igsoon!','','Roma 8:14 "Isulat dinhi ang verse."','','[Isulat dinhi ang mubo nga pagpamalandong o mensahe.]','','\u{1F4CC} Hinumdomi: [isulat ang mubo nga aplikasyon]','','Dios nga mopanalangin kanato tanan! \u{1F49B}','','#BCM #Pagpamalandong']),sermon:dv(['"Isulat dinhi ang mubo nga tema sa sermon"','','Main Text:','Roma 8:14 "Isulat dinhi ang verse."','','PASIUNA','Isulat dinhi ang pasiuna.','','I. UNANG PUNTO','Isulat dinhi ang verse (pananglit: Roma 8:16)','"Ang verse..."','Isulat dinhi ang pasabot sa unang punto.','Illustration','Isulat dinhi ang pananglit o istorya.','','II. IKADUHANG PUNTO','Isulat dinhi ang ikaduha nga punto.','','III. IKATULONG PUNTO','Isulat dinhi ang ikatulo nga punto.','','KONKLUSYON','Isulat dinhi ang katapusan nga mensahe.','','ALTAR CALL','Isulat dinhi ang pag-aghat.','','Closing Quote','"Isulat dinhi ang katapusang kinutlo."']),letter:dv(['Minahal nga igsoon,','','Pagyukbo ug pangomusta diha sa ngalan sa Ginoong Jesu-Cristo. [Isulat dinhi ang sulod sa sulat.]','','Hinaut nga kanunay kang gipanalanginan sa Ginoo.','','Sa Ginoo,','']),reminder:dv(['Mga igsoon, kini usa ka mubo nga pahinumdom:','','[Isulat dinhi ang importante nga mensahe o buluhaton.]','','Palihog dad-a ang inyong Bibliya ug ayaw kalimti ang pag-ampo.']),invite:dv(['Uban sa kalipay, gihangyo ka namo nga mopakigbahin sa among espesyal nga panghitabo.','','[Isulat dinhi ang mubo nga paghulagway sa panghitabo.]','','Kami maghulat kanimo ug sa imong pamilya.']),announce:dv(['Kini usa ka pahibalo alang sa tanang miyembro:','','[Isulat dinhi ang tibuok pahibalo.]','','Salamat ug Dios nga mopanalangin kanato tanan.']),lyrics:dv(['[Verse 1]','Isulat dinhi ang lyrics sa unang verse.','','[Chorus]','Isulat dinhi ang chorus.','','[Verse 2]','Isulat dinhi ang ikaduhang verse.','','[Bridge]','Isulat dinhi ang bridge (kung naa).']),plain:'',thanks:dv(['Minahal nga igsoon,','','Among gipasalamatan ka gikan sa kinahiladman sa among kasingkasing alang sa imong gugma, pag-ampo, ug tabang.','','[Isulat dinhi ang dugang nga mensahe.]','','Dios nga mopanalangin kanimo.'])};
+TPL.lyrics=lyBuild(TPL.lyrics);
+function lyInsert(k){
+  if(cur.lock)return;const b=$('#body');b.focus({preventScroll:true});
+  const n=[...b.querySelectorAll('[data-ly]')].filter(e=>e.dataset.k==k).length;
+  const label=k=='verse'?'Verse '+(n+1):LYC[k][1];
+  let ref=null;if(sr){let x=sr.startContainer;while(x&&x.parentNode!==b)x=x.parentNode;if(x&&x.parentNode===b)ref=x}
+  const d=document.createElement('div');d.innerHTML=lyPill(k,label);const e=document.createElement('div');e.innerHTML='<br>';
+  if(ref&&ref.nextSibling){b.insertBefore(d,ref.nextSibling);b.insertBefore(e,d.nextSibling)}else{b.appendChild(d);b.appendChild(e)}
+  lyColorDom(b);
+  const r=document.createRange();r.selectNodeContents(e);r.collapse(true);const g=getSelection();g.removeAllRanges();g.addRange(r);sr=r.cloneRange();
+  sv(1);
+}
+$$('#tbLy [data-ly]').forEach(b=>{b.onpointerdown=e=>e.preventDefault();b.onclick=()=>lyInsert(b.dataset.ly)});
+$('#lyAuto').onpointerdown=e=>e.preventDefault();
+$('#lyAuto').onclick=()=>{if(cur.lock)return;lyColorDom($('#body'));sv(1);toast('Na-kulayan ang mga seksyon 🎨')};
+$('#lyBook').onclick=async()=>{sv(1);const fl=S.notes.filter(n=>n.type=='lyrics'&&n.f==cur.f).sort((a,b)=>(a.t||'').localeCompare(b.t||''));if(!fl.length)return;toast('Gihimo ang Songbook ('+fl.length+' ka kanta)…');try{const b=await makeSongPdf(fl,'pdf'),f=(S.folders.find(x=>x.id==cur.f)||{}).name||'Songbook';await dl('Songbook-'+f.replace(/[^\w\- ]+/g,'').trim()+'.pdf',b);toast('Na-download ang Songbook ✓')}catch(e){console.error(e);toast('Wala nahimo ang Songbook')}};
+$('#lyClr').onpointerdown=e=>e.preventDefault();
+$('#lyClr').onclick=()=>{if(cur.lock)return;lyClearDom($('#body'));sv(1);toast('Gikuha ang kulay')};
 const today=()=>new Date().toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'});
 function newNote(type){const n={id:uid(),f:fa=='all'?S.folders[0].id:fa,t:TT[type]||'',h:TPL[type]||'',type,meta:(type=='letter'||type=='thanks')?{date:today()}:{},ts:Date.now()};S.notes.unshift(n);save();$('#m3').classList.remove('show');openNote(n.id)}
 $('#tgrid').innerHTML=TYPES.map(t=>`<button data-ty="${t[0]}"><b>${t[1]} ${t[2]}</b><small>${t[3]}</small></button>`).join('');$$('#tgrid [data-ty]').forEach(b=>b.onclick=()=>newNote(b.dataset.ty));$('#m3x').onclick=()=>$('#m3').classList.remove('show');
@@ -442,6 +645,7 @@ const rest=()=>{$('#body').focus({preventScroll:true});if(sr){const s=getSelecti
 const ex=(c,v)=>{if(cur.lock)return;if(!sr||sr.collapsed)toast('I-hold ug pili una ang teksto nga usbon');rest();document.execCommand(c,false,v);sv(1)};
 $$('#ed [data-c]').forEach(b=>{b.onpointerdown=e=>e.preventDefault();b.onclick=()=>ex(b.dataset.c)});$('#qS').onclick=()=>$('#eS').click();$('#qSP').onclick=()=>$('#eSP').click();$$('#qk button').forEach(b=>b.onpointerdown=e=>e.preventDefault());
 $$('#ed [data-hc]').forEach(b=>{b.onpointerdown=e=>e.preventDefault();b.onclick=()=>ex('hiliteColor',b.dataset.hc)});
+$$('#ed [data-fc]').forEach(b=>{b.onpointerdown=e=>e.preventDefault();b.onclick=()=>ex('foreColor',b.dataset.fc)});
 const shrink=f=>new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>{const im=new Image();im.onload=()=>{const s=Math.min(1,1400/Math.max(im.width,im.height)),c=document.createElement('canvas');c.width=Math.round(im.width*s);c.height=Math.round(im.height*s);const g=c.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,c.width,c.height);g.drawImage(im,0,0,c.width,c.height);ok(c.toDataURL('image/jpeg',.85))};im.onerror=no;im.src=r.result};r.onerror=no;r.readAsDataURL(f)});
 async function addImgs(fl){if(cur.lock)return;for(const f of fl){try{const u=await shrink(f),id=uid();try{await idb.set(id,u)}catch(x){}rest();document.execCommand('insertHTML',false,'<div><img data-img="'+id+'" src="'+u+'"></div><div><br></div>');sv(1)}catch(x){toast('Wala ma-attach ang hulagway')}}}
 $('#eImg').onclick=()=>$('#eImgF').click();$('#eImgF').onchange=e=>{addImgs([...e.target.files]);e.target.value=''};
@@ -509,9 +713,9 @@ function blocks(root){const bl=[];let cur=[],cq=0;const fl=()=>{if(cur.length&&c
 (function w(n,st,q){n.childNodes.forEach(c=>{if(c.nodeType==3){if(c.nodeValue){if(!cur.length)cq=q;cur.push({t:c.nodeValue.replace(/\u00a0/g,' '),...st})}return}
 if(c.nodeType!=1)return;const tg=c.tagName;if(tg=='BR'){if(!cur.length)cq=q;cur.push({t:'\n',...st});return}if(tg=='IMG'){fl();bl.push({q:0,r:[],img:c});return}if(/^(SCRIPT|STYLE|SVG)$/.test(tg))return;
 const cs=getComputedStyle(c),s={...st};if(+cs.fontWeight>=600)s.b=1;if(cs.fontStyle=='italic')s.i=1;if((cs.textDecorationLine||'').includes('underline'))s.u=1;
-const bg=cs.backgroundColor;if(cs.display.startsWith('inline')&&bg&&bg!='transparent'&&bg!='rgba(0, 0, 0, 0)'&&!/^rgb\((2[45]\d), (2[45]\d), (2[45]\d)\)$/.test(bg))s.h=bg;
+if((tg=='FONT'&&c.getAttribute('color'))||(c.style&&c.style.color))s.col=cs.color;const bg=cs.backgroundColor;if(cs.display.startsWith('inline')&&bg&&bg!='transparent'&&bg!='rgba(0, 0, 0, 0)'&&!/^rgb\((2[45]\d), (2[45]\d), (2[45]\d)\)$/.test(bg))s.h=bg;
 const iq=tg=='BLOCKQUOTE';if(iq||BLK.test(tg)){fl();if(tg=='LI'){cq=q;cur.push({t:'\u2022 ',...s})}w(c,s,iq?1:q);fl()}else w(c,s,q)})})(root,{},0);fl();return bl}
-const pasteTxt=t=>document.execCommand('insertHTML',false,t.split(/\r?\n/).map(l=>'<div>'+(l.trim()?esc(l):'<br>')+'</div>').join(''));
+const pasteTxt=t=>{const ch=chordPaste(t);document.execCommand('insertHTML',false,ch!=null?ch:t.split(/\r?\n/).map(l=>'<div>'+(l.trim()?esc(l):'<br>')+'</div>').join(''));if(ch!=null&&cur.type=='lyrics')lyColorDom($('#body'))};
 $('#body').addEventListener('paste',e=>{const fl=[...(e.clipboardData&&e.clipboardData.files||[])].filter(f=>/^image\//.test(f.type));if(fl.length){e.preventDefault();addImgs(fl);return}const t=e.clipboardData&&e.clipboardData.getData('text/plain');if(t!=null&&t!==''){e.preventDefault();pasteTxt(t);sv(1)}});
 function parseNote(title,noInj){
 const ROM=/^(XV|XIV|XIII|XII|XI|X|IX|VIII|VII|VI|V|IV|III|II|I)\.\s+\S/,RF=String.raw`(?:[1-3]\s)?[A-Za-z\u00C0-\u00FF'\u2019]+(?:\s[A-Za-z\u00C0-\u00FF'\u2019]+)?\s\d+:\d+(?:[-\u2013]\d+)?`,REF=new RegExp('^'+RF+'$'),REFQ=new RegExp('^('+RF+')\\s*(["\\u201C].*)$'),
@@ -527,7 +731,7 @@ let mode=0,pk='';const kinds=list.map(b=>{const t=b.tx;let k;
 if(b.img)k='img';else if(!t)k='sp';else if(b.q)k='vq';else if(ROM.test(t)){k='h1';mode=0}else if(CAPS(t)){k='h2';mode=0}else if(LAB.test(t.replace(/:$/,'').toLowerCase())){k='lab';mode=1}else if(REFQ.test(t.replace(EM,'')))k='v';else if(ARRS(t))k='steps';else if(STAT(t))k='stat';else if(TAGS(t))k='tags';else if(REF.test(t))k='vr';else if(/^["\u201C]/.test(t)&&pk=='vr')k='vt';else if(/^[\u2022*-]\s/.test(t))k='li';else if(EM.test(t))k='em';else if(/^["\u201C].{50,}["\u201D]$/.test(t))k='pq';else k=mode?'c':'p';
 if(k!='sp')pk=k;return k});
 list.forEach((b,i)=>{if(kinds[i]=='v'){const m=b.tx.replace(EM,'').match(REFQ);b.ref=m[1];b.vt=m[2]}});if(!noInj&&$('#eStudy')&&$('#eStudy').checked)injectStudy(list,kinds);return{list,kinds}}
-async function makePdf(mode){try{await Promise.all(['300','400','500','600'].map(w=>document.fonts.load(w+' 30px Outfit')))}catch(e){}const cv=document.createElement('canvas');cv.width=PW;cv.height=PH;const g=cv.getContext('2d');
+async function makePdf(mode){if((cur.type||'note')=='lyrics')return makeSongPdf([cur],mode);try{await Promise.all(['300','400','500','600'].map(w=>document.fonts.load(w+' 30px Outfit')))}catch(e){}const cv=document.createElement('canvas');cv.width=PW;cv.height=PH;const g=cv.getContext('2d');
 const EM=/^(?:\p{Extended_Pictographic}\uFE0F?(?:\u200D\p{Extended_Pictographic}\uFE0F?)*)\s*/u;const BF=(cur&&cur.font)||((cur.type=='invite')?"'Playfair Display',Georgia,serif":SERIF);try{await Promise.all(['400','600'].map(w=>document.fonts.load(w+' 30px '+BF.split(',')[0])))}catch(e){}
 const title=($('#et').value||'Walay titulo').trim(),fol=(S.folders.find(f=>f.id==cur.f)||{}).name||'',dt=new Date(cur.ts).toLocaleDateString();
 const{list,kinds}=parseNote(title);for(const b of list)if(b.img)b.im=await new Promise(ok=>{const i=new Image();i.onload=()=>ok(i);i.onerror=()=>ok(null);i.src=b.img.src});
@@ -899,7 +1103,7 @@ function st(){const p=today();if(!S.dev||S.dev.n!==p.n||!Array.isArray(S.dev.r))
 const cnt=()=>st().r.filter(Boolean).length;
 function mark(){$('#bDev').classList.toggle('dn',cnt()==3)}
 function goRead(r){stopFx();$('#mDev').classList.remove('show');$('#mDevM').classList.remove('show');$('nav button[data-t="read"]').click();bi=r[0];ci=r[1];clearSel();chap()}
-function openDev(){
+function openDev(){pnRender();
   const p=today(),s=st();
   $('#dvD').textContent=p.label;
   const dn=rows(p).filter((x,i)=>s.r[i]).map(x=>esc(nm(x[1])));
@@ -963,11 +1167,12 @@ const WD=['Lun','Mar','Miy','Huw','Biy','Sab','Dom'],WDF=['Lunes','Martes','Miye
 const DL=()=>S.dlog=S.dlog||{},ML=()=>S.mlog=S.mlog||{};
 const wsOf=n=>n-((new Date(n*864e5).getUTCDay()+6)%7);
 if(S.dstart==null){S.dstart=today().n;save()}
-function wkHtml(log,ws,tn,miss){let h='';for(let i=0;i<7;i++){const d=ws+i,ok=log[d],c=ok?'ok':d==tn?'td':(miss&&d<tn&&d>=S.dstart)?'ms':'';h+=`<i class="${c}"><em>${ok?'✓':c=='ms'?'✕':d==tn?'•':''}</em><small>${WD[i]}</small></i>`}return h}
+function wkHtml(log,ws,tn,miss,alt){let h='';for(let i=0;i<7;i++){const d=ws+i,ok=log[d],am=!ok&&alt&&alt[d],c=ok?'ok':am?'mn':d==tn?'td':(miss&&d<tn&&d>=S.dstart)?'ms':'';h+=`<i class="${c}"><em>${ok||am?'✓':c=='ms'?'✕':d==tn?'•':''}</em><small>${WD[i]}</small></i>`}return h}
+const rd=d=>DL()[d]||ML()[d];
 function renderWk(){
   const tn=today().n,ws=wsOf(tn);
-  $('#wkR').innerHTML=wkHtml(DL(),ws,tn,1);$('#mnR').innerHTML=wkHtml(ML(),ws,tn,0);
-  let k=0,d=DL()[tn]?tn:tn-1;while(DL()[d]){k++;d--}
+  $('#wkR').innerHTML=wkHtml(DL(),ws,tn,1,ML());$('#mnR').innerHTML=wkHtml(ML(),ws,tn,0);
+  let k=0,d=rd(tn)?tn:tn-1;while(rd(d)){k++;d--}
   $('#wkS').textContent=k?'🔥 '+k+' ka adlaw nga sunod-sunod':'Sugdi karon ang imong streak';
   const mb=$('#mnB'),md=!!ML()[tn];mb.textContent=md?'✅ Natala na karon':'✋ Nakabasa ko karon';mb.disabled=md;
 }
@@ -987,19 +1192,19 @@ const rnd=(L,k)=>{let i;do{i=Math.floor(Math.random()*L.length)}while(i===S[k]&&
 function showWeekWin(ws){
   const M=$('#mDevM'),w=rnd(WKWIN,'wkLast');stopFx();M.classList.remove('sad');M.classList.add('win');
   $('#dmT').textContent=w.t;$('#dmB').innerHTML=w.b+'<br><br>🙏 <b>Nahuman nimo ang pagbasa karon. Apan sa dili pa ka mopadayon, ayaw kalimot sa pag-ampo alang sa pagtapos.</b>';
-  $('#dmL').innerHTML='<div class="wk">'+wkHtml(DL(),ws,ws+6,1)+'</div><p>'+w.p+'</p>';
+  $('#dmL').innerHTML='<div class="wk">'+wkHtml(DL(),ws,ws+6,1,ML())+'</div><p>'+w.p+'</p>';
   $('#dmX').textContent='Amen 🙏';M.classList.add('show');runFx('epic');
 }
 function showWeekMiss(ws,miss){
   const M=$('#mDevM');stopFx();M.classList.remove('win');M.classList.add('sad');
   $('#dmT').textContent='💙 Nagkulang Ka Karong Simana';
   $('#dmB').innerHTML='Gikasubo nako nga nagkulang ka sa pag-devotion niining nangagi nga simana. Wala nahuman: <b>'+miss.join(', ')+'</b>.<br><br>Apan ayaw ka ma-discourage! Padayon lang, kay dili ka pasagdan sa Dios. Keep praying! 🙏';
-  $('#dmL').innerHTML='<div class="wk">'+wkHtml(DL(),ws,ws+7,1)+'</div><p>Ang bag-ong simana usa ka bag-ong higayon. Sugdi karon — usa ka kapitulo matag adlaw.</p>';
+  $('#dmL').innerHTML='<div class="wk">'+wkHtml(DL(),ws,ws+7,1,ML())+'</div><p>Ang bag-ong simana usa ka bag-ong higayon. Sugdi karon — usa ka kapitulo matag adlaw.</p>';
   $('#dmX').textContent='Padayon ta 💪';M.classList.add('show');
 }
 function showManual(){
   const M=$('#mDevM'),tn=today().n;stopFx();M.classList.remove('sad');M.classList.add('win');
-  $('#dmT').textContent='🙏 Salamat sa Imong Pagbasa!';$('#dmB').innerHTML=rnd(MAN,'mnLast');
+  $('#dmT').textContent='🙏 Salamat sa Imong Pagbasa!';$('#dmB').innerHTML=rnd(MAN,'mnLast')+'<br><br>🤍 <i>Unta tinuod ang imong gipislit, ha. Dili ko makabantay kanimo, apan ang Dios nakakita sa kasingkasing. 😊</i>';pnSync();
   $('#dmL').innerHTML='<div class="wk">'+wkHtml(ML(),wsOf(tn),tn,0)+'</div>';
   $('#dmX').textContent='Amen 🙏';M.classList.add('show');runFx('gold');
 }
@@ -1060,7 +1265,7 @@ function showMsg(i){
     $('#dmT').textContent=w.t;
     const tn=today().n;
     $('#dmB').innerHTML=w.b+'<br><br>Nahuman nimo ang pagbasa karon: <b>'+R.map(x=>esc(nm(x[1]))).join(', ')+'</b>.<br><br>🙏 <b>Apan sa dili pa ka mopadayon, ayaw kalimot sa pag-ampo alang sa pagtapos</b> sa imong devotion.<br><br>'+w.p;
-    L.innerHTML='<div class="wk">'+wkHtml(DL(),wsOf(tn),tn,1)+'</div><p>✅ Awtomatiko nang na-✓ ang adlaw karon sa imong devotion karong simana.</p>';
+    L.innerHTML='<div class="wk">'+wkHtml(DL(),wsOf(tn),tn,1,ML())+'</div><p>✅ Awtomatiko nang na-✓ ang adlaw karon sa imong devotion karong simana.</p>';
     $('#dmX').textContent='Amen 🙏';
     win=w;
   }else{
@@ -1076,15 +1281,82 @@ $('#bDev').onclick=openDev;
 $('#dvX').onclick=()=>$('#mDev').classList.remove('show');
 $('#dmX').onclick=()=>{stopFx();$('#mDevM').classList.remove('show')};
 $('#dvDone').onclick=()=>{const i=+$('#dvBar').dataset.i,s=st();s.r[i]=1;let wk=0;
-  if(cnt()==3){const tn=today().n,ws=wsOf(tn);DL()[tn]=1;if([0,1,2,3,4,5,6].every(k=>DL()[ws+k])&&S.wkWin!==ws){S.wkWin=ws;wk=ws}}
-  save();mark();devBar();renderWk();wk?showWeekWin(wk):showMsg(i)};
+  if(cnt()==3){const tn=today().n,ws=wsOf(tn);DL()[tn]=1;if([0,1,2,3,4,5,6].every(k=>rd(ws+k))&&S.wkWin!==ws){S.wkWin=ws;wk=ws}}
+  save();mark();devBar();renderWk();pnSync();wk?showWeekWin(wk):showMsg(i)};
 $$('nav button').forEach(b=>b.addEventListener('click',()=>setTimeout(devBar,0)));
 window.devBar=devBar;window.devPlan=plan;
 mark();
+// ---- Push notification (phone reminders) ----
+// I-paste dinhi ang URL sa imong Cloudflare Worker (tan-awa ang PUSH-SETUP.md). Kung wala, tagoon ang feature.
+const PUSH_URL='';
+const VAPID_PUB='BBYDMbs0OKHmjAG92g-JXQUpyR3ZHQkzDWbC_XWmIe5FCKA_r9ClIES6qaBG9Rq010h4_NzAkyrkpyg64HUxbhk';
+const u8k=b=>{const p='='.repeat((4-b.length%4)%4),r=atob((b+p).replace(/-/g,'+').replace(/_/g,'/'));return Uint8Array.from(r,c=>c.charCodeAt(0))};
+const pnSupported=()=>'serviceWorker' in navigator&&'PushManager' in window&&'Notification' in window;
+const isIOS=/iphone|ipad|ipod/i.test(navigator.userAgent);
+const isStandalone=()=>window.matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+async function pnGetSub(){try{const reg=await navigator.serviceWorker.ready;return await reg.pushManager.getSubscription()}catch(e){return null}}
+async function pnPost(path,body){try{const r=await fetch(PUSH_URL+path,{method:'POST',headers:{'Content-Type':'text/plain'},body:JSON.stringify(body)});return r.ok}catch(e){return false}}
+async function pnSync(){
+  if(!PUSH_URL||!pnSupported()||Notification.permission!=='granted')return;
+  const sub=await pnGetSub();if(!sub)return;
+  const n=today().n;
+  pnPost('/sync',{endpoint:sub.endpoint,tz:-new Date().getTimezoneOffset(),done:rd(n)?n:0});
+}
+async function pnRender(){
+  const box=$('#pnBox');if(!PUSH_URL){box.style.display='none';return}
+  box.style.display='';const b=$('#pnB'),t=$('#pnT'),st=$('#pnS');
+  if(!pnSupported()||(isIOS&&!isStandalone())){
+    b.style.display='none';st.textContent='';
+    t.textContent=isIOS?'Sa iPhone/iPad: i-tap ang Share, unya "Add to Home Screen". Ablihi ang app gikan sa Home Screen, unya i-on ang pahinumdom dinhi.':'Dili suportado sa browser nga imong gigamit ang notification.';return}
+  b.style.display='';
+  if(Notification.permission==='denied'){b.style.display='none';st.textContent='🚫 Gi-block';t.textContent='Gi-block ang notification sa browser settings. I-allow ang notification para sa kining site, unya balika.';return}
+  const sub=await pnGetSub();
+  if(sub&&Notification.permission==='granted'){st.textContent='✅ Naka-on';b.textContent='🔕 I-off ang pahinumdom';b.classList.remove('pri')}
+  else{st.textContent='';b.textContent='🔔 I-on ang pahinumdom';b.classList.add('pri')}
+}
+$('#pnB').onclick=async()=>{
+  const b=$('#pnB');b.disabled=true;
+  try{
+    const sub=await pnGetSub();
+    if(sub&&Notification.permission==='granted'){await pnPost('/unsub',{endpoint:sub.endpoint});await sub.unsubscribe();toast('Gi-off ang pahinumdom')}
+    else{
+      const perm=await Notification.requestPermission();
+      if(perm!=='granted'){toast('Wala gi-allow ang notification');}
+      else{
+        const reg=await navigator.serviceWorker.ready;
+        const ns=await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:u8k(VAPID_PUB)});
+        const ok=await pnPost('/sync',{endpoint:ns.endpoint,tz:-new Date().getTimezoneOffset(),done:rd(today().n)?today().n:0});
+        toast(ok?'Naka-on na ang pahinumdom ✅':'Naka-on, apan wala maka-konek sa server');
+      }
+    }
+  }catch(e){toast('Wala ma-on: '+(e&&e.message||'error'))}
+  b.disabled=false;pnRender();
+};
+setTimeout(pnSync,2500);document.addEventListener('visibilitychange',()=>{if(!document.hidden)pnSync()});
+// pahinumdom sa gabii: kung wala pa natala ang pagbasa karon (7 PM padayon)
+const EVE=19;
+function showEve(){
+  const M=$('#mDevM'),L=$('#dmL'),tn=today().n;stopFx();M.classList.remove('win','sad');
+  $('#dmT').textContent='🌙 Nakabasa ka ba karon?';
+  $('#dmB').innerHTML='Wala pa natala ang imong pagbasa karong adlawa. Kung nagbasa ka sa Bibliya (bisan dili pinaagi sa devotional), pislita ang unang button. Kung wala pa, basaha una ang devotional, ug ayaw kalimot sa pag-ampo. 🙏';
+  L.innerHTML='';
+  const y=document.createElement('button');y.className='pri';y.textContent='✋ Oo, nakabasa ko';
+  y.onclick=()=>{ML()[tn]=1;save();renderWk();showManual()};
+  const n=document.createElement('button');n.textContent='📖 Basahon nako karon';
+  n.onclick=()=>{M.classList.remove('show');openDev()};
+  L.appendChild(y);L.appendChild(n);
+  $('#dmX').textContent='Sa ulahi na lang';M.classList.add('show');
+}
+function eveCheck(){
+  const t=today();
+  if(new Date().getHours()<EVE||S.eveSeen===t.n||rd(t.n)||curI>=0||document.querySelector('.modal.show'))return;
+  S.eveSeen=t.n;save();showEve();
+}
+setInterval(eveCheck,60000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)setTimeout(eveCheck,800)});setTimeout(eveCheck,3000);
 // awtomatik nga mo-pop up kausa matag adlaw
 const t=today();if(S.devSeen!==t.n){S.devSeen=t.n;save();setTimeout(openDev,500)}
 // check sa miaging simana: kung naay absent, mo-pop up ang pagdasig
 {const pw=wsOf(today().n)-7;
- if(S.wkSeen!==pw){S.wkSeen=pw;const miss=[];let tr=0;for(let i=0;i<7;i++){const d=pw+i;if(d>=S.dstart){tr++;if(!DL()[d])miss.push(WDF[i])}}save();if(tr&&miss.length)setTimeout(()=>showWeekMiss(pw,miss),1100)}}
+ if(S.wkSeen!==pw){S.wkSeen=pw;const miss=[];let tr=0;for(let i=0;i<7;i++){const d=pw+i;if(d>=S.dstart){tr++;if(!rd(d))miss.push(WDF[i])}}save();if(tr&&miss.length)setTimeout(()=>showWeekMiss(pw,miss),1100)}}
 })();
 </script></body></html>
