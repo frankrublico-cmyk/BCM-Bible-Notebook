@@ -257,13 +257,56 @@ header button{display:inline-flex;align-items:center;justify-content:center;padd
 #home .ic img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 6px 8px rgba(0,0,0,.5));transition:transform .25s}
 #home .cd:hover .ic img{transform:scale(1.1) rotate(-3deg)}
 #home .cr{width:104px;height:104px;object-fit:contain}
+</style><style>
+/* ===== Bible picker + bottom nav ===== */
+:root{--on:#fff}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--on:#1d1204}}
+:root[data-theme=dark]{--on:#1d1204}
+.pkb{flex:1 1 150px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:700;font-size:16px;padding:9px 14px;border-radius:12px;border:1.5px solid var(--ac);color:var(--ac);background:linear-gradient(135deg,var(--card),transparent),var(--card);box-shadow:0 2px 10px rgba(0,0,0,.12);min-width:0}
+.pkb span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pkb i{font-style:normal;opacity:.8}
+#read .bar #pv,#read .bar #nx{min-width:44px}
+#rdNav{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(max(var(--nvb,0px),env(safe-area-inset-bottom,0px)) + 12px);z-index:7;display:flex;gap:6px;padding:6px;border-radius:999px;background:var(--card);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--bd);box-shadow:0 8px 28px rgba(0,0,0,.32);width:min(540px,calc(100% - 20px))}
+#rdNav button{border-radius:999px;min-height:48px;font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center;gap:7px}
+#nvP,#nvN{flex:0 0 auto;padding:0 20px;background:var(--ac);color:var(--on);border-color:var(--ac)}
+#nvP b,#nvN b{font-size:13px}
+#nvC{flex:1;min-width:0}#nvC span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#rdNav button:disabled{opacity:.35;cursor:default}
+body.actOn #rdNav{display:none}
+#pkM{position:fixed;inset:0;z-index:35;background:rgba(8,6,20,.58);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);display:none;align-items:flex-end;justify-content:center}
+#pkM.show{display:flex}
+.pks{width:100%;max-width:760px;max-height:88vh;max-height:88dvh;background:var(--bg);color:var(--tx);border:1px solid var(--bd);border-radius:24px 24px 0 0;display:flex;flex-direction:column;gap:10px;padding:14px 14px calc(12px + env(safe-area-inset-bottom,0px));box-shadow:0 -12px 44px rgba(0,0,0,.45);animation:pkUp .26s ease;position:relative;overflow:hidden}
+.pks::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(90% 60% at 0% 0%,var(--g1),transparent 60%),radial-gradient(80% 60% at 100% 0%,var(--g2),transparent 60%);opacity:.55}
+.pks>*{position:relative;z-index:1}
+@keyframes pkUp{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
+@media(min-width:760px){#pkM{align-items:center}.pks{border-radius:24px;max-height:82vh}}
+.pkh{display:flex;align-items:center;justify-content:space-between;font-size:18px}
+.pkh button{width:38px;height:38px;border-radius:50%;padding:0}
+#pkTabs{display:flex;gap:6px;background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:4px}
+#pkTabs button{flex:1;border:0;background:transparent;border-radius:12px;display:flex;flex-direction:column;align-items:center;gap:1px;padding:6px 4px;line-height:1.15;min-width:0}
+#pkTabs small{font-size:11px;opacity:.7;text-transform:uppercase;letter-spacing:.6px}
+#pkTabs span{font-weight:800;font-size:16px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#pkTabs button.on{background:var(--ac);color:var(--on);box-shadow:0 3px 12px rgba(0,0,0,.25)}
+#pkSr{width:100%;font-size:16px}
+#pkB{overflow-y:auto;overscroll-behavior:contain;position:relative;flex:1;min-height:160px;padding:2px 2px 6px;-webkit-overflow-scrolling:touch}
+.pkg{font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:var(--ac);margin:12px 2px 8px}.pkg:first-child{margin-top:2px}
+.pkt{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:8px}
+.pkn{display:grid;grid-template-columns:repeat(auto-fill,minmax(58px,1fr));gap:8px}
+.pkt button,.pkn button{background:var(--card);border:1px solid var(--bd);border-radius:14px;min-height:48px;font-weight:600;padding:6px 8px;transition:transform .12s,background .12s;line-height:1.15}
+.pkn button{min-height:54px;font-size:18px;font-weight:700}
+.pkt button:active,.pkn button:active{transform:scale(.94)}
+.pkt button.cur,.pkn button.cur{background:var(--ac);color:var(--on);border-color:var(--ac);box-shadow:0 4px 14px rgba(0,0,0,.28)}
+.pkt button:hover:not(.cur),.pkn button:hover:not(.cur){border-color:var(--ac)}
+.pkhint{font-size:13px;color:var(--mu);margin:0 2px 10px}
+#pkF{display:flex}#pkF button{flex:1;min-height:50px;font-weight:700;border-radius:14px}
+@keyframes pkF{0%,65%{background:rgba(255,196,60,.6)}100%{background:transparent}}
+.v.pkf{animation:pkF 1.9s ease}
 </style></head><body class="bg0">
 <div id="home"><div class="au"><i></i><i></i><i></i></div><div class="sp" id="hSp"></div><div class="w"><div class="hero"><img class="cr" src="icons/logo.png" alt="BCM"><div class="gr" id="hGr"></div><h2>BCM Notebook &amp; Bible</h2><div class="sb">Ang Pulong sa Dios, tapad nimo matag adlaw</div></div><div class="vd"><small>✦ Bersikulo karon</small><q id="hVq"></q><em id="hVr"></em></div><div class="gd"><button class="cd wide" data-h="bDev" style="--c:#ffb454;--c2:rgba(255,180,84,.45);--c3:#e0661f;animation-delay:0.15s"><div class="ic"><img src="icons/amen-praying-hands.png" alt=""></div><div><b>Devotional Karon</b><span id="hDvS">Basaha ang gisugo karong adlawa</span></div></button><button class="cd" data-h="read" style="--c:#7b8cff;--c2:rgba(123,140,255,.45);--c3:#4b3fd6;animation-delay:0.23s"><div class="ic"><img src="icons/bible.png" alt=""></div><div><b>Bibliya</b><span>Cebuano, Tagalog, KJV, NIV</span></div></button><button class="cd" data-h="find" style="--c:#2fd0c4;--c2:rgba(47,208,196,.45);--c3:#0f8f9a;animation-delay:0.31s"><div class="ic"><img src="icons/search.png" alt=""></div><div><b>Pangita</b><span>Pangitaa ang bersikulo</span></div></button><button class="cd" data-h="note" style="--c:#ff7ab6;--c2:rgba(255,122,182,.45);--c3:#b3326f;animation-delay:0.39s"><div class="ic"><img src="icons/notebook.png" alt=""></div><div><b>Notebook</b><span>Notes, letters, lyrics</span></div></button><button class="cd" data-h="aiSer" style="--c:#ffd670;--c2:rgba(255,214,112,.45);--c3:#c9871a;animation-delay:0.47s"><div class="ic"><img src="icons/microphone.png" alt=""></div><div><b>Biblical Sermon</b><span>Himoa ang sermon nga outline</span></div></button><button class="cd" data-h="nPdf" style="--c:#9be36b;--c2:rgba(155,227,107,.4);--c3:#3f9a2f;animation-delay:0.55s"><div class="ic"><img src="icons/pdf.png" alt=""></div><div><b>Mga PDF</b><span>I-upload ug tan-awa sa app</span></div></button><button class="cd" data-h="bell" style="--c:#c58bff;--c2:rgba(197,139,255,.45);--c3:#6d35c9;animation-delay:0.63s"><div class="ic"><img src="icons/notification-bell.png" alt=""></div><div><b>Pahinumdom</b><span>I-on ang notification matag adlaw</span></div></button></div><div class="ft">Breaking Chain Ministry</div></div></div>
 
 <header><img src="icons/logo.png" width="34" height="34" alt="Logo" style="flex:none"><h1>BCM Notebook &amp; Bible</h1><button id="bTh" title="Dark/Light"><img class="bi bl" src="icons/dark-light-toggle.png" alt=""></button><button id="bSet" title="Setting"><img class="bi bl" src="icons/settings.png" alt=""></button></header>
 <nav><button data-t="read" class="on"><img class="bi" src="icons/bible.png" alt=""> Bibliya</button><button data-t="find"><img class="bi" src="icons/search.png" alt=""> Pangita</button><button data-t="note"><img class="bi" src="icons/notebook.png" alt=""> Notebook</button><button id="bDev" class="dvB" title="Daily Devotional"><img class="bi" src="icons/amen-praying-hands.png" alt=""> Karon</button></nav>
 <main>
-<section id="read"><div class="bar"><select id="sV" title="Bersyon"><option value="ceb">Cebuano</option><option value="tgl">Tagalog (Ang Malayang Biblia)</option><option value="tab">Bible Tagalog</option><option value="kjv">KJV (English)</option><option value="niv">NIV (English)</option><option value="nlt">NLT (English, online)</option></select><select id="sB"></select><select id="sC" style="max-width:90px"></select><button id="pv">◀</button><button id="nx">▶</button></div><div class="card" id="vs"></div></section>
+<section id="read"><div class="bar"><select id="sV" title="Bersyon"><option value="ceb">Cebuano</option><option value="tgl">Tagalog (Ang Malayang Biblia)</option><option value="tab">Bible Tagalog</option><option value="kjv">KJV (English)</option><option value="niv">NIV (English)</option><option value="nlt">NLT (English, online)</option></select><select id="sB" class="hide"></select><select id="sC" class="hide"></select><button id="pk" class="pkb" title="Pili ug libro, kapitulo ug bersikulo"><span id="pkT">…</span><i>▾</i></button><button id="pv" title="Miaging kapitulo">◀</button><button id="nx" title="Sunod nga kapitulo">▶</button></div><div class="card" id="vs"></div><div id="rdNav"><button id="nvP" title="Miaging kapitulo"><b>◀</b><span>Balik</span></button><button id="nvC" title="Pili ug libro / kapitulo / bersikulo"><span id="nvT">…</span></button><button id="nvN" title="Sunod nga kapitulo"><span>Sunod</span><b>▶</b></button></div></section>
 <section id="find" class="hide"><div class="bar"><input type="search" id="q" placeholder="Pangita: pulong o verse (pananglit: gugma, o Juan 3:16)" style="flex:1"><button class="pri" id="go">Pangita</button></div><p class="mu" id="qi">Pagsulat og usa o daghang pulong nga imong hinumdoman gikan sa verse. Dili kinahanglan tul-id ang spelling sa mga asoy (accent).</p><div class="card hide" id="rs"></div></section>
 <section id="note" class="hide"><div class="chips" id="fc"></div><div class="bar"><button class="pri" id="nn">＋ Bag-ong Note</button><button id="nPdf" title="Mag-upload og PDF nga gipadala sa friends"><img class="bi" src="icons/pdf.png" alt=""> Upload PDF</button><input type="file" id="nPdfF" accept="application/pdf,.pdf" multiple class="hide"><button id="aiSer"><img class="bi" src="icons/microphone.png" alt=""> Biblical Sermon</button><button id="rf"><img class="bi" src="icons/pencil.png" alt=""> Ilis ngalan</button><button id="df"><img class="bi" src="icons/trash-bin.png" alt=""> Papas folder</button><input type="search" id="ns" placeholder="Pangita sa notes…" style="flex:1"></div><div id="nl"></div></section>
 </main>
@@ -302,6 +345,7 @@ header button{display:inline-flex;align-items:center;justify-content:center;padd
 <canvas id="dvFx"></canvas>
 <div id="dvDock"><div id="dvPop"></div><div id="dvTick"><div id="dvTk"></div></div><div id="dvBar"><span id="dvBt"></span><button class="pri" id="dvDone">✅ Nahuman na nako</button></div></div>
 <div id="toast"></div>
+<div id="pkM"><div class="pks" role="dialog" aria-label="Pili ug basahon"><div class="pkh"><b>📖 Pili ug Basahon</b><button id="pkX" title="Isira">✕</button></div><div id="pkTabs"><button data-t="b"><small>Libro</small><span id="pkTb">-</span></button><button data-t="c"><small>Kapitulo</small><span id="pkTc">-</span></button><button data-t="v"><small>Bersikulo</small><span>☰</span></button></div><input type="search" id="pkSr" placeholder="🔎 Pangita ug libro…" autocomplete="off"><div id="pkB"></div><div id="pkF"><button class="pri" id="pkGo"></button></div></div></div>
 <script>
 if(typeof myBibleData=='undefined'){document.body.innerHTML='<p style="padding:24px">Wala makita ang <b>cebuano_bible.js</b>. Ibutang kini sa parehas nga folder sa index.html.</p>';throw 0}
 const B=(()=>{const o=[];for(const b of myBibleData.books){const cs=[];for(const c of b.chapters){const a=[];for(const v of c.verses){const m=String(v.verse).match(/^(\d+)(?:\s*[-\u2013]\s*(\d+))?/),n=m?+m[1]:a.length+1,e=m&&m[2]?+m[2]:n;while(a.length<n-1)a.push('');a[n-1]=(v.text||'').trim();while(a.length<e)a.push('')}cs.push(a)}o.push({n:b.name,c:cs})}return o})();
@@ -341,7 +385,7 @@ function nltParse(h){h=String(h);const m=[...h.matchAll(/<span[^>]*class="[^"]*\
 async function nltLoad(b,c){const k=b+'.'+c;if(NL[k])return;try{const q=await idb.get('nlt:'+k);if(q&&q.length){NL[k]=q;return}}catch(e){}const nm=NLTN[B[b].e]||B[b].e.replace(/^III /,'3').replace(/^II /,'2').replace(/^I /,'1').replace(/\s+/g,''),r=await fetch('https://api.nlt.to/api/passages?ref='+encodeURIComponent(nm+'.'+(c+1))+'&version=NLT&key='+encodeURIComponent(nltKey()));if(!r.ok)throw new Error('HTTP '+r.status);const a=nltParse(await r.text());if(!a||!a.some(x=>x))throw new Error('Wala mabasa ang format sa NLT');NL[k]=a;try{await idb.set('nlt:'+k,a)}catch(e){}}
 async function verLoad(ver,b,c){if(ver=='nlt')return nltLoad(b,c);await loadVer(ver);if(!getCh(ver,b,c))throw new Error('Wala pa ang '+B[b].n+' '+(c+1)+' sa '+VSH[ver])}
 function renderVs(){const a=VER!='ceb'&&getCh(VER,bi,ci),n=Math.max(B[bi].c[ci].length,a?a.length:0);let h='',hide=0;if(VER!='ceb'&&!a){if(NLE)h='<p class="mu">\u26A0\uFE0F '+esc(NLE)+'. Cebuano ang gipakita.</p>';else{h='<p class="mu">\u23F3 Gikuha ang '+VSH[VER]+'\u2026</p>';hide=1}}$('#vs').innerHTML=h+(hide?'':Array.from({length:n},(_,v)=>row(bi,ci,v)).join(''))+(VER!='ceb'&&a?'<p class="mu" style="font-size:12px;margin-top:14px">'+esc(VCR[VER]||'')+'</p>':'')}
-function chap(){setTimeout(()=>window.devBar&&window.devBar(),0);window.__eng=ENGV(VER);relabel('#sB',window.__eng);$('#sC').innerHTML=B[bi].c.map((_,i)=>`<option value="${i}">${i+1}</option>`).join('');$('#sC').value=ci;$('#sB').value=bi;$('#sV').value=VER;NLE=null;renderVs();scrollTo(0,0);if(VER!='ceb'&&!getCh(VER,bi,ci)){const b0=bi,c0=ci,v0=VER;verLoad(v0,b0,c0).then(()=>{if(bi==b0&&ci==c0&&VER==v0)renderVs()},e=>{NLE=String(e.message||e);if(bi==b0&&ci==c0&&VER==v0)renderVs()})}}
+function chap(){setTimeout(()=>window.devBar&&window.devBar(),0);window.__eng=ENGV(VER);relabel('#sB',window.__eng);$('#sC').innerHTML=B[bi].c.map((_,i)=>`<option value="${i}">${i+1}</option>`).join('');$('#sC').value=ci;$('#sB').value=bi;$('#sV').value=VER;pkLabel();NLE=null;renderVs();scrollTo(0,0);if(VER!='ceb'&&!getCh(VER,bi,ci)){const b0=bi,c0=ci,v0=VER;verLoad(v0,b0,c0).then(()=>{if(bi==b0&&ci==c0&&VER==v0)renderVs()},e=>{NLE=String(e.message||e);if(bi==b0&&ci==c0&&VER==v0)renderVs()})}}
 $('#sV').onchange=e=>{VER=VS.includes(e.target.value)?e.target.value:'ceb';S.set.ver=VER;save();clearSel();chap()};$('#oNlt').value=S.set.nlt||'';$('#oNlt').oninput=()=>{S.set.nlt=$('#oNlt').value.trim();save()};
 $('#sB').onchange=e=>{bi=+e.target.value;ci=0;clearSel();chap()};$('#sC').onchange=e=>{ci=+e.target.value;clearSel();chap()};
 $('#nx').onclick=()=>{if(ci<B[bi].c.length-1)ci++;else if(bi<B.length-1){bi++;ci=0}clearSel();chap()};
@@ -1228,7 +1272,7 @@ $('#dvTk').addEventListener('animationend',e=>{if(e.animationName=='dvTk'&&curI>
 function layout(){
   const act=$('#act'),dk=$('#dvDock'),a=act.classList.contains('show')?act.offsetHeight:0;
   dk.style.bottom=a+'px';dk.style.paddingBottom=a?'0':'env(safe-area-inset-bottom,0px)';
-  document.body.style.paddingBottom=dk.classList.contains('show')?(a+dk.offsetHeight+8)+'px':'';
+  document.body.style.paddingBottom=dk.classList.contains('show')?(a+dk.offsetHeight+8)+'px':'';document.body.classList.toggle('actOn',a>0);document.documentElement.style.setProperty('--nvb',(dk.classList.contains('show')?a+dk.offsetHeight:0)+'px');
 }
 function devBar(){
   const p=today(),s=st(),bar=$('#dvBar'),dk=$('#dvDock');let i=-1;
@@ -1439,6 +1483,63 @@ const t=today();if(S.devSeen!==t.n){S.devSeen=t.n;save();setTimeout(openDev,500)
 {const pw=wsOf(today().n)-7;
  if(S.wkSeen!==pw){S.wkSeen=pw;const miss=[];let tr=0;for(let i=0;i<7;i++){const d=pw+i;if(d>=S.dstart){tr++;if(!rd(d))miss.push(WDF[i])}}save();if(tr&&miss.length)setTimeout(()=>showWeekMiss(pw,miss),1100)}}
 })();
+
+/* ===== Bible picker (Libro / Kapitulo / Bersikulo) + bottom Balik/Sunod ===== */
+let pkB=0,pkC=0,pkTab='c';
+function pkName(i){const o=$('#sB').options[i];return o?o.textContent:(B[i]?B[i].cn:'')}
+function pkLabel(){const t=pkName(bi)+' '+(ci+1);$('#pkT').textContent=t;$('#nvT').textContent=t;$('#nvP').disabled=(bi==0&&ci==0);$('#nvN').disabled=(bi==B.length-1&&ci==B[bi].c.length-1)}
+function pkVerses(){let n=B[pkB].c[pkC].length;if(pkB==bi&&pkC==ci)$$('#vs .v sup').forEach(e=>{const k=parseInt(e.textContent,10);if(k>n)n=k});return n}
+function pkRender(){
+  const bd=$('#pkB');
+  $$('#pkTabs button').forEach(b=>b.classList.toggle('on',b.dataset.t==pkTab));
+  $('#pkTb').textContent=pkName(pkB);$('#pkTc').textContent=pkC+1;
+  $('#pkSr').classList.toggle('hide',pkTab!='b');
+  $('#pkF').classList.toggle('hide',pkTab=='b');
+  $('#pkGo').textContent='✓ Basaha: '+pkName(pkB)+' '+(pkC+1);
+  const eng=window.__eng,tile=(i)=>`<button data-i="${i}" class="${i==pkB?'cur':''}">${esc(pkName(i))}</button>`;
+  let h='';
+  if(pkTab=='b'){
+    const q=($('#pkSr').value||'').trim().toLowerCase(),ids=B.map((_,i)=>i).filter(i=>!q||pkName(i).toLowerCase().includes(q)||(B[i].e||'').toLowerCase().includes(q)||(B[i].cn||'').toLowerCase().includes(q));
+    if(B.length==66){
+      const ot=ids.filter(i=>i<39),nt=ids.filter(i=>i>=39);
+      if(ot.length)h+=`<div class="pkg">${eng?'Old Testament':'Daang Kasabutan'}</div><div class="pkt">${ot.map(tile).join('')}</div>`;
+      if(nt.length)h+=`<div class="pkg">${eng?'New Testament':'Bag-ong Kasabutan'}</div><div class="pkt">${nt.map(tile).join('')}</div>`;
+    }else h=`<div class="pkt">${ids.map(tile).join('')}</div>`;
+    if(!ids.length)h='<p class="mu">Walay nakit-an.</p>';
+  }else if(pkTab=='c'){
+    const n=B[pkB].c.length;
+    h=`<p class="pkhint">${esc(pkName(pkB))} · ${n} ka kapitulo</p><div class="pkn">${Array.from({length:n},(_,i)=>`<button data-c="${i}" class="${i==pkC?'cur':''}">${i+1}</button>`).join('')}</div>`;
+  }else{
+    const n=pkVerses();
+    h=`<p class="pkhint">${esc(pkName(pkB))} ${pkC+1} · pili ug bersikulo aron moadto dayon niini</p><div class="pkn">${Array.from({length:n},(_,i)=>`<button data-v="${i}">${i+1}</button>`).join('')}</div>`;
+  }
+  bd.innerHTML=h;
+  const cu=bd.querySelector('.cur');bd.scrollTop=cu?Math.max(0,cu.offsetTop-bd.clientHeight/2+cu.offsetHeight/2):0;
+}
+function pkOpen(tab){pkB=bi;pkC=ci;pkTab=tab||'c';$('#pkSr').value='';$('#pkM').classList.add('show');pkRender()}
+function pkClose(){$('#pkM').classList.remove('show')}
+function pkApply(){if(pkB!=bi||pkC!=ci){bi=pkB;ci=pkC;clearSel();chap()}}
+function pkGoV(v,t){const e=$$('#vs .v').find(x=>{const s=x.querySelector('sup');return s&&parseInt(s.textContent,10)==v+1});
+  if(!e){if(t>0)setTimeout(()=>pkGoV(v,t-1),250);return}
+  e.scrollIntoView({behavior:'smooth',block:'center'});e.classList.remove('pkf');void e.offsetWidth;e.classList.add('pkf');setTimeout(()=>e.classList.remove('pkf'),2000)}
+$('#pk').onclick=()=>pkOpen('c');$('#nvC').onclick=()=>pkOpen('c');
+$('#nvP').onclick=()=>$('#pv').click();$('#nvN').onclick=()=>$('#nx').click();
+$('#pkX').onclick=pkClose;$('#pkM').addEventListener('click',e=>{if(e.target.id=='pkM')pkClose()});
+$('#pkSr').oninput=pkRender;
+$$('#pkTabs button').forEach(b=>b.onclick=()=>{pkTab=b.dataset.t;pkRender()});
+$('#pkGo').onclick=()=>{pkApply();pkClose()};
+$('#pkB').addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;
+  if(t.dataset.i!=null){pkB=+t.dataset.i;pkC=(pkB==bi?ci:0);pkTab='c';pkRender()}
+  else if(t.dataset.c!=null){pkC=+t.dataset.c;pkApply();pkTab='v';pkRender()}
+  else if(t.dataset.v!=null){const v=+t.dataset.v;pkApply();pkClose();setTimeout(()=>pkGoV(v,12),60)}});
+document.addEventListener('keydown',e=>{
+  if(e.key=='Escape'&&$('#pkM').classList.contains('show')){pkClose();return}
+  if(e.key!='ArrowLeft'&&e.key!='ArrowRight'||e.ctrlKey||e.altKey||e.metaKey||e.shiftKey)return;
+  if($('#read').classList.contains('hide')||$('#pkM').classList.contains('show')||$('.modal.show'))return;
+  if(/INPUT|TEXTAREA|SELECT/.test((document.activeElement||{}).tagName||''))return;
+  const ed=$('#ed'),hm=$('#home');if(ed&&getComputedStyle(ed).display!='none')return;if(hm&&getComputedStyle(hm).display!='none')return;
+  (e.key=='ArrowLeft'?$('#pv'):$('#nx')).click()});
+pkLabel();
 </script>
 <script>(function(){
 const q=x=>document.querySelector(x),H=q('#home');
