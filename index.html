@@ -184,6 +184,32 @@ nav button.dvB.dn::after{content:" ✓";color:#3cb371}
 #mDevM.sad>div{background:radial-gradient(circle at 50% 0,#27355e 0,#0e1424 75%);color:#dbe7ff;border:1px solid #6c8cff;box-shadow:0 0 26px rgba(108,140,255,.45);animation:dvUp .7s ease-out both}
 #mDevM.sad h3{color:#bcd0ff}
 @media (prefers-reduced-motion:reduce){.wk i.td em{animation:none}}
+.wk i.mn+i.mn::before{content:"";position:absolute;top:16px;left:calc(-50% + 17px);width:calc(100% - 34px);height:3px;border-radius:2px;background:#2f78c8;box-shadow:0 0 6px rgba(60,140,220,.7)}
+/* ---- Pahinumdom hero (animated, CSS-only) ---- */
+.pnHero{position:relative;border-radius:18px;padding:2px;overflow:hidden;isolation:isolate;margin:2px 0}
+.pnHero::before{content:"";position:absolute;inset:-80%;z-index:-2;background:conic-gradient(from 0deg,#8f6bff,#ffb454,#ff7ab6,#2fd0c4,#8f6bff);animation:pnSpin 7s linear infinite}
+.pnIn{position:relative;overflow:hidden;border-radius:16px;padding:20px 16px 16px;background:var(--bg);text-align:center;display:grid;gap:10px;justify-items:center}
+.pnIn::before{content:"";position:absolute;left:50%;top:-30px;width:260px;height:150px;transform:translateX(-50%);background:radial-gradient(closest-side,rgba(255,180,84,.38),rgba(143,107,255,.16) 55%,transparent);animation:pnGlow 4.2s ease-in-out infinite;z-index:0;pointer-events:none}
+.pnAura{position:relative;z-index:1;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-size:21px;color:#fff;background:radial-gradient(circle at 35% 30%,#ffd98a,#e0762e 55%,#8f3fd0);box-shadow:0 0 18px rgba(255,170,70,.75),0 0 40px rgba(143,107,255,.45);animation:pnBreathe 4.2s ease-in-out infinite}
+.pnAura::before,.pnAura::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid rgba(255,190,100,.7);animation:pnRing 3.2s ease-out infinite}
+.pnAura::after{animation-delay:1.6s}
+.pnH{position:relative;z-index:1;margin:0;font-size:1.22em;font-weight:800;letter-spacing:.2px;background:linear-gradient(100deg,#8f6bff 0%,#ffb454 30%,#ff7ab6 55%,#ffb454 78%,#8f6bff 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:pnShine 5s linear infinite,pnUp .9s .1s both cubic-bezier(.2,.8,.2,1)}
+.pnL{position:relative;z-index:1;margin:0;line-height:1.55;font-size:.97em;animation:pnUp .9s .45s both cubic-bezier(.2,.8,.2,1)}
+.pnL b{color:var(--ac)}
+.pnL.s2{animation-delay:.85s;font-weight:700}
+.pnL.s2 span{background:linear-gradient(transparent 62%,rgba(255,180,84,.45) 62%);background-size:0 100%;background-repeat:no-repeat;animation:pnMark 1.2s 1.6s forwards ease-out;padding:0 2px}
+.pnS{position:relative;z-index:1;font-size:.76em;opacity:.7;margin:0;animation:pnUp .9s 1.2s both}
+.pnP{position:absolute;bottom:-8px;left:var(--x);width:var(--s);height:var(--s);border-radius:50%;background:#ffd98a;box-shadow:0 0 8px 2px rgba(255,190,90,.8);opacity:0;z-index:0;animation:pnRise var(--d) var(--w) ease-in infinite;pointer-events:none}
+@keyframes pnSpin{to{transform:rotate(360deg)}}
+@keyframes pnShine{to{background-position:-250% 0}}
+@keyframes pnBreathe{0%,100%{transform:scale(1);opacity:.85}50%{transform:scale(1.08);opacity:1}}
+@keyframes pnGlow{0%,100%{opacity:.75}50%{opacity:1}}
+@keyframes pnRing{0%{transform:scale(1);opacity:.85}100%{transform:scale(2.3);opacity:0}}
+@keyframes pnUp{from{opacity:0;transform:translateY(14px);filter:blur(4px)}to{opacity:1;transform:none;filter:none}}
+@keyframes pnMark{to{background-size:100% 100%}}
+@keyframes pnRise{0%{transform:translateY(0) scale(.5);opacity:0}15%{opacity:.95}100%{transform:translateY(-150px) scale(1.2);opacity:0}}
+@media (prefers-reduced-motion:reduce){.pnHero::before,.pnIn::before,.pnAura,.pnAura::before,.pnAura::after,.pnH,.pnP{animation:none}.pnL,.pnS{animation:none}.pnL.s2 span{animation:none;background-size:100% 100%}.pnP{display:none}}
+
 #qk{display:none}@media(max-width:900px),(pointer:coarse){#qk{display:flex}#ed>.tb#qk{position:sticky;top:0;z-index:3;flex-wrap:nowrap;overflow-x:auto}#qk>*{flex:0 0 auto}}
 
 /* list: delete + read buttons */
@@ -340,7 +366,7 @@ body.actOn #rdNav{display:none}
 <button id="bk"><img class="bi" src="icons/download-file.png" alt=""> Download tanang notes (backup)</button><button id="ri"><img class="bi" src="icons/upload-file.png" alt=""> I-restore gikan sa backup</button><input type="file" id="rif" accept=".json" class="hide">
 <p class="mu">Ang notes ug highlights naka-save sa imong browser. Para sa Google Drive/Gmail: i-download ang file ug i-upload o i-share (sa phone, mogawas ang share sheet).</p><button id="o_x" class="pri">Human na</button></div></div>
 <div id="vw"><div class="vh"><b id="vT"></b><span id="vP" class="mu"></span><button id="vPr" title="Nauna">◀</button><button id="vNx" title="Sunod">▶</button><button id="vZo" title="Gamay">−</button><button id="vZi" title="Dako">＋</button><button id="vDl" title="I-download"><img class="bi" src="icons/download-file.png" alt=""></button><button id="vSh" title="Share"><img class="bi" src="icons/upload-file.png" alt=""></button><button id="vX" class="pri" title="Isira">✕</button></div><div id="vB"></div></div>
-<div class="modal" id="mDev"><div><b style="font-size:1.15em"><img class="bi" src="icons/amen-praying-hands.png" alt=""> Daily Devotional</b><p class="dvD" id="dvD"></p><div class="dvW">🕊️ <b>Pahimangno:</b> Ayaw pag-devotion nga dili nimo sugdan sa pag-ampo. Pangayoa ang presensya sa <b>Balaang Espiritu</b>, sa ngalan ni Jesus, aron siya ang mo-giya nimo nga masabtan ang imong basahon karong adlawa.</div><p class="dvI">Mao kini ang imong basahon sa Bibliya karong adlawa (bisan asa nimo mauna):</p><div id="dvL" style="display:grid;gap:8px"></div><p class="dvI" id="dvP"></p><div class="wkBox"><div class="wkH"><b>📅 Imong devotion karong simana</b><span id="wkS"></span></div><div class="wk" id="wkR"></div><p class="dvI" style="margin:0">Mo-✓ (berde) ang adlaw kung nahuman nimo ang tulo ka basahon. Kung nagbasa ka sa manual, asul nga ✓ ang makita. Kung walay nabasa, mo-✕.</p></div><div class="wkBox man"><div class="wkH"><b><img class="bi" src="icons/bible.png" alt=""> Manual nga pagbasa</b></div><p class="dvI" style="margin:0">Kung sa Bibliya ra ka nagbasa (dili pinaagi sa devotional), pislita ang button.</p><div class="wk" id="mnR"></div><button class="pri" id="mnB"><img class="bi" src="icons/bible-check.png" alt=""> Nakabasa ko karon</button></div><div class="wkBox" id="pnBox" style="display:none"><div class="wkH"><b><img class="bi" src="icons/notification-bell.png" alt=""> Pahinumdom sa phone</b><span id="pnS"></span></div><p class="dvI" style="margin:0" id="pnT">Mo-notify matag 15 minutos kung wala pa nahuman ang devotional. Kung nahuman na, mo-remind na lang sa pag-ampo: 12AM, 3AM, 6AM, 10AM, 12PM, 3PM, 6PM ug 9PM.</p><button class="pri" id="pnB"><img class="bi" src="icons/notification-bell.png" alt=""> I-on ang pahinumdom</button></div><button id="dvX">Sirado</button></div></div>
+<div class="modal" id="mDev"><div><b style="font-size:1.15em"><img class="bi" src="icons/amen-praying-hands.png" alt=""> Daily Devotional</b><p class="dvD" id="dvD"></p><div class="dvW">🕊️ <b>Pahimangno:</b> Ayaw pag-devotion nga dili nimo sugdan sa pag-ampo. Pangayoa ang presensya sa <b>Balaang Espiritu</b>, sa ngalan ni Jesus, aron siya ang mo-giya nimo nga masabtan ang imong basahon karong adlawa.</div><p class="dvI">Mao kini ang imong basahon sa Bibliya karong adlawa (bisan asa nimo mauna):</p><div id="dvL" style="display:grid;gap:8px"></div><p class="dvI" id="dvP"></p><div class="wkBox"><div class="wkH"><b>📅 Imong devotion karong simana</b><span id="wkS"></span></div><div class="wk" id="wkR"></div><p class="dvI" style="margin:0">Mo-✓ (berde) ang adlaw kung nahuman nimo ang tulo ka basahon. Kung nagbasa ka sa manual, asul nga ✓ ang makita. Kung walay nabasa, mo-✕.</p></div><div class="wkBox man"><div class="wkH"><b><img class="bi" src="icons/bible.png" alt=""> Manual nga pagbasa</b></div><p class="dvI" style="margin:0">Kung sa Bibliya ra ka nagbasa (dili pinaagi sa devotional), pislita ang button.</p><div class="wk" id="mnR"></div><button class="pri" id="mnB"><img class="bi" src="icons/bible-check.png" alt=""> Nakabasa ko karon</button></div><div class="wkBox" id="pnBox" style="display:none"><div class="wkH"><b><img class="bi" src="icons/notification-bell.png" alt=""> Pahinumdom sa phone</b><span id="pnS"></span></div><div class="pnHero" id="pnHero"><div class="pnIn"><span class="pnP" style="--x:8%;--s:6px;--w:0s;--d:5.5s"></span><span class="pnP" style="--x:22%;--s:4px;--w:1.3s;--d:4.8s"></span><span class="pnP" style="--x:38%;--s:5px;--w:2.4s;--d:6s"></span><span class="pnP" style="--x:55%;--s:4px;--w:.7s;--d:5.2s"></span><span class="pnP" style="--x:70%;--s:6px;--w:3s;--d:5.8s"></span><span class="pnP" style="--x:84%;--s:4px;--w:1.9s;--d:4.6s"></span><span class="pnP" style="--x:14%;--s:3px;--w:3.6s;--d:5s"></span><div class="pnAura">✦</div><h4 class="pnH">Magtubo ta nga Magkuyog</h4><p class="pnL">Naa mi diri aron <b>motabang nimo nga motubo</b> sa imong espiritwal nga bahin.</p><p class="pnL s2"><span>Ayaw i-off ang notification</span> — aron magabayan ka namo.</p><p class="pnS">Mo-pop up kini sa imong phone, tablet, PC o laptop.</p></div></div><p class="dvI" style="margin:0" id="pnT"></p><button class="pri" id="pnB"><img class="bi" src="icons/notification-bell.png" alt=""> I-on ang pahinumdom</button></div><button id="dvX">Sirado</button></div></div>
 <div class="modal" id="mDevM"><div><h3 id="dmT"></h3><p id="dmB"></p><div class="dvB2" id="dmL"></div><button id="dmX">Sirado</button></div></div>
 <canvas id="dvFx"></canvas>
 <div id="dvDock"><div id="dvPop"></div><div id="dvTick"><div id="dvTk"></div></div><div id="dvBar"><span id="dvBt"></span><button class="pri" id="dvDone">✅ Nahuman na nako</button></div></div>
@@ -1291,11 +1317,11 @@ const WD=['Lun','Mar','Miy','Huw','Biy','Sab','Dom'],WDF=['Lunes','Martes','Miye
 const DL=()=>S.dlog=S.dlog||{},ML=()=>S.mlog=S.mlog||{};
 const wsOf=n=>n-((new Date(n*864e5).getUTCDay()+6)%7);
 if(S.dstart==null){S.dstart=today().n;save()}
-function wkHtml(log,ws,tn,miss,alt){let h='';for(let i=0;i<7;i++){const d=ws+i,ok=log[d],am=!ok&&alt&&alt[d],c=ok?'ok':am?'mn':d==tn?'td':(miss&&d<tn&&d>=S.dstart)?'ms':'';h+=`<i class="${c}"><em>${ok||am?'✓':c=='ms'?'✕':d==tn?'•':''}</em><small>${WD[i]}</small></i>`}return h}
+function wkHtml(log,ws,tn,miss,alt,blue){let h='';for(let i=0;i<7;i++){const d=ws+i,ok=log[d],am=!ok&&alt&&alt[d],c=ok?(blue?'mn':'ok'):am?'mn':d==tn?'td':(miss&&d<tn&&d>=S.dstart)?'ms':'';h+=`<i class="${c}"><em>${ok||am?'✓':c=='ms'?'✕':d==tn?'•':''}</em><small>${WD[i]}</small></i>`}return h}
 const rd=d=>DL()[d]||ML()[d];
 function renderWk(){
   const tn=today().n,ws=wsOf(tn);
-  $('#wkR').innerHTML=wkHtml(DL(),ws,tn,1,ML());$('#mnR').innerHTML=wkHtml(ML(),ws,tn,0);
+  $('#wkR').innerHTML=wkHtml(DL(),ws,tn,1,ML());$('#mnR').innerHTML=wkHtml(ML(),ws,tn,0,null,1);
   let k=0,d=rd(tn)?tn:tn-1;while(rd(d)){k++;d--}
   $('#wkS').textContent=k?'🔥 '+k+' ka adlaw nga sunod-sunod':'Sugdi karon ang imong streak';
   const mb=$('#mnB'),md=!!ML()[tn];mb.innerHTML=md?'<img class="bi" src="icons/bible-check.png" alt=""> Natala na karon':'<img class="bi" src="icons/bible-check.png" alt=""> Nakabasa ko karon';mb.disabled=md;
@@ -1430,9 +1456,9 @@ async function pnSync(){
 }
 async function pnRender(){
   const box=$('#pnBox');if(!PUSH_URL){box.style.display='none';return}
-  box.style.display='';const b=$('#pnB'),t=$('#pnT'),st=$('#pnS');
+  box.style.display='';const b=$('#pnB'),t=$('#pnT'),st=$('#pnS'),hr=$('#pnHero');t.textContent='';hr.style.display='';
   if(!pnSupported()||(isIOS&&!isStandalone())){
-    b.style.display='none';st.textContent='';
+    b.style.display='none';st.textContent='';hr.style.display='none';
     t.textContent=isIOS?'Sa iPhone/iPad: i-tap ang Share, unya "Add to Home Screen". Ablihi ang app gikan sa Home Screen, unya i-on ang pahinumdom dinhi.':'Dili suportado sa browser nga imong gigamit ang notification.';return}
   b.style.display='';
   if(Notification.permission==='denied'){b.style.display='none';st.textContent='🚫 Gi-block';t.textContent='Gi-block ang notification sa browser settings. I-allow ang notification para sa kining site, unya balika.';return}
