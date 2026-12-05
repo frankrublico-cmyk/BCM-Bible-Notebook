@@ -1,6 +1,7 @@
 # Pag-set up sa Phone Notification (Pahinumdom sa Devotion)
 
-Ang notification mogawas bisan **sirado ang app**: 6:00 AM sa buntag, ug 7:00 PM sa gabii kung wala pa nahuman.
+Ang notification mogawas bisan **sirado ang app**: **matag 15 minutos** (5:00 AM–9:59 PM) kung wala pa nahuman ang devotional.
+Kung nahuman na, mo-remind na lang sa pag-ampo: **12AM, 3AM, 6AM, 10AM, 12PM, 3PM, 6PM, 9PM** — lahi ang mensahe kada higayon.
 Mohunong kini kung nahuman na ang 3 ka kapitulo sa devotional o napislit ang "Nakabasa ko karon".
 
 Kinahanglan ang usa ka gamay nga **Cloudflare Worker** (libre). Buhaton lang kini kausa.
@@ -25,7 +26,7 @@ Sa Worker `bcm-notifier` → **Settings**:
 > ⚠️ Ayaw i-upload ang private key sa GitHub. Sa Cloudflare ra kini ibutang.
 
 ## 4. Cron trigger
-Worker → **Settings → Trigger Events → Cron Triggers → Add**: `0 * * * *` (matag usa ka oras, sa tumoy sa oras).
+Worker → **Settings → Trigger Events → Cron Triggers → Add**: `*/15 * * * *` (matag 15 minutos). **Importante:** usbon ang daan nga `0 * * * *` ngadto niini.
 
 ## 5. I-connect ang app
 1. Kopyaha ang URL sa Worker (pananglitan `https://bcm-notifier.imong-name.workers.dev`).
@@ -39,6 +40,9 @@ Worker → **Settings → Trigger Events → Cron Triggers → Add**: `0 * * * *
 - **Computer:** mo-work pud sa Chrome/Edge, apan kinahanglan nga naka-open ang browser.
 
 ## Mga timaan
-- Ang oras (6 AM / 7 PM) naka-base sa oras sa kada user. Usbon sa `notifier.js`: `MORNING` ug `EVENING`.
+- Naka-base sa oras sa kada user. Usbon sa `notifier.js`: `NUDGE_FROM`, `NUDGE_TO`, `PRAY_HOURS`. Ang mga mensahe naa sa `sw.js` (`PRAY` ug `NUDGE`).
+- Free plan: hangtod ~45 ka device kada 15 minutos (limit sa Cloudflare subrequests). Kung molapas ang user, i-upgrade sa Workers Paid ($5/bulan) ug taasa ang `MAX_SEND` (hangtod ~900).
+- Wala na'y KV write kada padala, mao nga dili na mo-igo ang 1,000 writes/adlaw.
+- Desktop: mo-work lang kung naka-open ang browser. Sa phone, mo-pop up bisan sirado ang app.
 - Free KV limit: 1,000 writes/adlaw. Igo para sa mga 300 ka user.
 - Kung giusab ang `sw.js`, i-refresh ang app kausa aron ma-update.

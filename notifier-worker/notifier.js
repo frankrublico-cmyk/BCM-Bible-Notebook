@@ -1,8 +1,10 @@
-// BCM Notifier - Cloudflare Worker (push reminders, walay payload = walay encryption)
+// BCM Notifier - Cloudflare Worker (push reminders matag 15 minutos + oras sa pag-ampo; walay payload)
 // Bindings nga kinahanglan: KV namespace "SUBS"; Variables: VAPID_PUBLIC, VAPID_PRIVATE (secret), VAPID_SUBJECT
-const MORNING = 6;    // 6:00 AM (oras sa user)
-const EVENING = 19;   // 7:00 PM (oras sa user)
-const MAX_SEND = 40;  // limit kada cron run (free plan: 50 subrequests)
+// Cron: */15 * * * *  (matag 15 minutos)
+const NUDGE_FROM = 5;                         // 5:00 AM - sugod sa 15-minutos nga pahinumdom (oras sa user)
+const NUDGE_TO = 22;                          // hangtud 9:59 PM (dili na mo-nudge sa 10 PM paingon)
+const PRAY_HOURS = [0, 3, 6, 10, 12, 15, 18, 21]; // oras sa pag-ampo (para sa nakahuman na)
+const MAX_SEND = 45;                          // limit kada cron run (free plan: 50 subrequests)
 
 const b64uToBytes = s => Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/') + '='.repeat((4 - s.length % 4) % 4)), c => c.charCodeAt(0));
 const bytesToB64u = b => btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
@@ -16,18 +18,25 @@ async function keyOf(endpoint) {
   return [...new Uint8Array(h)].map(x => x.toString(16).padStart(2, '0')).join('');
 }
 
-// local day number ug oras base sa tz (minutos gikan sa UTC)
+// local day number, oras ug quarter base sa tz (minutos gikan sa UTC)
 function localInfo(nowMs, tz) {
-  const l = nowMs + tz * 60000;
-  return { n: Math.floor(l / 864e5), h: new Date(l).getUTCHours() };
+  const l = nowMs + tz * 60000, dt = new Date(l);
+  return { n: Math.floor(l / 864e5), h: dt.getUTCHours(), q: Math.floor(dt.getUTCMinutes() / 15) };
 }
 
+// Kinahanglan ba nga padad-an karon? (walay KV write kada send)
 function isDue(meta, nowMs) {
-  const { n, h } = localInfo(nowMs, meta.z || 0);
-  if (meta.d === n) return null;                                  // nahuman na karon
-  if (h >= MORNING && h < MORNING + 4 && meta.m !== n) return 'm'; // 6:00-9:59 AM
-  if (h >= EVENING && h < 23 && meta.v !== n) return 'v';          // 7:00-10:59 PM
-  return null;
+  const { n, h, q } = localInfo(nowMs, meta.z || 0);
+  const doneToday = meta.d === n;
+  const doneYesterday = meta.d === n - 1;
+  // Oras sa pag-ampo (sa tumoy sa oras)
+  if (q === 0 && PRAY_HOURS.includes(h)) {
+    if (h < NUDGE_FROM) return doneToday || doneYesterday;   // 12AM, 3AM: para ra sa nagpadayon nga nag-devotion
+    return true;                                              // 6AM-9PM: ang SW mo-add og "wala pa nahuman" kung kinahanglan
+  }
+  // Matag 15 minutos kung wala pa nahuman ang devotion karon
+  if (!doneToday && h >= NUDGE_FROM && h < NUDGE_TO) return true;
+  return false;
 }
 
 let jwtCache = {};
@@ -60,9 +69,9 @@ async function handleSync(req, env) {
   const done = Number.isInteger(b.done) ? b.done : 0;
   const key = await keyOf(ep);
   const { metadata: old } = await env.SUBS.getWithMetadata(key);
-  const now = Date.now(), { n, h } = localInfo(now, tz);
+  
   let meta;
-  if (!old) meta = { e: ep, z: tz, d: done, m: n, v: h >= EVENING ? n : 0 };  // bag-o: walay dayon nga notification karon
+  if (!old) meta = { e: ep, z: tz, d: done };
   else meta = { ...old, z: tz, d: Math.max(old.d || 0, done) };
   if (!old || old.z !== meta.z || old.d !== meta.d) await env.SUBS.put(key, '1', { metadata: meta });
   return json({ ok: true });
@@ -90,24 +99,24 @@ export default {
 
 async function run(env) {
   const now = Date.now();
-  let cursor, sent = 0;
+  const due = [];
+  let cursor;
   do {
     const page = await env.SUBS.list({ cursor, limit: 1000 });
     for (const k of page.keys) {
       const meta = k.metadata;
-      if (!meta || !meta.e) continue;
-      const kind = isDue(meta, now);
-      if (!kind) continue;
-      if (sent >= MAX_SEND) return;
-      sent++;
-      let res;
-      try { res = await sendPush(env, meta.e, kind === 'm' ? 7200 : 7200); } catch (e) { continue; }
-      if (res.status === 404 || res.status === 410) { await env.SUBS.delete(k.name); continue; }
-      if (res.status >= 200 && res.status < 300) {
-        const { n } = localInfo(now, meta.z || 0);
-        await env.SUBS.put(k.name, '1', { metadata: { ...meta, [kind]: n } });
-      }
+      if (meta && meta.e && isDue(meta, now)) due.push(k);
     }
     cursor = page.list_complete ? undefined : page.cursor;
   } while (cursor);
+  if (!due.length) return;
+  // i-rotate aron patas ang tanan kung daghan ang user kaysa MAX_SEND
+  const off = (Math.floor(now / 900000) * MAX_SEND) % due.length;
+  const batch = due.slice(off).concat(due.slice(0, off)).slice(0, MAX_SEND);
+  await Promise.all(batch.map(async k => {
+    try {
+      const res = await sendPush(env, k.metadata.e, 600); // TTL 10 min: ayaw ipadala ang daan na
+      if (res.status === 404 || res.status === 410) await env.SUBS.delete(k.name);
+    } catch (e) {}
+  }));
 }

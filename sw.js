@@ -25,7 +25,7 @@ self.addEventListener('install', e => {
 
 self.addEventListener('activate', e => {
   e.waitUntil((async () => {
-    const keep = [CORE, DATA, EXT];
+    const keep = [CORE, DATA, EXT, 'bcm-state'];
     for (const k of await caches.keys()) if (!keep.includes(k)) await caches.delete(k);
     await self.clients.claim();
   })());
@@ -108,26 +108,134 @@ self.addEventListener('fetch', e => {
   }
 });
 
-// ---- Push notifications (pahinumdom sa devotion) ----
-const MSG_AM = [
-  ['🙏 Maayong buntag!', 'Nakabasa ka na ba sa imong devotion karong adlawa? Sugdi ang adlaw uban sa Pulong sa Dios.'],
-  ['📖 Panahon na sa devotion', 'Tulo lang ka kapitulo karon. Ablihi ang BCM Notebook ug basaha ang Pulong sa Dios.'],
-  ['🌅 Bag-ong adlaw, bag-ong grasya', 'Ayaw kalimot sa imong devotion karon. Pag-ampo una, unya basaha.']
+// ---- Push notifications (pahinumdom sa devotion ug pag-ampo) ----
+// Ang Worker mo-push matag 15 minutos (kung wala pa nahuman ang devotion) ug sa piho nga oras sa pag-ampo.
+// Ang SW ang mopili sa mensahe base sa oras sa device ug kung nahuman na ba ang devotion (gikan sa 'bcm-state').
+
+// Mga oras sa pag-ampo: [title, [mga mensahe...]]  (usbon dinhi kung gusto nimo)
+const PRAY = {
+  0:  ['🌙 12:00 AM — Oras sa Pag-ampo ug Pagpamalandong', [
+        'Hatinggabi na. Samtang hilom ang kalibotan, pag-ampo ug pamalandonga ang Pulong sa Dios. (Salmo 119:62)',
+        'Mobarog ka ba karong gabii? Ang Ginoo nagpaabot kanimo. Ampo ug pamalandong sa Iyang Pulong. (Salmo 63:6)']],
+  3:  ['🕒 3:00 AM — Mata ug Pag-ampo', [
+        'Ang Ginoo nagtawag kanimo karon. Pag-ampo ug pamalandonga ang Iyang Pulong. (Jeremias 33:3)',
+        'Kung naay lawom nga problema o dako nga panginahanglan, panahon kini sa pag-ampo — ug kung mahimo, mag-ayuno. (Mateo 17:21)']],
+  6:  ['🌅 6:00 AM — Pag-ampo ug Pagpamalandong', [
+        'Sugdi ang adlaw uban sa Dios. Pag-ampo una, unya pamalandonga ang Iyang Pulong. (Salmo 5:3)',
+        'Bag-ong adlaw, bag-ong grasya! Ihatag ang imong adlaw sa Ginoo ug pamalandonga ang Iyang Pulong. (Panultihon 3:5-6)']],
+  10: ['🛡️ 10:00 AM — Amping ug Likayi ang Pagpakasala', [
+        'Amping karong orasa. Bantayi ang imong kasingkasing, mata, ug dila. Likayi ang pagpakasala. (Panultihon 4:23)',
+        'Ang tentasyon dali moabot sa taliwala sa adlaw. Pag-ampo ug barog sa kamatuoran. (Mateo 26:41)']],
+  12: ['🍽️ 12:00 PM — Ampo Una Mokaon', [
+        'Pag-ampo ug pasalamat una mokaon — ayaw kaona nga walay pagpasalamat sa Dios. (1 Timoteo 4:4-5)',
+        'Likayi ang mga "tabi-tabi" ug laing mga buhat nga makapatay sa imong espiritu ug makabalda sa imong relasyon sa Dios. Pasalamati ang Ginoo sa imong pagkaon. (Salmo 118:1)']],
+  15: ['🙏 3:00 PM — Pasalamati ang Dios', [
+        'Hunong kadiyot ug pasalamati ang Ginoo sa Iyang kaayo karong adlawa. (1 Tesalonica 5:18)',
+        'Isulti sa Dios ang imong pasalamat — ang kasingkasing nga mapasalamaton nagpaduol kanimo Kaniya. (Salmo 100:4)']],
+  18: ['🌇 6:00 PM — Oras sa Pag-ampo', [
+        'Gabii na. Ampo ug itugyan ang imong adlaw sa Ginoo. (Salmo 141:2)',
+        'Ibutang sa Dios ang tanan mong kabalaka karong gabii, kay Siya nagabantay kanimo. (1 Pedro 5:7)']],
+  21: ['🌙 9:00 PM — Ayaw Pahutda ang Oras sa Kalibotanon', [
+        'Ayaw hatagi ang tanan nimong oras sa cellphone ug sa kalibotanon. Pag-ampo una sa dili pa matulog. (Salmo 4:8)',
+        'Sa dili pa matulog, ibutang ang imong telepono ug ihalad ang katapusan nga oras sa adlaw sa Dios. (Salmo 119:148)']]
+};
+const PRAY_HOURS = Object.keys(PRAY).map(Number);
+
+// Mga pahinumdom matag 15 minutos (kung wala pa nahuman ang devotional)
+const NUDGE = [
+  ['📖 Nakabasa ka na ba sa imong devotion?', 'Ablihi ang BCM Notebook ug basaha ang Pulong sa Dios karong adlawa. Pag-ampo una. (Salmo 119:105)'],
+  ['🕊️ Wala pa nahuman ang imong devotion', 'Hatagi og panahon ang Dios. Tulo lang ka kapitulo — ablihi ang app karon.'],
+  ['🙏 Pag-ampo una, unya basaha', 'Pangayoa ang Balaang Espiritu nga mo-giya nimo, unya sugdi ang devotion. (Juan 16:13)'],
+  ['🔥 Ayaw pasagdi ang imong kalayo sa Dios', 'Ang Pulong sa Dios mao ang pagkaon sa imong espiritu. Basaha na karon. (Mateo 4:4)'],
+  ['⏰ Panahon na sa devotion', 'Ang Ginoo naghulat nimo. Usa ka kapitulo, duha, tulo — sugdi lang karon!'],
+  ['📖 Dili pa ulahi', 'Naa pa kay panahon karong adlawa. Ablihi ang app ug basaha ang imong devotion.'],
+  ['💛 Gimingaw ka sa Dios', 'Siya nagpaabot kanimo. Hatagi Siya og pipila ka minuto karon. (Santiago 4:8)'],
+  ['🌿 Pagpabilin sa Pulong', 'Kung dili ka magbasa karon, unsa ang mokaon sa imong espiritu? Ablihi ang BCM Bible karon. (Juan 15:7)'],
+  ['🛐 May lawom ka bang problema?', 'Ipaubos ang imong kaugalingon sa Dios — pag-ampo ug, kung gikinahanglan, mag-ayuno. Sugdi sa imong devotion. (Joel 2:12)'],
+  ['📣 Hinumdomi: Devotion Karon', 'Dili mo-hunong ning pahinumdom hangtud nga mahuman nimo ang devotional o mapislit ang "Nakabasa ko karon".'],
+  ['✨ Ang Pulong sa Dios maoy kahayag', 'Ayaw pagpadayon sa kangitngit. Basaha ang Pulong karon. (Salmo 119:130)'],
+  ['🙌 Kinahanglan nimo ang Dios karon', 'Ampo ug basaha ang Iyang Pulong. Ang gamay nga panahon uban Kaniya dako ang bayad. (Mateo 6:33)'],
+  ['🌅 Sugdi ang devotion karon', 'Ayaw ipaabot ang ugma. Karon ang adlaw sa Ginoo. (Salmo 118:24)'],
+  ['📚 Ang imong Bibliya naghulat', 'Ablihi ang BCM Notebook & Bible ug sugdi ang devotional karong adlawa.'],
+  ['🕯️ Pahinumdom gikan sa BCM', 'Ang matag adlaw nga naay Pulong sa Dios, mao ang matag adlaw nga naay kusog. Basaha na!'],
+  ['💬 Ampo ug basaha', 'Mubo ra ang panahon, apan dako ang epekto. Sugdi ang imong devotion karon. (Josue 1:8)']
 ];
-const MSG_PM = [
-  ['🌙 Wala pa natala ang imong devotion', 'Hatagi og panahon ang Pulong sa Dios sa dili pa matulog. Pislita ang "Nahuman na" kung nahuman na.'],
-  ['📖 Dili pa ulahi', 'Naa pa ka og gamay nga panahon karong gabii. Ablihi ang app ug basaha ang imong devotion.'],
-  ['🕊️ Kumusta ang imong devotion?', 'Kung nakabasa ka na, pislita ang button sa app. Kung wala pa, basaha una ug ayaw kalimot pag-ampo.']
-];
+const GENERIC_DONE = ['🙏 Padayon sa pag-ampo', 'Salamat sa imong devotion karong adlawa. Padayon sa pag-ampo ug pagpasalamat sa Ginoo.'];
+
+// Mga bersikulo gikan sa Cebuano Bible (Cebuano Pinadayag) — eksakto nga teksto
+const VERSES = {
+ "1 Pedro 5:7": "Itugyan kaniya ang tanan ninyong kabalaka kay siya nag-atiman kaninyo.",
+ "1 Tesalonica 5:18": "ug pagpasalamat kamo bisag unsay modangat kaninyo. Kini mao ang kabubut-on sa Dios nga buhaton ninyo sa ngalan ni Cristo Jesus.",
+ "1 Timoteo 4:4-5": "Ang tanan nga gibuhat sa Dios maayo. Ang tanan angay dawaton uban ang pagpasalamat ug walay isalikway bisan unsa kay ang pulong sa Dios ug ang pag-ampo maoy nakapabalaan niini.",
+ "Jeremias 33:3": "Tawgon mo ako, ug ako motubag kanimo, ug magapakita kanimo ug dagkung mga butang, ug malisud, nga wala mo hibaloi.",
+ "Joel 2:12": "bumalik kamo kanako uban ang bug-os ninyong kasingkasig, ug uban ang pagpuasa, ug uban ang paghilak, ug uban ang pagbalata…",
+ "Josue 1:8": "Ayaw pag-ibulag kining basahon sa Kasugalan sa imong baba; hinonoa magpalandung ka niana sa adlaw ug sa gabii…",
+ "Juan 15:7": "Kon magpabilin kamo kanako ug ang akong mga pulong magpabilin kaninyo, makapangayo kamog bisan unsa ug madawat ninyo kini.",
+ "Juan 16:13": "Apan inig-abot sa Espiritu sa kamatuoran, tultolan kamo niya sa tibuok kamatuoran.",
+ "Mateo 17:21": "Apan kining matanga dili mahimo sa pagpagula gawas sa paagi sa pag-ampo ug pagpuasa.",
+ "Mateo 26:41": "Pagtukaw kamo ug pag-ampo aron dili kamo madaog sa panulay. Andam ang espiritu apan luya ang lawas.",
+ "Mateo 4:4": "Ang tawo mabuhi dili sa tinapay lamang, kondili sa matag-pulong nga magagula sa baba sa Dios",
+ "Mateo 6:33": "Apan maoy unaha ninyo pagpangita ang gingharian ug ang pagkamatarung gikan sa Dios, ug unya kining tanang mga butanga igadugang ra kaninyo.",
+ "Panultihon 3:5-6": "Salig sa Ginoo sa bug-os mong kasingkasing. Ayaw gayod pagsalig sa imong kaalam. Hinumdomi siya sa tanan mong buhaton ug tultolan ka niya sa matarong nga dalan.",
+ "Panultihon 4:23": "Ang imong mga hunahuna maoy tinubdan sa kinabuhi busa bantayi sila ingon nga labing bililhon mong bahandi.",
+ "Salmo 100:4": "Sulod kamo sa iyang Templo ug pasalamati siya didto… Pasalamati ug dayga siya!",
+ "Salmo 118:1": "Pasalamati ninyo ang Ginoo tungod kay siya maayo ug ang iyang gugma molungtad hangtod sa kahangtoran!",
+ "Salmo 118:24": "Mao kini ang adlaw nga hinumdoman nato ang pagluwas sa Ginoo kanato; maglipay ug magmaya kita niini.",
+ "Salmo 119:105": "Ang imong pulong maoy suga nga magtultol kanako ug maoy kahayag sa akong agianan.",
+ "Salmo 119:130": "Ang kahulogan sa imong mga pagtulon-an naghatag ug kahayag, ug naghatag ug salabotan sa mga walay kahibalo.",
+ "Salmo 119:148": "Nagtukaw ako tibuok gabii aron pagpamalandong sa imong mga pulong.",
+ "Salmo 119:62": "Sa tungang gabii momata ako aron pagdayeg kanimo tungod sa matarong mong mga hukom.",
+ "Salmo 141:2": "Dawata ang akong pag-ampo sama sa insenso ug ang akong binayaw nga mga kamot ingon nga halad panahon sa kagabhion.",
+ "Salmo 4:8": "Mohigda ug matulog ako nga malinawon kay ikaw lamang, O Ginoo, ang magbantay kanako.",
+ "Salmo 5:3": "Sa kabuntagon, O Ginoo, dungga ang akong pag-ampo; sa kabuntagon nag-andam akog mga halad ug naghulat ako kanimo.",
+ "Salmo 63:6": "Inighigda nako maghandom ako kanimo, ug sa tibuok gabii ikaw ang akong gihunahuna,",
+ "Santiago 4:8": "Duol kamo sa Dios ug moduol siya kaninyo. Paghinulsol kamo, mga makasasala! Hinloi ang inyong kasingkasing, mga tigpakaaron-ingnon!"
+};
+// Ang ' (Reperensya)' sa katapusan sa mensahe mapulihan sa tinuod nga bersikulo
+const withVerse = t => t.replace(/ \(([^()]+)\)$/, (m, r) => VERSES[r] ? '\n\u201C' + VERSES[r] + '\u201D \u2014 ' + r : m);
+
+async function getState() {
+  try {
+    const c = await caches.open('bcm-state');
+    const r = await c.match('state');
+    return r ? await r.json() : {};
+  } catch (e) { return {}; }
+}
 
 self.addEventListener('push', e => {
-  const d = new Date(), h = d.getHours();
-  const day = Math.floor((d.getTime() - d.getTimezoneOffset() * 60000) / 864e5);
-  const set = h < 12 ? MSG_AM : MSG_PM;
-  const [title, body] = set[day % set.length];
-  e.waitUntil(self.registration.showNotification(title, {
-    body, icon: 'icon-192.png', badge: 'icon-192.png', tag: 'bcm-devo', renotify: true, data: { url: './' }
-  }));
+  e.waitUntil((async () => {
+    const d = new Date(), h = d.getHours(), m = d.getMinutes();
+    const n = Math.floor((d.getTime() - d.getTimezoneOffset() * 60000) / 864e5);
+    const st = await getState();
+    const done = st.d === n;
+    const slot = Math.floor(m / 15);
+    const idx = n * 96 + h * 4 + slot;
+    let title, body, tag = 'bcm-devo';
+    if (m < 20 && PRAY[h]) {
+      const [t, arr] = PRAY[h];
+      title = t; body = withVerse(arr[n % arr.length]); tag = 'bcm-pray-' + h;
+      if (!done && h >= 5 && h <= 21) body += '\n📖 Wala pa nahuman ang imong devotional karong adlawa.';
+    } else if (!done) {
+      [title, body] = NUDGE[idx % NUDGE.length]; body = withVerse(body);
+    } else {
+      [title, body] = GENERIC_DONE;
+    }
+    await self.registration.showNotification(title, {
+      body, icon: 'icon-192.png', badge: 'icon-192.png', tag, renotify: true,
+      requireInteraction: false, data: { url: './' }
+    });
+  })());
+});
+
+// Gi-save sa app ang kahimtang (nahuman na ba ang devotion karon) aron mahibal-an sa SW
+self.addEventListener('message', e => {
+  const d = e.data;
+  if (d && d.type === 'bcm-state') {
+    e.waitUntil((async () => {
+      const c = await caches.open('bcm-state');
+      await c.put('state', new Response(JSON.stringify({ d: d.done || 0 })));
+    })());
+  }
 });
 
 self.addEventListener('notificationclick', e => {
