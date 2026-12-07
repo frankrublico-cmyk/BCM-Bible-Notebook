@@ -1,12 +1,13 @@
 // BCM Bible Notebook - offline support
 // cebuano_bible.js awtomatik nga mo-update (dili na kinahanglan usbon ang VERSION).
 // Usbon ra ang VERSION kung giusab nimo ang ver_*.js (KJV, NIV, ug uban pa).
-const VERSION = 'v2';
+try { importScripts('verse-notes.js'); } catch (e) {}   // mubo nga pasabot sa matag bersikulo (self.BCM_NOTES)
+const VERSION = 'v3';
 const CORE = `bcm-core-${VERSION}`;      // gamay nga mga file, ma-update dayon
 const DATA = `bcm-data-${VERSION}`;      // dagko nga Bibliya (cache-first)
 const EXT  = 'bcm-ext-v1';               // fonts, pdf.js gikan sa CDN
 
-const CORE_FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png',
+const CORE_FILES = ['./', 'index.html', 'manifest.webmanifest', 'verse-notes.js', 'icon-192.png', 'icon-512.png',
   'icon-maskable-512.png', 'apple-touch-icon.png',
   'icons/logo.png', 'icons/bible.png', 'icons/search.png', 'icons/notebook.png', 'icons/microphone.png', 'icons/pdf.png', 'icons/notification-bell.png', 'icons/amen-praying-hands.png', 'icons/dark-light-toggle.png', 'icons/settings.png', 'icons/home.png', 'icons/pencil.png', 'icons/trash-bin.png', 'icons/paperclip.png', 'icons/document.png', 'icons/note-add.png', 'icons/download-file.png', 'icons/upload-file.png', 'icons/cloud-upload.png', 'icons/music-note.png', 'icons/folder.png', 'icons/note-edit-pencil.png', 'icons/bible-check.png', 'icons/bulb-search.png', 'icons/sparkles.png'];
 const DATA_FILES = ['cebuano_bible.js'];
@@ -202,34 +203,79 @@ async function getState() {
   } catch (e) { return {}; }
 }
 
+// Matag klase sa notification naay kaugalingong "tono": vibration pattern (Android) ug hitsura.
+// (Ang tunog mismo gikan sa notification sound sa device; dili mapili sa website.)
+const TONE = {
+  pray:  { vibrate: [220, 90, 220, 90, 420], label: 'Oras sa Pag-ampo' },
+  nudge: { vibrate: [140, 70, 140],          label: 'Pahinumdom sa Devotion' },
+  done:  { vibrate: [260],                   label: 'Padayon sa Pag-ampo' }
+};
+const VERSE_KEYS = Object.keys(VERSES);
+const IS_MOBILE = /Android|iPhone|iPad|iPod|Mobile/i.test((self.navigator && self.navigator.userAgent) || '');
+
+// Bahinon ang mensahe: { msg, ref } (ref = " (Reperensya)" sa katapusan kung naa sa VERSES)
+function splitMsg(t) {
+  const m = t.match(/ \(([^()]+)\)$/);
+  return m && VERSES[m[1]] ? { msg: t.slice(0, m.index), ref: m[1] } : { msg: t, ref: null };
+}
+
+// Himoa ang sulod sa notification + ang datos nga ipakita sa design view inig click
+function buildNotif(d, done) {
+  const h = d.getHours(), m = d.getMinutes();
+  const n = Math.floor((d.getTime() - d.getTimezoneOffset() * 60000) / 864e5);
+  const slot = Math.floor(m / 15);
+  const idx = n * 96 + h * 4 + slot;
+  let title, raw, tag = 'bcm-devo', kind = 'nudge';
+  if (m < 20 && PRAY[h]) {
+    const [t, arr] = PRAY[h];
+    title = t; raw = arr[n % arr.length]; tag = 'bcm-pray-' + h; kind = 'pray';
+  } else if (!done) {
+    [title, raw] = NUDGE[idx % NUDGE.length];
+  } else {
+    [title, raw] = GENERIC_DONE; kind = 'done';
+  }
+  const sp = splitMsg(raw);
+  // kung wala'y bersikulo ang mensahe, pilia ang usa gikan sa lista (lahi matag higayon)
+  const ref = sp.ref || VERSE_KEYS[(n * 7 + h * 3 + slot) % VERSE_KEYS.length];
+  let body = withVerse(raw);
+  if (kind === 'pray' && !done && h >= 5 && h <= 21) body += '\n📖 Wala pa nahuman ang imong devotional karong adlawa.';
+  const notes = self.BCM_NOTES || {};
+  return {
+    title, body, tag, kind,
+    view: { t: title, m: sp.msg, r: ref, v: VERSES[ref], x: notes[ref] || '', k: kind, d: done ? 1 : 0 }
+  };
+}
+
+async function showBcm(done) {
+  const x = buildNotif(new Date(), done);
+  const opts = {
+    body: x.body, icon: 'icon-192.png', badge: 'icon-192.png', tag: x.tag, renotify: true,
+    vibrate: TONE[x.kind].vibrate, timestamp: Date.now(), lang: 'ceb',
+    // desktop (Windows/Mac/Linux): ayaw hawani dayon ang oras sa pag-ampo
+    requireInteraction: !IS_MOBILE && x.kind === 'pray',
+    data: { url: './', view: x.view }
+  };
+  try {
+    if (self.Notification && Notification.maxActions > 0) {
+      opts.actions = [{ action: 'read', title: '📖 Basaha na' }, { action: 'later', title: 'Sa ulahi' }];
+    }
+  } catch (e) {}
+  await self.registration.showNotification(x.title, opts);
+}
+
 self.addEventListener('push', e => {
   e.waitUntil((async () => {
-    const d = new Date(), h = d.getHours(), m = d.getMinutes();
-    const n = Math.floor((d.getTime() - d.getTimezoneOffset() * 60000) / 864e5);
     const st = await getState();
-    const done = st.d === n;
-    const slot = Math.floor(m / 15);
-    const idx = n * 96 + h * 4 + slot;
-    let title, body, tag = 'bcm-devo';
-    if (m < 20 && PRAY[h]) {
-      const [t, arr] = PRAY[h];
-      title = t; body = withVerse(arr[n % arr.length]); tag = 'bcm-pray-' + h;
-      if (!done && h >= 5 && h <= 21) body += '\n📖 Wala pa nahuman ang imong devotional karong adlawa.';
-    } else if (!done) {
-      [title, body] = NUDGE[idx % NUDGE.length]; body = withVerse(body);
-    } else {
-      [title, body] = GENERIC_DONE;
-    }
-    await self.registration.showNotification(title, {
-      body, icon: 'icon-192.png', badge: 'icon-192.png', tag, renotify: true,
-      requireInteraction: false, data: { url: './' }
-    });
+    const d = new Date();
+    const n = Math.floor((d.getTime() - d.getTimezoneOffset() * 60000) / 864e5);
+    await showBcm(st.d === n);
   })());
 });
 
 // Gi-save sa app ang kahimtang (nahuman na ba ang devotion karon) aron mahibal-an sa SW
 self.addEventListener('message', e => {
   const d = e.data;
+  if (d && d.type === 'bcm-test') { e.waitUntil(showBcm(false)); return; }   // "Sulayi ang notification" button sa app
   if (d && d.type === 'bcm-state') {
     e.waitUntil((async () => {
       const c = await caches.open('bcm-state');
@@ -240,9 +286,18 @@ self.addEventListener('message', e => {
 
 self.addEventListener('notificationclick', e => {
   e.notification.close();
+  if (e.action === 'later') return;
+  const view = Object.assign({}, (e.notification.data || {}).view || {});
+  if (e.action === 'read') view.go = 'dev';           // gi-tap ang "Basaha na": diretso sa devotional
   e.waitUntil((async () => {
     const all = await clients.matchAll({ type: 'window', includeUncontrolled: true });
-    for (const c of all) { if ('focus' in c) return c.focus(); }
-    return clients.openWindow('./');
+    for (const c of all) {
+      if ('focus' in c) {
+        try { c.postMessage({ type: 'bcm-open-notif', view }); } catch (err) {}
+        return c.focus();
+      }
+    }
+    const q = view && view.t ? '?n=' + encodeURIComponent(JSON.stringify(view)) : '';
+    return clients.openWindow('./' + q);
   })());
 });
