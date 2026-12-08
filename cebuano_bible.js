@@ -7762,15 +7762,15 @@ const myBibleData = {
                         },
                         {
                             "verse": 49,
-                            "text": "Usa ka kasugoan mahimo nga alang sa natawo sa yuta, ug alang sa dumuloong nga moabut sa taliwala ninyo."
+                            "text": "Ang maong patakaran sundon sa lumad nga Israelita ingon man sa mga langyaw nga nagpuyo tipon kaninyo.” "
                         },
                         {
                             "verse": 50,
-                            "text": "Mao kini ang gibuhat sa tanan nga mga anak sa Israel; ingon sa gisugo ni Jehova kang Moises ug kang Aaron, mao usab ang gibuhat nila."
+                            "text": "Gituman sa tanang mga Israelita ang gisugo sa Ginoo kang Moises ug kang Aaron."
                         },
                         {
                             "verse": 51,
-                            "text": "Ug nahitabo niadtong maong adlalw gikuha n Jehova ang mga anak sa Israel gikan sa yuta sa Egipto ingon soa ilang mga panon."
+                            "text": "Niadto gayong adlawa gidala sa Ginoo ang mga Israelita gawas sa Ehipto sumala sa ilang mga hut-ong."
                         }
                     ]
                 },
@@ -7779,91 +7779,91 @@ const myBibleData = {
                     "verses": [
                         {
                             "verse": 1,
-                            "text": "Ug si Jehova misulti kang Moises nga nagaingon:"
+                            "text": "Ang Ginoo miingon kang Moises, "
                         },
                         {
                             "verse": 2,
-                            "text": "Magbalaan kanako ang tanan nga panganay, bisan unsa nga magabuka sa taguangkan sa taliwa sa mga anak sa Israel, maingon man sa tawo mao usab sa mananap: kana ako man."
+                            "text": "“Ihalad kanako ang tanang kamagulangang anak nga lalaki sa mga Israelita ug ang tanang panganay sa kahayopan kay akoa sila.”"
                         },
                         {
                             "verse": 3,
-                            "text": "Ug si Moises miingon sa katawohan: Hinumdumi ninyo kining adlawa, nga niini mipahawa kamo gikan sa Egipto, sa balay sa pagkaulipon; kay si Jehova mikuha kaninyo gikan niining dapita pinaagi sa kamot nga kusgan: busa ayaw kamo pagkaon sa tinapay nga may levadura."
+                            "text": "Si Moises miingon sa katawhan, “Hinumdomi ninyo kining adlawa nga maoy inyong pagbiya sa Ehipto diin kamo giulipon kay gipagawas kamo sa Ginoo pinaagi sa iyang talagsaong gahom. Ayaw kamo pagkaon ug pan nga may patubo."
                         },
                         {
                             "verse": 4,
-                            "text": "Niining adlawa nanggula kamo sa bulan nga Abib:"
+                            "text": "Niining adlawa sa bulan sa Abib, mobiya kamo sa Ehipto. "
                         },
                         {
                             "verse": 5,
-                            "text": "Ug mahitabo, nga sa pagpasulod ni Jehova kaninyo sa yuta sa mga Canaanhon, ug sa mga Hetehanon, ug sa mga Amorehanon, ug sa mga Hebehanon, ug sa mga Jebusehanon, nga gipanumpaan niya sa inyong mga ginikanan nga iyang igahatag kaninyo, kadtong usa ka yuta nga nagapaagay sa gatas ug dugos, nga magasaulog kamo niini nga pag-alagad niining bulana:"
+                            "text": "Busa kon madala na kamo sa Ginoo ngadto sa yuta nga tabunok kaayo nga gipuy-an sa mga Canaanhon, sa mga Hitihanon, sa mga Amorihanon, sa mga Hibihanon ug sa mga Jebusihanon nga iyang gisaad sa inyong mga katigulangan nga ihatag kaninyo, sauloga ninyo niining bulana kining mosunod nga seremonyas: "
                         },
                         {
                             "verse": 6,
-                            "text": "Pito ka adlaw magakaon ka sa tinapay nga walay levadura, ug sa ikapito ka adlaw mao ang fiesta alang kang Jehova."
+                            "text": "Sulod sa pito ka adlaw pan nga walay patubo ang inyong kan-on ug sa ikapitong adlaw himoa ang usa ka kasaulogan alang sa Ginoo. "
                         },
                         {
                             "verse": 7,
-                            "text": "Tinapay nga walay levadura maoy pagakan-on sulod sa pito ka adlaw; ug walay tinapay nga may levadura nga makita diha kanimo, ni levadura makita diha kanimo sa tanan mo nga mga utlanan."
+                            "text": "Pan nga walay patubo ang kan-on ninyo sulod sa pito ka adlaw ug kinahanglan nga wala gayoy patubo o pan nga may patubo bisan asa sa inyong dapit."
                         },
                         {
                             "verse": 8,
-                            "text": "Ug magsugilon ka niadtong adlawa sa imong anak nga lalake nga magaingon: Kini gibuhat tungod niadto nga gibuhat ni Jehova kanako, sa migula ako gikan sa Egipto."
+                            "text": "Niadtong adlawa ipasabot ninyo sa inyong mga anak nga gihimo kining tanan aron paghandom sa gihimo sa Ginoo kaninyo sa pagbiya ninyo sa Ehipto. "
                         },
                         {
                             "verse": 9,
-                            "text": "Ug kini mahimo kanimo nga usa ka ilhanan sa ibabaw sa imong kamot ug usa ka handumanan sa atubangan sa imong mga mata, aron ang Kasugoan ni Jehova anha sa imong baba; kay tungod sa kamot nga kusgan gikuha ka ni Jehova gikan sa Egipto."
+                            "text": "Kining maong seremonyas magsilbing usa ka timaan diha sa inyong kamot ug usa ka patik diha sa inyong agtang nga magpahinumdom kaninyo aron magpadayon kamo paghisgot sa Balaod sa Ginoo kay siya ang nagpagawas kaninyo sa Ehipto pinaagi sa iyang talagsaong gahom."
                         },
                         {
                             "verse": 10,
-                            "text": "Busa, ikaw magabantay niini nga tulomanon sa iyang panahon sa tuigtuig."
+                            "text": "Busa tumana kining seremonyas matag tuig sa gitakda nga panahon."
                         },
                         {
                             "verse": 11,
-                            "text": "Ug sa pagpasulod ni Jehova kanimo sa yuta sa mga Canaanhon, ingon sa iyang gipanumpa kanimo ug sa imong mga ginikanan, ug sa magahatag siya niana kanimo,"
+                            "text": "“Sa dihang dad-on na kamo sa Ginoo ngadto sa yuta sa mga Canaanhon sumala sa gisaad niya kaninyo ug sa inyong katigulangan ug inighatag niya niini kaninyo, "
                         },
                         {
                             "verse": 12,
-                            "text": "Pagalainon mo alang kang Jehova ang tanan nga magbuka sa taguangkan; ug ang tanan nga una nga magabuka sa taguangkan sa imong mga mananap; ang mga lake iya kang Jehova."
+                            "text": "ihalad ninyo sa Ginoo ang tanang kamagulangan. Ang matag panganay nga laki sa inyong mga kahayopan iya sa Ginoo. "
                         },
                         {
                             "verse": 13,
-                            "text": "Ug sa tanan nga panganay sa asno ang usa ka book nga nating carnero mao ang igalukat mo; ug kondili ka magalukat niini, nan punggutan mo kini sa liog: ug sa tanan nga panganay sa tawo sa taliwala sa imong mga anak magatubos ikaw."
+                            "text": "Apan gikan kaniya lukata ug nating karnero ang panganay sa inyong mga asno. Kon dili ninyo kini lukaton, balia ninyo ang liog niini. Lukata ninyo ang inyong kamagulangang anak nga lalaki. "
                         },
                         {
                             "verse": 14,
-                            "text": "9 Ug kong sa panahong umalabut mangutana kanimo ang imong anak nga lalake nga magaingon: Unsa ba kini? Magaingon ikaw kaniya: Pinaagi sa kusog sa kamot, si Jehova nagkuha kanato gikan sa Egipto, sa balay sa pagkaulipon."
+                            "text": "Kon sa umaabot nga panahon mangutana ang inyong anak nga lalaki sa kahulogan niini, tubaga siya, ‘Ang Ginoo nagpagawas kanamo sa Ehipto diin kami giulipon. Giluwas kami niya pinaagi sa iyang talagsaong gahom."
                         },
                         {
                             "verse": 15,
-                            "text": "Ug nahitabo nga si Faraon sa halus motugot kanamo sa pagpalakaw, si Jehova nagpatay sa tanan nga panganay sa yuta sa Egipto, gikan sa panganay sa tawo hangtud sa panganay sa kahayupan; busa ako nagahalad alang kang Jehova sa tanan nga panganay nga lake; apan ang tanan nga panganay sa akong mga anak gitubos ko."
+                            "text": "Sa dihang nagmagahi ang hari sa Ehipto ug nagdumili sa pagpalakaw kanamo, gipatay sa Ginoo ang tanang kamagulangang anak nga lalaki sa mga Ehiptohanon ug ang tanang panganayng laki sa mga kahayopan. Busa ihalad namo sa Ginoo ang tanang panganay nga laki apan lukaton namo ang among mga kamagulangang anak nga lalaki. "
                         },
                         {
                             "verse": 16,
-                            "text": "Ug kini mahimo alang kanimo nga usa ka timaan sa ibabaw sa imong kamot, ug ingon nga mga ilhanan sa taliwala sa imong mga mata; tungod kay si Jehova mao ang nagkuha kanato gikan sa Egipto pinaagi sa kamot nga kusgan."
+                            "text": "Kining maong seremonyas mahimong usa ka tigpahinumdom, sama sa usa ka timaan diha sa among mga kamot o usa ka patik diha sa among mga agtang kay gipagawas man kami sa Ginoo gikan sa Ehipto pinaagi sa iyang talagsaong gahom.’”"
                         },
                         {
                             "verse": 17,
-                            "text": "Ug nahitabo nga sa mitugot si Faraon sa pagpalakaw sa katawohan, ang Dios wala magdala kanila sa dalan sa yuta sa mga Filistehanon, bisan tuod kadto maoy duol; kay ang Dios nag-ingon: ingali unya ug magbasul ang katawohan kong makakita sila ug gubat, ug mamalik sila ngadto sa Egipto."
+                            "text": "Sa dihang gipalakaw na sa hari sa Ehipto ang mga Israelita, wala sila dad-a sa Dios agi sa dalan sa yuta sa mga Filistihanon bisan pag kini mao ang labing laktod. Miingon ang Dios, “Dili ko gusto nga mausab ang hunahuna sa mga Israelita inigkakita nilag gubat kay tingalig mobalik sila sa Ehipto.”"
                         },
                         {
                             "verse": 18,
-                            "text": "Apan gimandoan sa Dios ang katawohan sa paglibot pinaagi sa kamingawan duol sa dagat nga Mapula. Ug mitungas nga may mga hinagiban ang mga anak sa Israel gawas sa Egipto."
+                            "text": "Busa gidala niya sila libot sa awaaw nga dapit paingon sa Dagat nga Pula. Armado ang mga Israelita nga migikan sa Ehipto."
                         },
                         {
                             "verse": 19,
-                            "text": "Gikuha ni Moises uban kaniya ang mga bukog ni Jose: kay nakigpanumpa siya sa mga anak sa Israel nga nagaingon: Ang Dios sa pagkamatuod magadu-aw kaninyo, ug pagadad-on ninyo ang akong mga bukog gikan dinhi kauban ninyo."
+                            "text": "Gidala ni Moises ang mga bukog ni Jose sumala sa gipapanumpa ni Jose sa mga Israelita nga buhaton gayod nila kay si Jose miingon, “Motabang gayod kaninyo ang Dios; unya dad-a ninyo ang akong mga bukog.”"
                         },
                         {
                             "verse": 20,
-                            "text": "Ug migikan sila sa Sucoth, ug napahamutang sila sa Etham sa daplin sa kamingawan."
+                            "text": "Mibiya sila sa Sucot ug nagkampo didto sa Etam, sa daplin sa kamingawan. "
                         },
                         {
                             "verse": 21,
-                            "text": "Ug si Jehova milakaw nga nag-una kanila sa adlaw pinaagi sa usa ka haligi nga panganod aron sa pagmando kanila sa dalan, ug sa kagabhion pinaagi sa usa ka panganod nga kalayo sa pag-iwag kanila aron sila makalakaw sa adlaw ug sa gabii."
+                            "text": "Sa adlaw, nag-una kanila ang Ginoo pinaagi sa panganod nga daw haligi aron paggiya kanila sa agianan. Sa gabii nag-una siya pinaagi sa kalayo aron paghatag kanila ug kahayag. Sa ingon makapanaw sila adlaw ug gabii. "
                         },
                         {
                             "verse": 22,
-                            "text": "Wala mobulag sa pag-una sa katawohan ang haligi nga panganod sa adlaw, ug ang panganod nga kalayo sa gabii."
+                            "text": "Ang panganod kanunayng diha sa ilang atubangan panahon sa adlaw ug ang kalayo panahon sa gabii."
                         }
                     ]
                 },
@@ -7872,127 +7872,127 @@ const myBibleData = {
                     "verses": [
                         {
                             "verse": 1,
-                            "text": "Ug nagsulti si Jehova kang Moises nga nagaingon:"
+                            "text": "Ang Ginoo miingon kang Moises, "
                         },
                         {
                             "verse": 2,
-                            "text": "Sultihan mo ang mga anak sa Israel nga managbalik sila, ug ipahamutang nila ang ilang campo sa dili pa moabut sa Pihahirot, sa taliwala sa Migdol ug sa dagat dapit sa Baal-sepon: sa atubangan niini ipahamutang ninyo ang campo sa haduol sa dagat."
+                            "text": "“Pabalika ang mga Israelita ug pakampoha sila atbang sa Pihahirot, tungatunga sa Migdol ug sa Dagat nga Pula duol sa Baalsepon. Ingna sila, ‘Kinahanglan nga magkampo kamo daplin sa dagat duol sa Baalsepon.’ "
                         },
                         {
                             "verse": 3,
-                            "text": "Ug si Faraon magaingon mahatungod sa mga anak sa Israel: Nalit-ag sila sa yuta, ang kamingawan naglukob kanila."
+                            "text": "Ang hari sa Ehipto maghunahuna nga ang mga Israelita nasalaag ug dili makagula sa dapit nga awaaw."
                         },
                         {
                             "verse": 4,
-                            "text": "Ug pagapagahion ko ang kasingkasing ni Faraon ug iyang apason sila; ug pagahimayaon ako ni Faraon ug sa tanan niya nga kasundalohan, ug manghibalo ang mga Egiptohanon nga ako mao si Jehova. Ug sila nagbuhat sa ingon."
+                            "text": "Pagahion ko ang kasingkasing sa hari ug gukdon niya sila ug sa ingon mapasidunggan ako sa akong kadaogan batok sa hari ug sa iyang kasundalohan. Unya mahibaloan sa mga Ehiptohanon nga ako ang Ginoo.” Ug gituman sa mga Israelita ang gisugo kanila."
                         },
                         {
                             "verse": 5,
-                            "text": "Ug gipahibalo ang hari sa Egipto nga ang katawohan mikalagiw: ug ang kasingkasing ni Faraon ug ang sa iyang mga alagad mibalik batok sa katawohan, ug miingon sila: Unsa kining atong gibuhat nga gitugotan ta ang pagpalakaw sa Israel aron nga dili sila kanato magaalagad?"
+                            "text": "Sa dihang ang hari sa Ehipto gisuginlan nga nanglakaw na ang mga Israelita, nausab ang hunahuna niya ug sa iyang mga opisyal bahin sa mga Israelita. Miingon sila, “Nganong gibuhian ta man ang mga Israelita? Wala na hinuon kitay mga ulipon!” "
                         },
                         {
                             "verse": 6,
-                            "text": "Ug giandam niya ang iyang carro, ug gidala niya uban kaniya ang iyang katawohan:"
+                            "text": "Busa giandam sa hari ang iyang karwahing iggugubat ug ang iyang mga sundalo."
                         },
                         {
                             "verse": 7,
-                            "text": "Ug gidala niya ang unom ka gatus ka carro nga pinili ug ang tanan nga mga carro sa Egipto, ug ang mga pangulo sa ibabaw nilang tanan."
+                            "text": "Gidala niya ang 600 sa labing maayong karwahi ug ang uban pang mga karwahi nga gidumala sa mga opisyal. "
                         },
                         {
                             "verse": 8,
-                            "text": "Ug gipagahi ni Jehova ang kasingkasing ni Faraon nga hari sa Egipto, ug giapas niya ang mga anak sa Israel, kay ang mga anak sa Israel nanggikan nga adunay kamot nga gamhanan."
+                            "text": "Gipagahi sa Ginoo ang kasingkasing sa hari ug gigukod niya ang mga Israelita nga maisugong namiya. "
                         },
                         {
                             "verse": 9,
-                            "text": "Ug giapas sila sa mga Egiptohanon, uban ang tanan nga mga kabayo ug mga carro ni Faraon, ug ang iyang katawohan nga nagakabayo, ug ang iyang kasundalohan, ug sila hing-abutan nila nga nagpahamutang sa campo nga haduol sa dagat, sa luyo sa Pihahirot, sa wala pa moabut sa Baal-sepon."
+                            "text": "Ang mga Ehiptohanong kasundalohan uban sa ilang mga karwahi migukod kanila ug hiapsan nila ang mga Israelita sa ilang gikampohan daplin sa Dagat nga Pula, duol sa Pihahirot ug sa Baalsepon."
                         },
                         {
                             "verse": 10,
-                            "text": "Ug sa paghiduol ni Faraon, ang mga anak sa Israel nanagyahat sa ilang mga mata, ug ania karon, ang mga Egiptohanon nanagsunod kanila; ug nangahadlok sila pag-ayo, ug nanagtu-aw ang mga anak sa Israel kang Jehova."
+                            "text": "Sa dihang duol na ang hari ug ang iyang kasundalohan, nangahadlok pag-ayo ang mga Israelita ug nagpakitabang sila sa Ginoo. "
                         },
                         {
                             "verse": 11,
-                            "text": "Ug miingon sila kang Moises: Tungod ba kay walay mga lubnganan sa Egipto, gikuha mo kami aron nga mangamatay kami sa kamingawan? Ngano ba nga nagbuhat ka sa ingon niini kanamo, nga gikuha mo kami sa Egipto?"
+                            "text": "Miingon sila kang Moises, “Wala na bay kalubngan kanamo didto sa Ehipto nga gidala mo man kami dinhi sa dapit nga awaaw aron lamang mamatay? Tan-awag unsay among gidangatan tungod sa imong pagdala kanamo gawas sa Ehipto!"
                         },
                         {
                             "verse": 12,
-                            "text": "Dili ba kini mao nga ginasulti namo kanimo sa Egipto nga nagaingon: Pasagdi lamang kami nga magaalagad sa mga Egiptohanon? Kay labing maayo pa kanamo ang pagalagad sa mga Egiptohanon, kay sa mangamatay kami sa kamingawan."
+                            "text": "Dili ba nagpasidaan man kami kanimo sa wala pa kita manglakaw nga mahitabo gayod kini? Giingnan ka namo, ‘Pasagdi lamang kami nga magpaulipon sa mga Ehiptohanon.’ Maayo pa nga magpabilin kami nga ulipon kay sa mamatay dinhi sa awaaw.”"
                         },
                         {
                             "verse": 13,
-                            "text": "Ug si Moises miingon sa katawohan: Ayaw kahadlok; dili kamo maglihok, ug tan-awa ninyo ang kaluwasan ni Jehova, nga iyang pagabuhaton karon kaninyo; kay ang mga Egiptohanon nga inyong hikit-an karon, dili na ninyo hikit-an hangtud sa kahangturan."
+                            "text": "Miingon si Moises sa katawhan, “Ayaw kamo kahadlok! Pabilin sa inyong nahimutangan ug tan-awa ang buhaton sa Ginoo niining adlawa aron pagluwas kaninyo. Kanang mga Ehiptohanon dili na ninyo makita pag-usab. "
                         },
                         {
                             "verse": 14,
-                            "text": "Si Jehova makig-away alang kaninyo, ug maghilum kamo."
+                            "text": "Paghilom lamang kamo kay ang Ginoo maoy makig-away alang kaninyo.”"
                         },
                         {
                             "verse": 15,
-                            "text": "Unya si Jehova miingon kang Moises: Ngano ba nga nagatu-aw ikaw kanako? ingna ang mga anak sa Israel nga magapadayon sila:"
+                            "text": "Ang Ginoo miingon kang Moises, “Nganong nagpakitabang ka man kanako? Papadayona ang mga Israelita sa unahan. "
                         },
                         {
                             "verse": 16,
-                            "text": "Ug bakyawon mo ang imong sungkod, ug ituy-od mo ang imong kamot sa ibabaw sa dagat ug iwayon mo kini, ug magasulod ang mga anak sa Israel sa taliwala sa dagat sa yuta nga mamala."
+                            "text": "Iisa ang imong sungkod ug ipataas ang imong kamot ibabaw sa dagat aron mabahin kini ug ang mga Israelita makalakaw sa mala nga yuta. "
                         },
                         {
                             "verse": 17,
-                            "text": "Ug ako, ania karon, akong pagagahion ang mga kasingkasing sa mga Egiptohanon, ug sila moapas kanila ug ako pagahimayaon ni Faraon, ug sa tibook niya nga kasundalohan, ug sa iyang mga carro, ug sa iyang mga magkakabayo;"
+                            "text": "Pagahion ko ang kasingkasing sa mga Ehiptohanon aron gukdon nila ang mga Israelita. Sa ingon kapasidunggan ako sa akong kadaogan batok sa hari sa Ehipto, sa tanan niyang kasundalohan, sa mga magkakarwahi ug sa iyang mga magkakabayo. "
                         },
                         {
                             "verse": 18,
-                            "text": "Ug manghibalo ang mga Egiptohanon nga ako mao si Jehova, sa pagahimayaon ako ni Faraon, sa iyang mga carro, ug sa iyang mga magkakabayo."
+                            "text": "Sa dihang mabuntog ko na sila, mahibaloan sa mga Ehiptohanon nga ako ang Ginoo.”"
                         },
                         {
                             "verse": 19,
-                            "text": "Ug ang manolonda sa Dios nga nagalakaw sa atubangan sa campo sa Israel, mibalhin gikan sa ilang atubangan ug miadto sa ilang likod; ug ang haligi nga panganod, mibalhin gikan sa ilang atubangan, ug napahamutang sa ilang likod."
+                            "text": "Unya ang anghel sa Dios nga nag-una sa kasundalohan sa Israel mibalhin sa likod ug ang panganod nga daw haligi mibalhin usab ngadto sa luyo nila."
                         },
                         {
                             "verse": 20,
-                            "text": "Ug kini miadto sa tunga-tunga sa campo sa mga Egiptohanon ug sa Israel; ug didto miadto ang dagum ug ang kangitngit, apan naghayag sa Israel sa kagabhion: ug ang usa wala moduol sa usa sa tibook nga gabii."
+                            "text": "Nagpahimutang kini tungatunga sa kasundalohan sa mga Ehiptohanon ug sa mga Israelita. Busa didto ang panganod ug ang kangitngit. Milabay ang kagabhion ug ang kasundalohan sa Israel ug sa Ehipto wala magkaduol sa tibuok gabii."
                         },
                         {
                             "verse": 21,
-                            "text": "Ug gituy-od ni Moises ang iyang kamot sa ibabaw sa dagat ug gibuhat ni Jehova ang pagpa-iway sa dagat pinaagi sa kakusog sa hangin sa silangan sa tibook niadtong gabhiona, ug nahimo ang dagat nga yutang mamala ug ang mga tubig nabahin."
+                            "text": "Unya giisa ni Moises ang iyang kamot ibabaw sa dagat ug gipasibog sa Ginoo ang dagat pinaagi sa kusog nga hangin gikan sa silangan nga mihuros sa tibuok gabii. Nabahin ang tubig ug nauga ang taliwala niini "
                         },
                         {
                             "verse": 22,
-                            "text": "Ug ang mga anak sa Israel misulod sa taliwala sa dagat sa yutang mamala, ug nangahimo ang mga tubig nga ingon sa paril sa ilang too ug sa ilang wala:"
+                            "text": "ug miagi niini ang mga Israelita. Sa isigkakilid nila nahimong daw duha ka paril ang tubig. "
                         },
                         {
                             "verse": 23,
-                            "text": "Ug ming-agpas kanila ang mga Egiptohanon, nga misunod sa ulahi hangtud sa taliwala sa dagat, ang tanan nga mga kabayo ni Faraon, ug ang iyang mga carro, ug ang iyang mga magkakabayo."
+                            "text": "Gigukod sila sa mga Ehiptohanon uban sa tanang mga kabayo sa hari, sa mga karwahi ug sa mga magkakabayo subay sa ilang giagian sa dagat. "
                         },
                         {
                             "verse": 24,
-                            "text": "Ug nahatabo sa pagbantay sa kabuntagon, nga gitan-aw ni Jehova ang dapit nga hingmutangan sa mga Egiptohanon gikan sa haligi nga kalayo ug sa panganod, ug gigubot niya ang dapit nga hingmutangan sa mga Egiptohanon."
+                            "text": "Sa pagkakaadlawon, midungaw ang Ginoo gikan sa haliging kalayo ug sa panganod ngadto sa mga kasundalohang Ehiptohanon ug gilisang niya sila. "
                         },
                         {
                             "verse": 25,
-                            "text": "Ug iyang gikuha ang mga ligid sa ilang mga carro, ug kini gipanglintuwad nila sa hilabihan gayud. Unya ang mga Egiptohanon miingon: Mangalagiw kita gikan sa atubangan sa Israel, kay si Jehova nagapakig-away alang kanila batok sa mga Egiptohanon."
+                            "text": "Gipagahi niya ang pagtuyok sa mga ligid sa mga karwahi busa naglisod sila pagpadagan ug miingon ang mga Ehiptohanon, “Mosibog kita kay ang Ginoo dapig kanila ug nakig-away kanato!”"
                         },
                         {
                             "verse": 26,
-                            "text": "Ug si Jehova miingon kang Moises: Tuy-ora ang imong kamot sa ibabaw sa dagat, aron ang mga tubig managpamalik sa ibabaw sa mga Egiptohanon, sa ibabaw sa ilang mga carro, ug sa ibabaw sa ilang mga magkakabayo."
+                            "text": "Ang Ginoo miingon kang Moises, “Iisa ang imong kamot ibabaw sa dagat ug motikyop ang tubig ug matabonan ang mga Ehiptohanon uban sa ilang mga karwahi ug mga magkakabayo.”"
                         },
                         {
                             "verse": 27,
-                            "text": "Ug gituy-od ni Moises ang iyang kamot sa ibabaw sa dagat, ug ang dagat hing-ulian sa iyang kusog sa pagkabuntag, ug ang ug gilaglag ni Jehova ang mga Egiptohanon sa taliwala sa dagat."
+                            "text": "Busa giisa ni Moises ang iyang kamot ibabaw sa dagat ug sa pagkabuntag nahibalik ang dagat. Misulay ang mga Ehiptohanon sa pag-ikyas apan nasugat hinuon nila ang tubig."
                         },
                         {
                             "verse": 28,
-                            "text": "Ug namalik ang mga tubig, ug mingsalanap sa mga carro ug sa mga magkakabayo, bisan sa tanan nga kasundalohan ni Faraon nga misunod sa ulahi nila sa dagat; nga walay nahabilin kanila bisan usa."
+                            "text": "Mibalik pagtikyop ang tubig ug natabonan ang mga karwahi, ang mga magkakabayo niini ug ang tanang kasundalohan sa hari nga migukod kanila hangtod sa dagat. Wala gayoy usa nga nahibilin."
                         },
                         {
                             "verse": 29,
-                            "text": "Apan ang mga anak sa Israel nanagpanlakaw sa ibabaw sa mamala nga yuta sa taliwala sa dagat ug ang mga tubig nangahimong ingon sa paril sa ilang too ug sa ilang wala."
+                            "text": "Apan ang mga Israelita miagi sa mamalang yuta taliwala sa dagat ug sa isigkakilid nila nahimong daw duha ka paril ang tubig."
                         },
                         {
                             "verse": 30,
-                            "text": "Sa ingon niana giluwas ni Jehova ang Israel niadtong adlawa gikan sa kamot sa mga Egiptohanon; ug nakita sa Israel ang mga Egiptohanon nga mga patay sa baybayon sa dagat."
+                            "text": "Niadtong adlawa, giluwas sa Ginoo ang katawhan sa Israel ug nakita sa mga Israelita ang mga patayng lawas sa mga Ehiptohanon nga nagbuy-od sa baybayon. "
                         },
                         {
                             "verse": 31,
-                            "text": "Ug nakita sa Israel kadtong dakung buhat nga gibuhat ni Jehova batok sa mga Egiptohanon; ug ang katawohan nahadlok kang Jehova, ug mingtoo sila kang Jehova ug kang Moises nga iyang alagad."
+                            "text": "Nakita nila ang talagsaong gahom nga gigamit sa Ginoo batok sa mga Ehiptohanon busa nangahadlok sila sa Ginoo. Misalig sila sa Ginoo ug sa iyang sulugoon nga si Moises."
                         }
                     ]
                 },
@@ -8001,111 +8001,111 @@ const myBibleData = {
                     "verses": [
                         {
                             "verse": 1,
-                            "text": "Unya miawit si Moises, ug ang mga anak sa Israel, niini nga alawiton kang Jehova ug misulti sa pag-ingon: Magaawit ako kang Jehova, kay siya midaug nga mahimayaon. Ginatukmod niya sa dagat ang kabayo ug ang nagkabayo niini."
+                            "text": "Unya si Moises ug ang mga Israelita nag-awit niining mosunod pahinungod sa Ginoo:"
                         },
                         {
                             "verse": 2,
-                            "text": "Si Jehova mao ang akong kaligonan ug alawiton, Ug nahimo nga akong kaluwasan: Kini mao ang akong Dios, ug ako magadalayeg kaniya: Ang Dios sa akong amahan, ug igapataas ko siya."
+                            "text": "“Awitan ko ang Ang Ginoo mao ang lig-on kong tigpanalipod; siya maoy nagluwas kanako. Siya ang akong Dios ug daygon ko siya, ang Dios sa akong katigulangan, ug mag-awit ako mahitungod sa iyang pagkagamhanan.inoo tungod sa mahimayaon niyang kadaogan: gipanglimbuwad niya sa dagat ang mga kabayo ug ang mga nagkabayo niini."
                         },
                         {
                             "verse": 3,
-                            "text": "Si Jehova maoy tawo sa panggubatan; Si Jehova mao ang iyang ngalan."
+                            "text": "Manggugubat ang Ginoo; Yahweh ang iyang ngalan."
                         },
                         {
                             "verse": 4,
-                            "text": "Ang mga carro ni Faraon ug sa iyang kasundalohan gitukmod niya sa dagat. Ug ang iyang mga pinili nga mga pangulo nangalumos sa Dagat nga Mapula."
+                            "text": "“Gipanglimbuwad niya ngadto sa dagat ang mga karwahi ug mga sundalo sa hari sa Ehipto ug nangalumos sa Dagat nga Pula ang labing maayo niyang mga opisyal."
                         },
                         {
                             "verse": 5,
-                            "text": "Ang mga kahiladman mingtabon kanila; Nangaunlod sila sa kahiladman ingon sa usa ka bato."
+                            "text": "Natabonan sila sa lalom nga dagat ug naunlod sa kahiladman sama sa bato."
                         },
                         {
                             "verse": 6,
-                            "text": "Ang Imong kamot nga too, oh Jehova mahimayaon sa gahum. Ang imong kamot nga too, Oh Jehova, nagadugmok sa kaaway."
+                            "text": "“Gamhanan, O Ginoo, ang tuo mong kamot; gidugmok niini ang mga kaaway."
                         },
                         {
                             "verse": 7,
-                            "text": "Ug sa pagkadaku sa imong kagahum imong gilintuwad kadtong mingtindog batok kanimo: Gisugo mo ang imong kaligutgut, kini naglamoy kanila ingon sa mga laya nga dagami."
+                            "text": "Sa imong harianong kadaogan, gipuo mo ang imong kaaway; ang imong kasuko nagdilaab ug misunog kanila sama sa dagami."
                         },
                         {
                             "verse": 8,
-                            "text": "Sa huyop sa imong mga ilong mingpundok ang mga tubig, Mingtipon-og nga habog ang mga sulog ingon sa usa ka tapok; Ang mga kahiladman mitibook sa kinataliwad-an sa dagat."
+                            "text": "Mihuyop ka ug napundok ang tubig, ug mibarog kini nga tul-id sama sa paril; nabantok ang kinahiladman sa dagat."
                         },
                         {
                             "verse": 9,
-                            "text": "Ang kaaway miingon: Pagalutoson ko, pagaagpason ko, pagabahin-bahinon ko ang mga inagaw, Ang akong tinguha pagatagbawon diha kanila; Pagabakyawon ko ang akong espada, ang kamot ko magalaglag kanila."
+                            "text": "Miingon ang kaaway, ‘Gukdon ko sila ug dakpon; bahinbahinon ko ang ilang kabtangan ug kuhaon ko ang tanan kong higustohan. Laniton ko ang akong espada ug kuhaon ko ang tanan nga anaa kanila.’"
                         },
                         {
                             "verse": 10,
-                            "text": "Gihuypan mo sila sa imong hangin, ug ang dagat milukot kanila. Minglugdang sila ingon sa tingga sa makusog nga mga tubig."
+                            "text": "Apan sa usa mo ka paghuyop gitabonan sila sa dagat; naunlod sila sama sa tingga ngadto sa kahiladman sa tubig."
                         },
                         {
                             "verse": 11,
-                            "text": "Kinsa man ang sama kanimo, oh Jehova, sa taliwala sa mga dios? Kinsa man ang sama kanimo, mahimayaon sa pagkabalaan, Kahaladlokan sa mga pagdayeg, magbubuhat sa mga katingalahan?"
+                            "text": "“Ginoo, kinsa sa mga diosdios ang sama kanimo? Kinsay sama kanimo nga kahibulongan ug balaan? Kinsay sama kanimo nga nagbuhat ug mga milagro ug gikahadlokan tungod sa imong gamhanang mga buhat?"
                         },
                         {
                             "verse": 12,
-                            "text": "Gituy-od mo ang imong kamot nga too, Ang yuta milamoy kanila."
+                            "text": "Giisa mo ang tuo mong kamot ug gilamoy sa yuta ang among kaaway."
                         },
                         {
                             "verse": 13,
-                            "text": "Ikaw sa imong mahigugmaong-kalolot nagmando niining katawohan, nga imong nabawi: Gitultulan mo sila tungod sa imong kabaskug paingon sa imong balaan nga puloy-anan."
+                            "text": "Tungod sa imong makanunayong gugma, gidala mo ang mga tawo nga imong giluwas; pinaagi sa kusog mo, gitultolan mo sila sa balaan mong puloy-anan."
                         },
                         {
                             "verse": 14,
-                            "text": "Ang mga katawohan nakadungog, ug sila nangurog: Gidakup sa mga kasakit ang mga pumoluyo sa Philistia."
+                            "text": "Nakabati ang kanasoran ug mikurog sila sa kahadlok; ang mga Filistihanon nangalisang."
                         },
                         {
                             "verse": 15,
-                            "text": "Unya ang mga pangulo sa Edom nangalisang; Ang mga tawong mabaskug sa Moab gidakup sa pagkurog. Ang tanan nga mga pumoluyo sa Canaan nangahanaw."
+                            "text": "Ang mga kadagkoan sa Edomea nangalisang; ang gamhanang mga tawo sa Moab nangurog; mitalaw ang tanang nagpuyo sa Canaan."
                         },
                         {
                             "verse": 16,
-                            "text": "Nahulog sa ibabaw nila ang kahadlok ug kalisang; Tungod sa pagkamakagagahum sa imong bukton nangahilum sila ingon sa usa ka bato, Hangtud nga mingsaylo ang imong katawohan, Oh Jehova, Hangtud nga mingsaylo kini nga katawohan nga imong gipalit."
+                            "text": "Naghari kanila ang kahadlok ug kalisang. Tungod sa imong pagkagamhanan, wala silay timik nga nagbarog sama sa usa ka bato, hangtod milabay ang katawhan mo, Ginoo, hangtod milabay ang imong kaugalingong katawhan nga imong gipagawas gikan sa kaulipnan."
                         },
                         {
                             "verse": 17,
-                            "text": "Ikaw magapasulod kanila, ug magapahamutang kanila sa bukid sa imong panulondon, Sa dapit nga imong puloy-anan nga imong gitagana, Oh Jehova; Sa balaang puloy-anan, Oh Ginoo, nga gitukod mo sa imong mga kamot."
+                            "text": "Dad-on mo sila, Ginoo, ug ipahimutang sa imong bukid, ang dapit nga gihimo mong puloy-anan, ang Templo nga ikaw mismo ang nagbuhat."
                         },
                         {
                             "verse": 18,
-                            "text": "Si Jehova magahari sa mga katuigan nga walay katapusan."
+                            "text": "Ang Ginoo maghari hangtod sa kahangtoran.”"
                         },
                         {
                             "verse": 19,
-                            "text": "Kay ang mga kabayo ni Faraon mingsulod uban sa iyang mga carro, ug uban sa iyang mga katawohang nagakabayo ngadto sa dagat, ug gipabalik ni Jehova ang mga tubig sa dagat sa ibabaw nila; apan ang mga anak sa Israel nanagpanlakaw sa mamala nga yuta sa taliwala sa dagat."
+                            "text": "Sa dihang ang mga kabayo sa hari sa Ehipto uban sa mga karwahi ug sa mga nagdala niini milatas sa dagat, gipatikyop sa Ginoo ang dagat balik sa naandan ug mitabon kini kanila. Apan ang mga Israelita milatas agi sa namala nga dagat."
                         },
                         {
                             "verse": 20,
-                            "text": "Ug si Miriam, ang manalagna nga babaye, nga igsoon ni Aaron mibitbit ug gagmay nga tambol sa iyang kamot, ug ang tanang mga babaye mingsunod kaniya nga may magagmay nga mga tambol ug inubanan sa mga pagsayaw:"
+                            "text": "Unya si Miriam, ang babayeng propeta nga igsoon ni Aaron mikuhag tamborin ug nanggula ang tanang mga babaye ug misunod kaniya. Gitugtog nila ang mga tamborin ug nanayaw sila."
                         },
                         {
                             "verse": 21,
-                            "text": "Ug si Miriam mitubag kanila. Pag-awit kamo kang Jehova, kay siya midaug nga mahimayaon; Gitukmod niya sa dagat ang kabayo ug ang nagkabayo niini."
+                            "text": "Si Miriam miawit alang kanila, “Awiti ang Ginoo kay mahimayaon ang iyang kadaogan; gilimbuwad niya sa dagat ang mga kabayo ug ang mga nagkabayo niini.”"
                         },
                         {
                             "verse": 22,
-                            "text": "Ug ang Israel gihatud ni Moises gikan sa Dagat nga Mapula, ug milakaw sila padulong sa kamingawan sa Sur; ug nanglakaw sila ug totolo ka adlaw sa kamingawan, ug wala makakaplag ug tubig."
+                            "text": "Gikan sa Dagat nga Pula gidala ni Moises ang mga Israelita ngadto sa kamingawan sa Shur. Sulod sa tulo ka adlaw wala silay nakit-ang tubig. "
                         },
                         {
                             "verse": 23,
-                            "text": "Ug sa pag-abut nila sa Mara, wala sila makahimo sa pag-inum sa mga tubig sa Mara kay kadto mga mapait; tungod niana gibutangan kini ug ngalan nga Mara."
+                            "text": "Unya miabot sila sa Mara apan wala sila makainom sa tubig didto kay pait man kini kaayo, busa ginganlan kinig Mara."
                         },
                         {
                             "verse": 24,
-                            "text": "Ug ang katawohan nanagbagulbol batok kang Moises, ug miingon: Unsa ba ang atong pagaimnon?"
+                            "text": "Nagmulo ang katawhan kang Moises ug nangutana, “Unsa may atong imnon?” "
                         },
                         {
                             "verse": 25,
-                            "text": "Ug si Moises mitu-aw kang Jehova; ug si Jehova nagpakita kaniya ug usa ka kahoy, ug gihulog niya kini sa mga tubig, ug ang mga tubig nahimong matam-is. Didto sila gihatagan niya ug usa ka tulomanon ug usa ka sulondan, ug didto iyang gisulayan sila;"
+                            "text": "Unya nag-ampo si Moises sa Ginoo ug gipakitaan siya sa Ginoo ug kahoy. Giitsa ni Moises ang kahoy ngadto sa tubig ug nawala ang kapait sa tubig. Didto gihatagan sila sa Ginoo ug kasugoan ug didto gisulayan usab niya sila."
                         },
                         {
                             "verse": 26,
-                            "text": "Ug miingon siya: Kong magpatalinghug ka sa masingkamuton gayud sa tingog ni Jehova nga imong Dios, ug magabuhat ka niadtong matarung sa iyang mga mata, ug magapatalinghug sa iyang mga sugo, ug magabantay sa tanan niya nga mga tulomanon, walay bisan unsang sakita sa mga gipadala ko sa mga Egiptohanon, nga igapadala ko kanimo; kay ako mao si Jehova nga magaayo kanimo."
+                            "text": "Miingon siya, “Kon maminaw gayod kamo kanako, ang Ginoo nga inyong Dios ug buhaton ninyo ang giisip ko nga matarong ug magtamod kamo sa akong mga sugo ug magtuman sa tanan kong ipabuhat kaninyo, dili ko kamo kastigohon sa bisan unsang sakit nga akong gipahamtang sa mga Ehiptohanon. Ako, ang Ginoo, maoy nag-ayo kaninyo.”"
                         },
                         {
                             "verse": 27,
-                            "text": "Ug miabut sila sa Elim, nga didto may napulo ug duha ka tinubdan sa tubig, ug kapitoan ka palma; ug napahamutang sila didto sa haduol sa mga tubig."
+                            "text": "Unya miabot sila sa Elim diin may 12 ka tubod ug 70 ka kahoyng palmera. Nagkampo sila didto daplin sa tubig."
                         }
                     ]
                 },
@@ -8114,147 +8114,147 @@ const myBibleData = {
                     "verses": [
                         {
                             "verse": 1,
-                            "text": "Ug mipanaw sila gikan sa Elim, ug ang tibook nga katilingban sa mga anak sa Israel, mingdangat sa kamingawan sa Sin, nga diha sa tungatunga sa Elim ug sa Sinai, sa ikanapulo ug lima nga adlaw sa ikaduha nga bulan sa tapus sila mogula gikan sa yuta sa Egipto."
+                            "text": "Ang tanang mga Israelita mibiya sa Elim ug sa ika-15 nga adlaw sa ikaduhang bulan sukad sila mibiya sa Ehipto, miabot sila sa kamingawan dapit sa Sin nga nahimutang sa tungatunga sa Elim ug sa Sinai."
                         },
                         {
                             "verse": 2,
-                            "text": "Ug ang tibook nga katilingban sa mga anak sa Israel nanagbagulbol batok kang Moises ug batok kang Aaron didto sa kamingawan;"
+                            "text": "Didto sa kamingawan nagbagulbol silang tanan kang Moises ug kang Aaron. "
                         },
                         {
                             "verse": 3,
-                            "text": "Ug ming-ingon kanila ang mga anak sa Israel: Apat hinoon namatay kami pinaagi sa kamot ni Jehova didto sa yuta sa Egipto, sa nanaglingkod kami tupad sa mga kolon sa mga unod, sa nanagpangaon kami ug tinapay sa pagkabusog; kay kami gidala ninyo dinhi niining kamingawan, aron sa pagpatay sa kagutom niining tibook nga katilingban."
+                            "text": "Miingon sila, “Maayo pa hinuon kon gipamatay kami sa Ginoo didto sa Ehipto kay didto makakaon kamig karne ug ubang pagkaon kutob sa among gusto. Apan gidala ninyo kaming tanan nganhi sa kamingawan aron patyon sa gutom.”"
                         },
                         {
                             "verse": 4,
-                            "text": "Unya si Jehova miingon kang Moises: Ania karon, magapaulan ako ug tinapay gikan sa langit alang kaninyo; ug ang katawohan manggula ug magakuha ug igo nga bahin sa tagsa ka adlaw, aron ako makasulay kanila kong sila magalakaw ba sa akong Kasugoan, o dili."
+                            "text": "Ang Ginoo miingon kang Moises, “Magpaulan akog pagkaon alang kaninyong tanan. Adlaw-adlaw kinahanglan manggawas ang mga tawo aron pagpanigom ug igo lamang nianang adlawa. Niining paagiha kasulayan ko sila kon motuman ba sila sa kasugoan nga akong gihatag kanila."
                         },
                         {
                             "verse": 5,
-                            "text": "Ug mahitabo nga sa ikaunom ka adlaw manag-andam sila niadtong ilang pagadad-on, ug kini mao ang pilo sa gidaghanon sa gitigum nila adlaw-adlaw."
+                            "text": "Sa ikaunom ka adlaw, kinahanglan doblehon nila ang naandang gidaghanon sa pagkaon nga ilang tigumon ug andamon kini.”"
                         },
                         {
                             "verse": 6,
-                            "text": "Ug miingon si Moises ug si Aaron sa tanan nga mga anak sa Israel: Sa pagkagabii, nan manghibalo kamo nga si Jehova ang mikuha kaninyo gikan sa yuta sa Egipto;"
+                            "text": "Busa giingnan ni Moises ug ni Aaron ang tanang mga Israelita, “Niining gabhiona masayran ninyo nga ang Ginoo maoy nagdala kaninyo gawas sa Ehipto. "
                         },
                         {
                             "verse": 7,
-                            "text": "Ug sa pagkabuntag, nan makakita kamo sa himaya ni Jehova; kay niana siya nagapatalinghug sa inyong mga pagbagulbol batok kang Jehova; ug, unsa ba kami, nga nanagbagulbol man kamo batok kanamo?"
+                            "text": "Pagkabuntag makita ninyo ang himaya sa Ginoo kay nadungog niya ang inyong mga bagulbol batok kaniya. Oo, batok kaniya, kay nagtuman lamang kami sa iyang mga tugon.”"
                         },
                         {
                             "verse": 8,
-                            "text": "Ug miingon si Moises: Si Jehova magahatag kaninyo sa kagabhion ug unod alang sa pagkaon, ug sa kabuntagon tinapay sa pagkabusog; kay siya nakadungog sa inyong mga bagulbol nga gibagulbol ninyo batok kaniya: ug unsa ba kami? Ang mga pagbagulbol ninyo dili batok kanamo, kondili batok kang Jehova."
+                            "text": "Unya miingon si Moises, “Ang Ginoo maoy mohatag kaninyog karne sa gabii, sa buntag hatagan kamo niyag pan sumala sa inyong gikinahanglan kay nabati niya nga kamo nagbagulbol pag-ayo batok kaniya. Kay kinsa man kami nga inyong bagulbolan? Ang inyong gibagulbolan dili kami kondili ang Ginoo.”"
                         },
                         {
                             "verse": 9,
-                            "text": "Ug miingon si Moises kang Aaron: Ingna ang tibook nga katilingban sa mga anak sa Israel: Dumuol kamo sa atubangan ni Jehova, kay siya nakadungog sa inyong mga pagbagulbol."
+                            "text": "Si Moises miingon kang Aaron, “Ingna ang katawhan, ‘Dali kamo ug tindog atubangan sa Ginoo kay gidungog niya ang inyong mga mulo.’” "
                         },
                         {
                             "verse": 10,
-                            "text": "Ug nahitabo, sa nagsulti si Aaron sa tibook nga katilingban sa mga anak sa Israel, nga mingtan-aw sila dapit sa kamingawan, ug ania karon, ang himaya ni Jehova, nagpakita didto sa panganod."
+                            "text": "Samtang nagsulti si Aaron sa katawhan, milantaw sila sa diserto ug sa kalit mipakita ang himaya sa Ginoo diha sa panganod. "
                         },
                         {
                             "verse": 11,
-                            "text": "Ug si Jehova misulti kang Moises, nga nagaingon:"
+                            "text": "Ang Ginoo miingon kang Moises,"
                         },
                         {
                             "verse": 12,
-                            "text": "Ako nakadungog sa mga pagbagulbol sa mga anak sa Israel; sultihan mo sila sa pag-ingon: Sa pagkagabii magakaon kamo ug unod, ug sa pagkabuntag pagabusgon kamo sa tinapay; ug manghibalo kamo nga ako mao si Jehova nga inyong Dios."
+                            "text": "12“Nabati ko ang mga mulo sa mga Israelita. Ingna sila nga inigkangitngit na, makadawat silag karne ug sa pagkabuntag madawat nila ang tanang pagkaon nga ilang gikinahanglan. Unya masayran nila nga ako, ang Ginoo, mao ang ilang Dios.”"
                         },
                         {
                             "verse": 13,
-                            "text": "Ug nahitabo sa pagkagabii, nga mingkayaw ang mga buntog, ug minghugpa sa campo, ug sa pagkabuntag naglukop ang tun-og libut sa campo."
+                            "text": "Nianang pagkagabii mitungha ang mga langgam nga buntog nga milukop sa tibuok kampo ug sa pagkabuntag ang kampo nalukop sa yamog. "
                         },
                         {
                             "verse": 14,
-                            "text": "Ug sa misaka ang tun-og nga naglukop sa campo, ania karon, sa ibabaw sa nawong sa kamingawan dihay usa ka butang nga diyutay ug malingin, diyutay nga ingon sa usa ka tun-og nga tibook sa ibabaw sa yuta."
+                            "text": "Sa pagkauga sa yamog, nakakita sila ug mga butang nga nipis ug puti, sama ka nipis sa yamog diha sa yuta."
                         },
                         {
                             "verse": 15,
-                            "text": "Ug sa pagkakita niini sa mga anak sa Israel, nanag-ingon ang usa ug usa kanila: Unsa ba kini? kay sila wala makaila kong unsa kadto. Ug si Moises miingon kanila: Mao kana ang tinapay nga gihatag ni Jehova kaninyo aron pagkan-on."
+                            "text": "Wala sila masayod kon unsa kadto ug nagpangutan-anay sila, “Unsa man kini?” Miingon si Moises kanila, “Mao kini ang pagkaon nga gihatag sa Ginoo kaninyo aron inyong kan-on. "
                         },
                         {
                             "verse": 16,
-                            "text": "Kini mao ang butang nga gisugo ni Jehova: Pamunit kamo niini ang tagsatagsa ingon sa iyang arang makaon: usa ka Omer sa tagsa ka tawo, sumala sa gidaghanon sa inyong mga tawo, magakuha kamo niini, ang tagsatagsa alang kanila nga atua sa iyang balong-balong."
+                            "text": "Ang Ginoo nagsugo nga ang matag usa kaninyo magtigom sumala sa iyang gikinahanglan sa gidaghanon nga duha ka litro alang sa matag tawo. Ang matag usa magtigom sumala sa gikinahanglan sa tanan nga anaa sa iyang tolda.”"
                         },
                         {
                             "verse": 17,
-                            "text": "Ug ang mga anak sa Israel nagbuhat sa ingon: ug nanagpamupho sila ang uban daghan, ug ang uban diriyut da:"
+                            "text": "Gihimo kini sa mga Israelita; ang uban daghag gikuha, ang uban diyutay ra. "
                         },
                         {
                             "verse": 18,
-                            "text": "Ug sa diha nga kini gitakus nila sa omer, wala kumapin ang sa nakatigum ug daghan, wala usab magkulang ang sa nakatigum ug diyutay: ang tagsatagsa nagtigum sumala sa makaon niya."
+                            "text": "Sa pagtakos na nila niini, kadtong daghan ug gikuha wala makasobra ug kadtong diyutay rag gikuha, wala makulangi. Ang matag usa nakatigom ug igo ra gayod sa iyang gikinahanglan. "
                         },
                         {
                             "verse": 19,
-                            "text": "Ug si Moises miingon kanila: Walay bisan kinsa nga magasalin niana hangtud ugma sa buntag."
+                            "text": "Si Moises miingon kanila, “Ayaw kamo pagsalin alang sa sunod adlaw.” "
                         },
                         {
                             "verse": 20,
-                            "text": "Apan sila wala managtuman kang Moises; kondili nga ang uban nanagsalin niana hangtud sa pagkabuntag, ug kini giulod, ug nadunot ug nasuko si Moises kanila."
+                            "text": "Apan ang uban wala mamati kang Moises ug nagsalin sila alang sa sunod adlaw. Sa pagkabuntag giulod kini ug nabaho. Busa nasuko si Moises kanila. "
                         },
                         {
                             "verse": 21,
-                            "text": "Ug nanagpamupho sila niana matag-buntag, ang tagsatagsa ka tawo sumala sa iyang makaon: ug sa pag-init sa adlaw, natunaw kini."
+                            "text": "Ang matag usa nagtigom niini kada buntag sumala sa iyang gikinahanglan. Apan kon moinit na pag-ayo ang adlaw kadtong nahibilin sa yuta molanay."
                         },
                         {
                             "verse": 22,
-                            "text": "Ug nahitabo nga sa ikaunom ka adlaw nanagpamupho sila sa pilo sa gidaghanon sa tinapay, duruha ka omer alang sa tagsatagsa: ug ang tanan nga mga pangulo sa katilingban nangadto ug nanagsugilon kang Moises."
+                            "text": "Sa matag ikaunom ka adlaw, balig duha ka adlaw nga pagkaon ang ilang tigumon: upat ka litro sa matag usa. Unya ang tanang kadagkoan sa katawhan miadto kang Moises ug gisuginlan nila siya mahitungod niini. "
                         },
                         {
                             "verse": 23,
-                            "text": "Ug siya miingon kanila: Kini mao ang giingon ni Jehova: Ugma mao ang balaan nga pagpahulay, ang adlaw nga igpapahulay ngadto kang Jehova: ang pagalutoon ninyo, lutoa ninyo karon, ug ang pagalung-agon ninyo lung-aga ninyo karon; ug ang tanan nga makapin kaninyo, tipigan ninyo hangtud ugma sa buntag."
+                            "text": "Ug si Moises miingon kanila, “Kini ang gisugo sa Ginoo: ‘Ugma maoy adlaw sa pahulay, adlaw nga balaan nga gigahin alang sa Ginoo. Lutoa ug lung-aga ang gusto ninyong lutoon ug lung-agon. Tagoi ang masalin alang sa sunod adlaw.’”"
                         },
                         {
                             "verse": 24,
-                            "text": "Ug ilang gitipigan kini hangtud sa pagkabuntag ingon sa gisugo ni Moises; ug kini wala madunot, walay ulod usab niini."
+                            "text": "Sumala sa gisugo ni Moises, ang salin gitagoan nila alang sa sunod adlaw apan wala kini madaot ug wala ulora. "
                         },
                         {
                             "verse": 25,
-                            "text": "Ug miingon si Moises: Kan-a ninyo kana karon, kay karon mao ang adlaw nga igpapahulay ngadto kang Jehova: Karon dili kamo makakaplag niana sa kapatagan."
+                            "text": "Si Moises miingon, “Kan-a kini karong adlawa kay karon adlaw sa pahulay nga gigahin alang sa Ginoo ug dili kamo makakita ug pagkaon didto sa gawas. "
                         },
                         {
                             "verse": 26,
-                            "text": "Sa unom ka adlaw magapamunit kamo niana; apan sa ikapito ka adlaw nga mao ang adlaw nga igpapahulay, niining adlawa dili makaplagan kini."
+                            "text": "Magtigom kamo niini sulod sa unom ka adlaw apan sa ikapito ka adlaw nga mao ang adlaw sa pahulay, wala kamoy makuha.”"
                         },
                         {
                             "verse": 27,
-                            "text": "Ug nahatabo sa ikapito ka adlaw nga ang uban sa katawohan migula sa pagpamunit, ug sila wala makakaplag."
+                            "text": "Sa pagka-ikapitong adlaw may pipila ka tawo nga migula aron pagpangitag makaon apan wala silay nakit-an. "
                         },
                         {
                             "verse": 28,
-                            "text": "Ug miingon si Jehova kang Moises: Hangtud ba anus-a nga managdumili kamo sa akong mga sugo ug sa akong mga tulomanon?"
+                            "text": "Unya ang Ginoo miingon kang Moises, “Hangtod kanus-a kamo magpadayon pagsupak sa akong mga sugo ug mga balaod? "
                         },
                         {
                             "verse": 29,
-                            "text": "Tan-awa ninyo, kay niana si Jehova naghatag kaninyo sa adlaw nga igpapahulay ug tungod niini siya nagahatag kaninyo sa ikaunom ka adlaw ug tinapay nga alang sa duruha ka adlaw. Magpuyo ang tagsatagsa sa iyang puloy-anan, ug walay bisan kinsa nga magagula gikan sa iyang dapit sa ikapito ka adlaw."
+                            "text": "Hinumdomi ninyo nga ako, ang Ginoo, ang naghatag kaninyo sa adlaw sa pahulay. Tungod niini, sa ikaunom nga adlaw hatagan ko kamog pagkaon nga igo sa duha ka adlaw. Sa ikapitong adlaw ang matag usa kaninyo kinahanglan nga magpabilin sa dapit nga iyang nahimutangan. Ayaw kamo pagbiya sa inyong balay.” "
                         },
                         {
                             "verse": 30,
-                            "text": "Mao nga ang katawohan mingpahulay sa ikapito ka adlaw."
+                            "text": "Busa sa ikapitong adlaw wala motrabaho ang mga tawo."
                         },
                         {
                             "verse": 31,
-                            "text": "Ug ang panimalay sa Israel naghingalan niini nga Mana; ug kini maingon sa liso sa culantro, nga maputi; ug ang iyang lami ingon sa tinapay nga manipis nga may dugos."
+                            "text": "Ang pagkaon ginganlan sa mga Israelita ug mana. Sama kini sa gagmayng liso, puti ug ang lami sama sa tinapay nga sinagolag dugos. "
                         },
                         {
                             "verse": 32,
-                            "text": "Ug miingon si Moises: Kini mao ang gisugo ni Jehova: Pun-on ninyo ang usa ka omer niini aron pagtipigan ngadto sa inyong mga kaliwatan, aron makakita sila sa tinapay nga akong gipakaon kaninyo didto sa kamingawan, sa pagkuha ko kaninyo gikan sa yuta sa Egipto."
+                            "text": "Si Moises miingon, “Nagsugo ang Ginoo nga magtipig kitag diyutay niining mana alang sa atong mga kaliwat aron makita nila ang pagkaon nga gihatag niya kanato sa kamingawan sa dihang gidala kita niya gawas sa Ehipto.”"
                         },
                         {
                             "verse": 33,
-                            "text": "Ug miingon si Moises kang Aaron: Kumuha ka ug usa ka kolon ug sudlan mo kini ug usa ka omer nga puno sa mana, ug ibutang mo kini sa atubangan ni Jehova, aron matipigan ngadto sa inyong mga kaliwatan."
+                            "text": "Si Moises miingon kang Aaron, “Pagkuhag tibod ug sudli kinig duha ka litro nga mana ug ibutang kini atubangan sa Ginoo aron tipigan alang sa atong mga kaliwat.” "
                         },
                         {
                             "verse": 34,
-                            "text": "Ug kini gibutang ni Aaron sa atubangan sa Pagpamatuod aron kini tipigan, ingon sa gisugo ni Jehova kang Moises."
+                            "text": "Sumala sa gisugo sa Ginoo kang Moises, gibutang kini ni Aaron atubangan sa Sudlanan sa Kasabotan aron tagoan. "
                         },
                         {
                             "verse": 35,
-                            "text": "Ug nanagpangaon ang mga anak sa Israel sa mana sulod sa kap-atan ka tuig, hangtud nga mingsulod sila sa yuta nga gipuy-an: mana ang gipangaon nila hangtud nga mingdangat sila sa mga utlanan sa yuta sa Canaan."
+                            "text": "Mana ang gikaon sa mga Israelita sulod sa 40 ka tuig hangtod nga miabot sila sa yuta sa Canaan ug mipuyo sila didto. "
                         },
                         {
                             "verse": 36,
-                            "text": "Ug ang usa ka omer mao ang ikapulo ka bahin sa epha."
+                            "text": "Ang gigamit nga sukdanan mobalig duha ka litro.)"
                         }
                     ]
                 },
@@ -8263,67 +8263,67 @@ const myBibleData = {
                     "verses": [
                         {
                             "verse": 1,
-                            "text": "Ug ang tibook nga katilingban sa mga anak sa Israel mingpanaw gikan sa kamingawan sa Sin sa ilang mga pagpanaw, sumala sa sugo ni Jehova, ug gipahamutang nila ang ilang campo sa Repidim: ug didto walay tubig aron makainum ang katawohan."
+                            "text": "Ang mga Israelita mibiya sa kamingawan sa Sin ug nagbalhinbalhin sila pagkampo sumala sa sugo sa Ginoo. Nagkampo sila didto sa Refidim apan didto walay tubig nga mainom ang mga tawo."
                         },
                         {
                             "verse": 2,
-                            "text": "Ug nakiglantugi ang katawohan kang Moises, ug nanag-ingon sila: Hatagi kami ug tubig aron makainum kami. Ug si Moises miingon kanila: Ngano ba nga nakiglantugi man kamo kanako? Ngano ba nga gisulayan ninyo si Jehova?"
+                            "text": "Mireklamo sila kang Moises ug miingon, “Hatagi kamig tubig nga mainom.” Si Moises mitubag kanila, “Nganong mireklamo man kamo kanako? Nganong sulayan man gayod ninyo ang Ginoo?”"
                         },
                         {
                             "verse": 3,
-                            "text": "Ug ang katawohan giuhaw sa tubig; ug ang katawohan nagbagulbol batok kang Moises, ug miingon: Gidala mo diay kami gikan sa Egipto, aron pagpatyon sa kauhaw, kami ug ang among mga anak ug ang among kahayupan?"
+                            "text": "Apan giuhaw pag-ayo ang mga tawo ug nagbagulbol sila kang Moises. Miingon sila, “Nganong gidala mo man kami gawas sa Ehipto? Aron ba nga mamatay kami sa kauhaw uban sa among mga anak ug mga kahayopan?”"
                         },
                         {
                             "verse": 4,
-                            "text": "Unya mitu-aw si Moises kang Jehova nga nagaingon: Unsa ba ang pagabuhaton ko niini nga katawohan? Daw andam na sila sa pagbato kanako."
+                            "text": "Unya nag-ampo si Moises sa Ginoo. Siya miingon, “Unsa may akong buhaton niining mga tawhana? Hapit na nila ako batoon.”"
                         },
                         {
                             "verse": 5,
-                            "text": "Ug si Jehova miingon kang Moises: Lumabay ka sa atubangan sa katawohan, ug dad-a uban kanimo ang mga anciano sa Israel, ug ang imong sungkod nga imong gilambos sa suba, kupti kini sa imong kamot ug lumakaw ka:"
+                            "text": "Ang Ginoo miingon kang Moises, “Dad-a ang pipila ka mga kadagkoan sa Israel ug pag-una kamo sa katawhan. Dad-a ang imong sungkod nga gibunal mo sa suba sa Nilo ug lakaw."
                         },
                         {
                             "verse": 6,
-                            "text": "Ania karon, ako magatindog sa atubangan mo didto sa ibabaw sa bato sa Horeb; ug tugsokon mo ang bato, ug gikan niini motubod ang tubig, aron makainum ang katawohan. Ug mao kini ang gibuhat ni Moises sa atubangan sa mga anciano sa Israel."
+                            "text": "Motindog ako sa imong atubangan didto sa bato sa Sinai. Bunali ang bato ug mogula ang tubig nga mainom sa mga tawo.” Ug gibuhat kini ni Moises atubangan sa mga kadagkoan sa Israel."
                         },
                         {
                             "verse": 7,
-                            "text": "Ug gihinganlan niya ang ngalan niadtong dapita Masa ug /Meriba tungod sa pagpakiglalis sa mga anak sa Israel, ug kay gisulayan nila si Jehova nga nagaingon: Ania ba si Jehova sa taliwala kanato kun wala ba?"
+                            "text": "Kadtong dapita ginganlag “Pagsulay” ug “Paglalis” kay nakiglalis man ang mga Israelita ug gisulayan nila ang Ginoo sa ilang pagpangutana, “Nagauban ba kanato ang Ginoo o wala?”"
                         },
                         {
                             "verse": 8,
-                            "text": "Ug mianha si Amalek ug nakig-away sa Israel didto sa Repidim."
+                            "text": "Unya nangabot ang mga Amalekanhon ug giataki nila ang mga Israelita didto sa Refidim. "
                         },
                         {
                             "verse": 9,
-                            "text": "Ug miingon si Moises kang Josue: Pagpili gikan kanato ug mga tawo ug gumula ka, magpakig-away ka kang Amalek; ugma motindog ako sa tumoy sa bungtod, ug ang sungkod sa Dios ania sa akong kamot."
+                            "text": "Si Moises miingon kang Josue, “Pagpilig pipila ka tawo ug pakig-away kamo sa mga Amalekanhon ugma. Magtindog ako sa tumoy sa bungtod nga maggunit sa sungkod nga gihatag sa Dios kanako.”"
                         },
                         {
                             "verse": 10,
-                            "text": "Ug gibuhat ni Josue sumala sa giingon kaniya ni Moises, ug nakig-away kang Amalek; ug si Moises ug si Aaron ug si Hur nanungas sa tumoy sa bungtod."
+                            "text": "Gituman ni Josue ang gisugo ni Moises kaniya ug nakig-away sila sa mga Amalekanhon samtang si Moises, si Aaron ug si Hur miadto sa tumoy sa bungtod."
                         },
                         {
                             "verse": 11,
-                            "text": "Ug nahatabo, nga sa gibayaw ni Moises ang iyang kamot, midaug ang Israel; apan sa gipaubos niya ang iyang kamot, midaug si Amalek."
+                            "text": "Samtang giisa pa ni Moises ang iyang mga bukton, nagpadayon ang pagdaog sa mga Israelita apan sa dihang gipaubos niya ang iyang mga bukton misugod pagdaog ang mga Amalekanhon."
                         },
                         {
                             "verse": 12,
-                            "text": "Apan ang mga kamot ni Moises nagmabug-at; ug mikuha sila ug usa ka bato, ug gibutang kini sa ilalum niya, ug milingkod siya sa ibabaw niini: ug gisangga ni Aaron ug ni Hur ang iyang mga kamot, ang usa sa usa ka luyo, ug ang usa didto sa pikas: ug ang iyang mga kamot milig-on hangtud nga misalop ang adlaw."
+                            "text": "Sa dihang gikapuyan na ang mga bukton ni Moises, si Aaron ug si Hur mikuhag bato aron palingkoran kang Moises. Milingkod si Moises samtang si Aaron ug si Hur nagtindog sa isigkakilid niya ug naggunit sa iyang mga bukton aron kini magpabiling inisa. Gigunitan nila kini hangtod sa pagsalop sa adlaw "
                         },
                         {
                             "verse": 13,
-                            "text": "Ug gilaglag ni Josue si Amalek ug ang iyang katawohan sa sulab sa pinuti."
+                            "text": "ug gibuntog ni Josue sa hingpit ang mga Amalekanhon."
                         },
                         {
                             "verse": 14,
-                            "text": "Ug si Jehova miingon kang Moises: Isulat kini nga usa ka handumanan diha sa usa ka basahon, ug sublion mo sa pagsaysay sa mga igdulungog ni Josue nga panason ko gayud ang handumanan ni Amalek sa ilalum sa langit."
+                            "text": "Unya ang Ginoo miingon kang Moises, “Isulat kining hitaboa diha sa usa ka libro aron mahinumdoman ug isulti kang Josue nga akong puohon sa hingpit ang mga Amalekanhon ug wala nay mahinumdom kanila.”"
                         },
                         {
                             "verse": 15,
-                            "text": "Ug si Moises nagpatindog ug usa ka halaran, ug iyang ginganlan kini Jehova-nissi:"
+                            "text": "Nagtukod si Moises ug usa ka halaran ug ginganlan niya kinig “Ang Ginoo mao ang akong Bandila.” "
                         },
                         {
                             "verse": 16,
-                            "text": "Ug miingon siya: Si Jehova nanumpa, si Jehova adunay pagpakig-away kang Amalek gikan sa kaliwatan ngadto sa kaliwatan."
+                            "text": "Miingon siya, “Iisa ang bandila sa Ginoo! Ang Ginoo magpadayon sa pagpakig-away sa mga Amalekanhon hangtod sa hangtod!”"
                         }
                     ]
                 },
@@ -8332,111 +8332,111 @@ const myBibleData = {
                     "verses": [
                         {
                             "verse": 1,
-                            "text": "Karon si Jetro, ang sacerdote sa Madian, nga ugangan ni Moises, nakadungog mahatungod sa tanan nga mga butang nga gibuhat sa Dios kang Moises, ug sa Israel nga iyang katawohan, sa unsa nga paagi ang pagkuha ni Jehova sa Israel gikan sa Egipto:"
+                            "text": "Ang ugangan ni Moises nga si Jetro, ang pari sa Midian, nakabalita sa tanan nga nabuhat sa Dios alang kang Moises ug sa mga Israelita ug giunsa sila pagdala sa Ginoo gawas sa Ehipto."
                         },
                         {
                             "verse": 2,
-                            "text": "Ug si Jetro, nga ugangan ni Moises mikuha kang Sepora, asawa ni Moises sa tapus niya pagikana siya,"
+                            "text": "Busa miadto siya kang Moises dala ang asawa ni Moises nga si Sefora nga gibilin ni Moises kaniya. "
                         },
                         {
                             "verse": 3,
-                            "text": "Ug ang iyang duruha ka mga anak nga lalake; nga ang usa gihinganlan si Gersom; kay miingon siya: Nag-lumalangyaw ako sa yuta nga dili kaugalingon ko:"
+                            "text": "Gidala usab ni Jetro ang duha ka anak ni Sefora nga si Gersom ug si Eliezer. (Si Moises miingon, “Langyaw ako.” Busa ginganlan niyag Gersom ang usa niya ka anak nga lalaki. "
                         },
                         {
                             "verse": 4,
-                            "text": "Ug ang ngalan sa usa mao si Elieser, kay miingon siya: Ang Dios sa akong amahan mao ang akong katabang, ug miluwas kanako gikan sa espada ni Faraon:"
+                            "text": "Miingon usab siya, “Ang Dios sa akong katigulangan mao ang akong katabang ug nagluwas kanako gikan sa espada sa hari sa Ehipto.” Busa ginganlan niyag Eliezer ang usa pa niya ka anak.) "
                         },
                         {
                             "verse": 5,
-                            "text": "Ug si Jetro nga ugangan ni Moises, uban sa iyang mga anak nga lalake ug sa iyang asawa midangat kang Moises sa kamingawan nga didto siya mohunong haduol sa bukid sa Dios."
+                            "text": "Si Jetro miabot uban sa asawa ug sa mga anak ni Moises didto sa kamingawan sa balaang bukid diin magkampo si Moises. "
                         },
                         {
                             "verse": 6,
-                            "text": "Ug miingon siya kang Moises: Ako ang imong ugangan nga si Jetro, ako mianhi kanimo, ug ang imong asawa, ug ang imong duruha ka mga anak nga lalake uban kaniya."
+                            "text": "Gipasugoan niya si Moises nga mangabot sila."
                         },
                         {
                             "verse": 7,
-                            "text": "Ug si Moises migula sa pagsugat sa iyang ugangan, ug miyukbo siya ug siya mihalok kaniya: ug nanagpinangutan-anay ang usa ug usa sa mga kaayohan nila ug misulod sila sa balong-balong."
+                            "text": "Misugat si Moises kaniya ug miyukbo sa iyang atubangan ug mihalok kaniya. Nagpangomustahay sila ug unya nanulod sa tolda ni Moises. "
                         },
                         {
                             "verse": 8,
-                            "text": "Ug gisugilon ni Moises sa iyang ugangan ang tanan nga mga butang nga gibuhat ni Jehova kang Faraon ug sa mga Egiptohanon tungod sa Israel, ug ang tanan nga kakulian nga ilang giagian sa dalan, ug giunsa ang pagluwas kanila ni Jehova."
+                            "text": "Gisuginlan siya ni Moises sa tanan nga gibuhat sa Dios ngadto sa hari sa Ehipto ug sa mga Ehiptohanon tungod ug alang sa mga Israelita. Gisugilon usab ni Moises kang Jetro ang mga kalisdanan nga ilang hiagian ug giunsa sila pagluwas sa Ginoo."
                         },
                         {
                             "verse": 9,
-                            "text": "Ug nalipay si Jetro sa tanan nga kaayohan nga gibuhat ni Jehova sa Israel, nga iyang giluwas sila gikan sa kamot sa mga Egiptohanon."
+                            "text": "Nalipay pag-ayo si Jetro tungod sa tanang kaayo sa Ginoo sa pagluwas kanila gikan sa mga Ehiptohanon. "
                         },
                         {
                             "verse": 10,
-                            "text": "Ug si Jetro miingon: Bulahan si Jehova, nga nagluwas kaninyo gikan sa kamot sa mga Egiptohanon, ug gikan sa kamot ni Faraon; nga nagluwas sa katawohan gikan sa ilalum sa kamot sa mga Egiptohanon."
+                            "text": "Miingon siya, “Dalaygon ang Ginoo nga nagluwas kaninyo gikan sa mga Ehiptohanon ug gikan sa hari sa Ehipto. "
                         },
                         {
                             "verse": 11,
-                            "text": "Karon naila ko nga si Jehova labing daku kay sa tanan nga mga dios; oo, niadtong ilang pagpalabilabi batok kanila."
+                            "text": "Karon nasayod ako nga ang Ginoo mas gamhanan kay sa tanang dios kay gihimo niya kini sa dihang gidaugdaog sa mga Ehiptohanon ang mga Israelita.”"
                         },
                         {
                             "verse": 12,
-                            "text": "Ug si Jetro nga ugangan ni Moises mikuha ug halad-nga-sinunog, ug mga halad alang sa Dios: ug mianha si Aaron ug ang tanan nga mga anciano sa Israel sa pagkaon ug tinapay uban sa ugangan ni Moises sa atubangan sa Dios."
+                            "text": "Unya si Jetro nagkuhag halad nga sunogon ug ubang mga halad alang sa Dios. Si Aaron ug ang tanang mga kadagkoan sa Israel mikuyog kaniya aron makigsalo sa pagkaon sa halad agig pagsimba sa Dios."
                         },
                         {
                             "verse": 13,
-                            "text": "Ug nahatabo nga sa pagkaugma milingkod si Moises sa paghukom sa katawohan; ug ang katawohan mitindog nga nanag-alirong kang Moises gikan sa buntag hangtud sa hapon."
+                            "text": "Pagkasunod adlaw naghusay si Moises sa mga tawo nga nagkabingkil ug milungtad kini gikan sa buntag hangtod sa gabii."
                         },
                         {
                             "verse": 14,
-                            "text": "Ug sa gitan-aw sa ugangan ni Moises ang tanan nga gibuhat niya sa katawohan, miingon siya: Unsa ba kini nga ginabuhat mo sa katawohan? Ngano nga nagalingkod ka nga ikaw lamang usa ra, ug ang tanan nga katawohan nanag-alirong kanimo gikan sa buntag hangtud sa hapon?"
+                            "text": "Sa pagkakita ni Jetro sa kadako sa buluhaton ni Moises nangutana siya, “Unsa man kining imong gibuhat alang sa katawhan? Nganong ikaw ra may naglingkod dinhi aron paghusay sa tanang mga tawo nga nagtindog sa imong atubangan gikan sa buntag hangtod sa gabii?”"
                         },
                         {
                             "verse": 15,
-                            "text": "Ug si Moises mitubag sa iyang ugangan: Kay ang katawohan moanhi kanako sa pagpangutana mahitungod sa Dios:"
+                            "text": "Si Moises mitubag, “Kinahanglan himoon ko kini kay ang mga tawo moari man kanako aron pagpakisayod sa buot ipabuhat sa Dios kanila. "
                         },
                         {
                             "verse": 16,
-                            "text": "Kong sila, adunay hulosayon, moanhi sila kanako ug ako magahukom sa taliwala sa usa ug usa, ug pahibaloon ko sila sa mga tulomanon sa Dios ug sa iyang mga kasugoan."
+                            "text": "Kon may kasungian ang duha ka tawo, moanhi sila kanako ug akoy maghukom kinsa kanilay husto ug sultihan ko sila sa mga sugo ug mga balaod sa Dios.”"
                         },
                         {
                             "verse": 17,
-                            "text": "Unya ang ugangan ni Moises miingon kaniya: Ang butang nga imong ginabuhat dili maayo."
+                            "text": "Unya si Jetro miingon kaniya, “Dili husto ang imong gibuhat."
                         },
                         {
                             "verse": 18,
-                            "text": "Sa pagkamatuod, abuton ka ug kaluya, ikaw ug kining katawohan nga uban kanimo, kay ang hulosayon mabug-at da kaayo alang kanimo; dili ka arang makahimo sa pagbuhat niini nga ikaw lamang usara."
+                            "text": "Maugtas ka ug ang mga tawo kay bug-at ra kini kaayo alang kanimo. "
                         },
                         {
                             "verse": 19,
-                            "text": "Patalinghugi karon ang akong tingog, pagatambagan ko ikaw ug ang Dios magauban unta kanimo: Tumindog ka alang sa katawohan sa atubangan sa Dios, ug itugyan mo ang mga hulosayon ngadto sa Dios."
+                            "text": "Paminaw kay tambagan ko ikaw ug ubanan ka unta sa Dios. Ikaw ang magrepresentar sa katawhan ngadto sa Dios ug dad-a ngadto kaniya ang ilang mga kasungian."
                         },
                         {
                             "verse": 20,
-                            "text": "Ug igatudlo mo kanila ang mga tulomanon ug ang mga kasugoan, ug igapahayag kanila ang dalan nga angay nilang pagalaktan, ug ang bulohaton nga angay nilang pagabuhaton."
+                            "text": "Kinahanglan imo silang tudloan sa tanang mga balaod ug ipasabot kanila kon unsaon nila pagkinabuhi ug unsay angay nilang buhaton. "
                         },
                         {
                             "verse": 21,
-                            "text": "Labut pa magaandam ka gikan sa tanan nga katawohan ug mga tawo nga may katakus, mga tawo nga mahadlokon sa Dios, mga tawo sa kamatuoran, nga nagadumot sa ganancia nga dili-matarung; ug ibutang mo kini sila sa ibabaw nila, nga mga pangulo sa mga linibo, mga pangulo sa mga ginatus, mga pangulo sa mga tagkalim-an, ug mga pangulo sa tinagpulo:"
+                            "text": "Apan pagpilig mga tawo nga may katakos; kanang may kahadlok sa Dios, kasaligan ug dili kasubornohan. Unya himoa silang mga pangulo sa tag-1000, tag-100, tag-50 ug tag-10 ka mga tawo. "
                         },
                         {
                             "verse": 22,
-                            "text": "Ug sila ang pahukmon sa katawohan sa tanan nga panahon; ug himoon kini nga ang tanang hulosayon nga dagku pagadad-on nila kanimo, ug sila magahukom sa tanang hulosayon nga ginagmay. Niini mamasayon alang kanimo, ug magayayong sila sa lulan uban kanimo."
+                            "text": "Mag-alagad sila ingon nga permanenteng maghuhukom sa katawhan. Isang-at nila kanimo ang lisod nga mga problema apan sila ray maghusay sa gagmayng mga bingkilbingkil. Niining paagiha mahimong sayon ang imong mga buluhaton kay makatabang man sila kanimo. "
                         },
                         {
                             "verse": 23,
-                            "text": "Kong pagabuhaton mo kining butanga, ug ang Dios magasugo kanimo niana, nan ikaw arang makalahutay ug ngatanan kini nga katawohan usab makapamauli sa ilang dapit nga may pakigdait."
+                            "text": "Kon buhaton mo kini sumala sa gisugo sa Dios, dili ka maugtas ug kining tanang katawhan makapauli sa ila nga nahusay na ang ilang mga kasungian.”"
                         },
                         {
                             "verse": 24,
-                            "text": "Busa si Moises nagpatalinghug sa tingog sa iyang ugangan, ug gihimo niya ang tanan nga iyang giingon kaniya."
+                            "text": "Gituman ni Moises ang tambag ni Jetro. "
                         },
                         {
                             "verse": 25,
-                            "text": "Ug nagpili si Moises ug mga tawo nga may katakus gikan sa tibook nga Israel, ug iyang gibutang sila sa pagkapangulo sa ibabaw sa katawohan, mga pangulo sa mga linibo, mga pangulo sa mga ginatus, mga pangulo sa mga tagkalim-an, ug mga pangulo sa tinagpulo."
+                            "text": "Nagpili siyag mga tawo nga may katakos ug gitudlo niya sila nga pangulo sa katawhan: sa 1000, sa 100, sa 50 ug 10 ka tawo."
                         },
                         {
                             "verse": 26,
-                            "text": "Ug sila nanaghukom sa katawohan sa tanan nga panahon: ang hulosayon nga malisud ginadala nila kang Moises, ug sila nanaghukom sa tanan nga hulosayon nga ginagmay."
+                            "text": "Nag-alagad sila ingon nga mga permanenteng maghuhukom sa katawhan. Gisang-at nila kang Moises ang lisod nga mga problema apan sila ray naghusay sa mga bingkilbingkil."
                         },
                         {
                             "verse": 27,
-                            "text": "Ug gitugotan ni Moises ang iyang ugangan sa pagpauli, ug milakaw siya paingon sa iyang kaugalingong yuta."
+                            "text": "Unya si Jetro nanamilit kang Moises ug mipauli sa iyang nasod."
                         }
                     ]
                 },
@@ -8445,103 +8445,103 @@ const myBibleData = {
                     "verses": [
                         {
                             "verse": 1,
-                            "text": "Sa ikatolo ka bulan human ang mga anak sa Israel makagula gikan sa yuta sa Egipto, niadtong maong adlaw mingdangat sila sa kamingawan sa Sinai."
+                            "text": "Sa unang adlaw sa ikatulong bulan sukad sa pagbiya sa mga Israelita sa Ehipto, miabot sila sa diserto sa Sinai. "
                         },
                         {
                             "verse": 2,
-                            "text": "Ug sa nakalakaw sila gikan sa Repidim, ug miabut sila sa kamingawan sa Sinai, mingpahamutang sila sa kamingawan; ug didto ang Israel mingpahaluna sa atubangan sa bukid."
+                            "text": "Mibiya sila sa Refidim ug miabot sa diserto sa Sinai ug nagkampo sila atubangan sa bukid. "
                         },
                         {
                             "verse": 3,
-                            "text": "Ug si Moises mitungas ngadto sa Dios, ug si Jehova nagtawag kaniya gikan sa bukid, nga nagaingon: Sa ingon niini ikaw magapamulong sa panimalay ni Jacob, ug sultihi ang mga anak sa Israel:"
+                            "text": "Si Moises mitungas sa bukid aron makigkita sa Dios. Gitawag siya sa Ginoo didto sa bukid ug giingnan, “Isulti kini sa mga kaliwat ni Jacob, ang mga Israelita, "
                         },
                         {
                             "verse": 4,
-                            "text": "Kamo nanagpakakita sa gibuhat ko sa mga Egiptohanon, ug giunsa ko pagdala kamo sa ibabaw sa mga pako sa mga agila, ug gidala ko kamo nganhi kanako."
+                            "text": "‘Nasaksihan ninyo ang gibuhat ko sa mga Ehiptohanon ug kon giunsa ko kamo pagdala nganhi kanako sama sa pagdala sa agila sa iyang piso diha sa iyang mga pako."
                         },
                         {
                             "verse": 5,
-                            "text": "Busa karon, kong kamo magapatalinghug gayud sa akong tingog, ug magabantay kamo sa akong tugon, nan kamo mamahimo nga akong kaugalingon nga bahandi gikan sa kinataliwad-an sa tanang mga katawohan: kay ang tibook nga yuta, ako man:"
+                            "text": "Kon magmasinugtanon kamo kanako ug magtuman sa akong sugo, mahimo kamo nga pinili kong katawhan. Ako ang tag-iya sa tibuok kalibotan ug kamo ang pinili kong katawhan. "
                         },
                         {
                             "verse": 6,
-                            "text": "Ug alang kanako kamo mahimo nga usa ka gingharian sa mga sacerdote, ug usa ka balaan nga nasud. Kini mao ang mga pulong nga igapamulong mo sa mga anak sa Israel."
+                            "text": "Mahimo kamong usa ka nasod nga mag-alagad kanako ingon nga mga pari, usa ka katawhan nga gigahin alang ra gayod kanako.’ Mao kini ang isulti mo sa mga Israelita.”"
                         },
                         {
                             "verse": 7,
-                            "text": "Ug milugsong si Moises ug gipatawag niya ang mga anciano sa katawohan ug gipahayag niya sa atubangan nila kining tanan nga mga pulong nga gisugo kaniya ni Jehova."
+                            "text": "Busa milugsong si Moises ug gitigom niya ang mga pangulo ug gisuginlan niya sila sa mga gisugo sa Ginoo kaniya. "
                         },
                         {
                             "verse": 8,
-                            "text": "Ug ang tanan nga katawohan nanagdungan sa pagtubag, ug miingon: Ang tanan nga giingon ni Jehova among pagabuhaton. Ug si Moises nagsugilon sa mga pulong sa katawohan ngadto kang Jehova."
+                            "text": "Unya ang katawhan nagdungan pagtubag, “Buhaton namo ang tanan nga gisugo sa Ginoo.” Ug gisuginlan ni Moises ang Ginoo sa tubag sa mga tawo."
                         },
                         {
                             "verse": 9,
-                            "text": "Ug si Jehova miingon kang Moises: Ania karon, ako mianhi kanimo sa usa ka mabagang panganod, aron ang katawohan makadungog sa diha nga magasulti ako kanimo, ug motoo usab kanimo sa kanunay. Ug gisugilon ni Moises ang mga pulong sa katawohan ngadto kang Jehova."
+                            "text": "Ang Ginoo miingon kang Moises, “Moanha ako kanimo pinaagi sa bagang panganod aron makadungog ang mga tawo kanako nga makigsulti kanimo ug motuo sila kanimo kanunay.” Ug gisuginlan ni Moises ang Ginoo sa tubag sa mga tawo. "
                         },
                         {
                             "verse": 10,
-                            "text": "Ug si Jehova miingon kang Moises: Umadto ka sa katawohan ug pagbalaanon mo sila karon ug ugma, ug palabhan mo kanila ang mga bisti nila,"
+                            "text": "Ang Ginoo miingon kang Moises, “Adtoa ang mga tawo ug ingna sila nga hinloan nila ang ilang kaugalingon karon ug ugma alang sa pagsimba. Kinahanglan labhan nila ang ilang bisti "
                         },
                         {
                             "verse": 11,
-                            "text": "Ug paandama sila alang sa ikatolo ka adlaw; kay sa ikatolo ka adlaw mokunsad si Jehova nga makita sa tanan nga katawohan sa ibabaw sa bukid sa Sinai."
+                            "text": "ug mangandam sila alang sa ikatulong adlaw. Nianang adlawa ako, ang Ginoo, mokunsad sa Bukid sa Sinai aron makita sa tanang mga tawo. "
                         },
                         {
                             "verse": 12,
-                            "text": "Ug palibutan mo ug utlanan ang katawohan, sa pag-ingon: Magmatngon kamo sa inyong kaugalingon, nga dili kamo magtungas sa bukid, ni maghikap kamo sa utlanan niini; bisan kinsa nga maghikap sa bukid, pagapatyon gayud."
+                            "text": "Butangig utlanan libot sa bukid ug sultihi ang mga tawo nga dili sila patungason sa bukid o pahikapon sa tiilan niini. Patyon ang mohikap niini. "
                         },
                         {
                             "verse": 13,
-                            "text": "Walay kamot nga magahikap niini, kay pagabatoon siya kun pagapanaon siya; bisan mananap kun tawo, dili siya pagabuhion. Kong ang budyong patunggon sa hataas gayud, managpanungas sila sa bukid."
+                            "text": "Batoon siya o panaon ug wala gayoy pahikapon kaniya. Tawo man siya o mananap patyon gayod sila. Inigpatingog sa trumpeta, patungasa sa bukid ang mga tawo.”"
                         },
                         {
                             "verse": 14,
-                            "text": "Ug milugsong si Moises gikan sa bukid padulong sa katawohan, ug gibalaan niya ang katawohan; ug gipanlabhan nila ang ilang mga bisti."
+                            "text": "Busa milugsong si Moises sa bukid ug gipaandam niya ang mga tawo aron sa pagsimba. Gilabhan nila ang ilang mga bisti. "
                         },
                         {
                             "verse": 15,
-                            "text": "Ug miingon siya sa katawohan: Panag-andam kamo alang sa ikatolo ka adlaw dili kamo managpanuol sa usa ka babaye."
+                            "text": "Si Moises miingon kanila, “Pangandam kamo alang sa ikatulong adlaw; ayaw una kamo pagpakighilawas.”"
                         },
                         {
                             "verse": 16,
-                            "text": "Ug nahatabo nga sa ikatolo ka adlaw, sa pagkabuntag, nga may mga dalogdog ug mga kilat, ug ang mabagang panganod diha sa ibabaw sa bukid, ug ang tingog sa budyong nga hilabihan kakusog; ug mikurog ang tanan nga katawohan nga diha sa campo."
+                            "text": "Sa  pagkabuntag sa ikatulong adlaw nagdalugdog ug nagkilat. May bagang panganod sa bukid ug nadungog ang makusog nga lanog sa trumpeta. Nangurog sa kalisang ang tanang mga tawo didto sa kampo."
                         },
                         {
                             "verse": 17,
-                            "text": "Ug gidala ni Moises ang katawohan gikan sa campo sa pagsugat sa Dios; ug nanindog sila sa ubos sa bukid."
+                            "text": "Gidala ni Moises ang mga tawo gawas sa kampo aron pagsugat sa Dios ug mitindog sila sa tiilan sa bukid."
                         },
                         {
                             "verse": 18,
-                            "text": "Ug ang tibook nga bukid sa Sinai miaso, kay si Jehova mikunsad sa ibabaw niini sa kalayo: ug ang aso niini nagautbo ingon sa aso sa usa ka hudno, ug ang tibook nga bukid nauyog sa hilabihan gayud."
+                            "text": "Ang tibuok Bukid sa Sinai naputos sa aso kay ang Ginoo mikunsad man niini sa dagway sa kalayo. Misaka ang aso sama sa aso gikan sa usa ka hudno ug naglinog didto sa tibuok bukid."
                         },
                         {
                             "verse": 19,
-                            "text": "Ug sa nagaanam ug kakusog ang tingog sa budyong, si Moises misulti, ug ang Dios mitubag kaniya sa usa ka tingog."
+                            "text": "Ug sa nag-anam kakusog ang tingog sa trumpeta misulti si Moises ug gitubag siya sa Dios diha sa dalugdog. "
                         },
                         {
                             "verse": 20,
-                            "text": "Ug si Jehova mikunsad sa ibabaw sa bukid sa Sinai, sa ibabaw sa kinatumyan sa bukid: ug si Jehova nagtawag kang Moises ngadto sa kinatumyan sa bukid; ug si Moises mitungas."
+                            "text": "Nanaog ang Ginoo didto sa tumoy sa Bukid sa Sinai. Gipaadto niya si Moises sa tumoy sa bukid ug mitungas si Moises. "
                         },
                         {
                             "verse": 21,
-                            "text": "Ug si Jehova miingon kang Moises: Lumugsong ka ug sugoon mo ang katawohan tingali unya molabang sila sa utlanan sa pagtutok kang Jehova, ug mangamatay ang daghanan kanila."
+                            "text": "Ang Ginoo miingon kang Moises, “Lugsong ug pasidan-i ang mga tawo sa dili paglatas sa utlanan aron pagtan-aw kanako kay kon himoon nila kini mangamatay ang kadaghanan kanila. "
                         },
                         {
                             "verse": 22,
-                            "text": "Ug ang mga sacerdote usab nga magaduol kang Jehova, managbalaan sila sa ilang kaugalingon, tingali hinoon si Jehova modasmag kanila."
+                            "text": "Bisan gani ang mga pari nga moduol kanako kinahanglan maghinlo sa ilang kaugalingon kay kon dili, silotan ko usab sila.”"
                         },
                         {
                             "verse": 23,
-                            "text": "Ug si Moises miingon kang Jehova: Ang katawohan dili arang makatungas sa bukid sa Sinai, kay ikaw nagsugo kanamo nga nagaingon: Magbutang ka ug mga utlanan libut sa bukid, ug magbalaan ka niini."
+                            "text": "Si Moises miingon sa Ginoo, “Dili motungas ang mga tawo kay imo man kaming gipasidan-an nga butangag utlanan ang bukid ug isipon kini nga balaan.”"
                         },
                         {
                             "verse": 24,
-                            "text": "Ug si Jehova miingon kaniya: Lumakaw ka, lumugsong ka, ug tumungas ka ug si Aaron uban kanimo: apan ayaw pagtugoti ang mga sacerdote ug ang katawohan sa paglapas sa utlanan sa pagtungas kang Jehova, tingali unya siya modasmag kanila."
+                            "text": "Miingon kaniya ang Ginoo, “Lugsong ug patungasa uban kanimo si Aaron. Apan ayaw palabnga ang mga pari ug ang katawhan aron dili ko sila silotan.”"
                         },
                         {
                             "verse": 25,
-                            "text": "Busa si Moises milugsong ngadto sa katawohan ug misulti kanila."
+                            "text": "Busa milugsong si Moises ngadto sa katawhan ug gisultihan niya sila sa giingon sa Ginoo."
                         }
                     ]
                 },
@@ -8550,107 +8550,107 @@ const myBibleData = {
                     "verses": [
                         {
                             "verse": 1,
-                            "text": "Ug ang Dios misulti niining tanan nga mga pulong, nga nagaingon:"
+                            "text": "Ang Dios misulti ug mao kini ang iyang giingon: "
                         },
                         {
                             "verse": 2,
-                            "text": "Ako mao si Jehova nga imong Dios, nga nagbawi kanimo gikan sa yuta sa Egipto gikan sa balay sa pagkaulipon."
+                            "text": "“Ako ang Ginoo nga inyong Dios nga nagkuha kaninyo gikan sa Ehipto diin kamo naulipon."
                         },
                         {
                             "verse": 3,
-                            "text": "Dili ka magbaton ug lain nga mga dios sa atubangan ko."
+                            "text": "“Ayaw pagsimba ug laing dios gawas kanako."
                         },
                         {
                             "verse": 4,
-                            "text": "Alang kanimo dili ka magbuhat ug usa ka larawan nga linilok bisan sa dagway sa bisan unsang butanga nga atua sa itaas sa langit, kun dinhi sa ilalum sa yuta, kun sa anaa sa tubig sa ilalum sa yuta:"
+                            "text": "“Ayaw pagbuhat ug diosdios o larawan sa bisan unsa didto sa langit o dinhi sa yuta o diha sa tubig nga anaa ilalom sa yuta."
                         },
                         {
                             "verse": 5,
-                            "text": "Dili mo iyukbo ang imong kaugalingon kanila, ni mag-alagad kanila; kay ako si Jehova nga imong Dios, mao ang Dios nga abughoan, nga nagadu-aw sa pagkadautan sa mga amahan sa ibabaw sa mga anak, sa ibabaw sa ikatolo ug sa ibabaw sa ikaupat ka kaliwatan sa mga nagadumot kanako,"
+                            "text": "Ayaw pagyukbo sa bisan unsang diosdios o pagsimba niini kay ako ang Ginoo nga inyong Dios ug abubhoan ako. Silotan ko kadtong nagsalikway kanako lakip ang ilang mga kaliwat hangtod sa ikatulo ug ikaupat nga kaliwatan. "
                         },
                         {
                             "verse": 6,
-                            "text": "Ug nagapakita ako sa mahigugmaong kalolot alang sa linibo kanila nga nahigugma kanako, ug nagabantay sa akong mga sugo."
+                            "text": "Apan ang nahigugma kanako ug nagtuman sa akong mga sugo, higugmaon ko hangtod sa linibo ka mga kaliwatan."
                         },
                         {
                             "verse": 7,
-                            "text": "Dili mo paggamiton ang ngalan ni Jehova nga imong Dios sa pasipala; kay si Jehova dili mag-isip nga walay sala niadtong nagagamit sa iyang ngalan sa pasipala."
+                            "text": "“Ayaw pasipad-i paggamit ang akong ngalan. Ako si Yahweh nga inyong Dios. Silotan ko si bisan kinsa nga magpasipala sa akong ngalan."
                         },
                         {
                             "verse": 8,
-                            "text": "Hinumduman mo ang adlaw nga igpapahulay, aron sa pagbalaan niini."
+                            "text": "“Hinumdomi ang Adlaw nga Igpapahulay ug ilha kini nga balaan."
                         },
                         {
                             "verse": 9,
-                            "text": "Sa unom ka adlaw magbuhat ka, ug buhaton mo ang tanan nga imong bulohaton;"
+                            "text": "Makatrabaho kamo sulod sa unom ka adlaw"
                         },
                         {
                             "verse": 10,
-                            "text": "Apan ang adlaw nga ikapito maoy usa ka adlaw nga igpapahulay alang kang Jehova nga imong Dios. Niining adlawa dili ka magbuhat, ikaw, bisan ang imong anak nga lalake, bisan ang imong anak nga babaye, bisang ang imong sulogoon nga lalake, bisan ang imong sulogoon nga babaye, bisan ang imong kahayupan, bisan ang imong dumuloong nga anaa sa sulod sa imong mga pultahan."
+                            "text": "apan ang ikapitong adlaw mao ang Adlawng Igpapahulay nga gigahin alang kanako. Ayaw kamo pagtrabaho nianang adlawa o ang inyong mga anak, mga ulipon, mga kahayopan ug ang mga langyaw nga nagpuyo sa inyong mga lungsod."
                         },
                         {
                             "verse": 11,
-                            "text": "Kay sa unom ka adlaw gibuhat ni Jehova ang langit ug ang yuta, ang dagat, ug ang tanan nga anaa niini, ug mipahulay sa ikapito ka adlaw; busa gipanalanginan ni Jehova ang adlaw nga igpapahulay, ug gibalaan niya kini."
+                            "text": "Sulod sa unom ka adlaw gibuhat ko ang langit, ang yuta, ang kadagatan ug ang tanan nga anaa niini ug mipahulay ako sa ikapitong adlaw. Busa gipanalanginan ko ang Adlawng Igpapahulay ug gibalaan kini."
                         },
                         {
                             "verse": 12,
-                            "text": "Tahuron mo ang imong amahan ug ang imong inahan, aron magahataas ang imong mga adlaw sa yuta nga ginahatag kanimo ni Jehova nga imong Dios."
+                            "text": "“Tahora ang inyong amahan ug inahan aron motaas ang inyong kinabuhi diha sa yuta nga gihatag kaninyo sa Ginoo nga inyong Dios."
                         },
                         {
                             "verse": 13,
-                            "text": "Dili ka magpatay."
+                            "text": "“Ayaw kamo pagpatay."
                         },
                         {
                             "verse": 14,
-                            "text": "Dili ka magpanapaw."
+                            "text": "“Ayaw kamo panapaw."
                         },
                         {
                             "verse": 15,
-                            "text": "Dili ka magpangawat."
+                            "text": "“Ayaw kamo pangawat."
                         },
                         {
                             "verse": 16,
-                            "text": "Dili ka magsaksi ug bakak batok sa imong isigkatawo."
+                            "text": "“Ayaw kamo pagbutangbutang sa inyong isigkatawo."
                         },
                         {
                             "verse": 17,
-                            "text": "Dili ka maibug sa balay sa imong isigkatawo; dili ka maibug sa asawa sa imong isigkatawo, ni sa iyang sulogoon nga lalake, ni sa iyang sulogoon nga babaye, ni sa iyang vaca, ni sa iyang asno, ni sa unsang butanga nga iya sa imong isigkatawo."
+                            "text": "“Ayaw kamo kaibog sa balay sa laing tawo o sa iyang asawa o sa iyang mga ulipon o sa iyang mga baka, sa iyang mga asno o sa bisan unsa nga iyaha.”"
                         },
                         {
                             "verse": 18,
-                            "text": "Ug ang tanan nga katawohan nahibalo nga dihay mga dalogdog ug mga kilat, ug tingog sa budyong, ug sa bukid nga nag-aso; ug sa nakakita ang katawohan niini, mikurog sila, ug nanagpahalayo sila."
+                            "text": "Sa dihang nadungog sa mga tawo ang dalugdog ug ang lanog sa trumpeta ug nakita nila ang kilat ug ang nag-aso nga bukid, nangurog sila sa kahadlok ug nagpaantaw sa layo."
                         },
                         {
                             "verse": 19,
-                            "text": "Ug miingon sila kang Moises: Makigsulti ka kanamo, ug kami magapatalinghug: apan ang Dios ayaw pasultiha kanamo aron kami dili mamatay."
+                            "text": "Miingon sila kang Moises, “Sulti kanamo ug mamati kami. Apan ayaw pasultiha ang Dios kanamo aron dili kami mangamatay.”"
                         },
                         {
                             "verse": 20,
-                            "text": "Ug si Moises miingon sa katawohan: Dili kamo mahadlok: kay ang Dios mianhi sa pagsulay kaninyo, ug aron ang pagkahadlok kaniya mahianha sa inyong atubangan aron kamo dili magpakasala."
+                            "text": "Si Moises miingon sa katawhan, “Ayaw kamo kalisang kay mianhi ang Dios aron pagsulay kaninyo ug aron magpadayon kamo sa pagbaton ug kahadlok kaniya aron dili kamo magpakasala.”"
                         },
                         {
                             "verse": 21,
-                            "text": "Ug ang katawohan nanagpanindog sa halayo, ug si Moises miduol sa mabaga nga kangitngit, diin didto ang Dios."
+                            "text": "Apan ang katawhan nagpaantaw lang gihapon sa layo ug si Moises lamang ang miduol sa dagtom nga panganod diin didto ang Dios."
                         },
                         {
                             "verse": 22,
-                            "text": "Ug si Jehova miingon kang Moises: Sa ingon niini magapamulong ka sa mga anak sa Israel: Kamo sa inyong kaugalingon nakakita nga ako nagsulti kaninyo gikan sa langit."
+                            "text": "Ang Ginoo miingon kang Moises, “Ingna ang mga Israelita: Nahibaloan ninyo nga ako nakigsulti kaninyo gikan sa langit."
                         },
                         {
                             "verse": 23,
-                            "text": "Dili kamo magbuhat ug laing dios uban kanako; mga dios nga salapi, kun mga dios nga bulawan, dili kamo magbuhat niini alang kaninyo."
+                            "text": "Ayaw kamo pagbuhat ug mga diosdios nga plata o bulawan aron inyong simbahon uban kanako. "
                         },
                         {
                             "verse": 24,
-                            "text": "Usa ka halaran nga yuta pagabuhaton mo alang kanako, ug maghalad ka sa ibabaw niini sa imong mga halad-nga-sinunog, ug ang imong mga halad-sa-pakigdait, ang imong mga carnero, ug ang imong mga vaca: sa bisan diin nga dapit nga didto pagabuhaton ko ang pagpahinumdum sa akong ngalan, moanha ako kanimo, ug pagapanalanginan ko ikaw."
+                            "text": "Paghimo kamog halaran nga yuta ug anha ihalad ang inyong halad-sunogon ug ang inyong halad sa pakigdait, ang inyong mga karnero ug mga baka. Simbaha ako sa dapit nga itudlo ko kaninyo ug moanha ako kaninyo ug panalanginan ko kamo."
                         },
                         {
                             "verse": 25,
-                            "text": "Ug kong magatukod ikaw alang kanako ug usa ka halaran nga bato, dili mo pagtukoron kini sa mga bato nga sinapsapan, kay kong magbakyaw ka sa imong galamiton sa ibabaw niini, gihugawan mo kini."
+                            "text": "Kon maghimo kamog halaran nga bato alang kanako, ayaw gamita ang mga bato nga sinapsapan kay kon kadapatan kinig silsil, gihimo ninyo kini nga dili na angay kanako. "
                         },
                         {
                             "verse": 26,
-                            "text": "Ug dili ka magsaka sa mga ang-ang sa akong halaran, aron dili madayag diha ang imong pagkahubo."
+                            "text": "Ayaw kamo pagtukod ug halaran alang kanako nga may mga hagdanan. Kon buhaton ninyo kini makita ang inyong pagkahubo inigsaka ninyo niini.”"
                         }
                     ]
                 },
@@ -8659,147 +8659,147 @@ const myBibleData = {
                     "verses": [
                         {
                             "verse": 1,
-                            "text": "Karon mao kini ang mga tulomanon nga igapahayag mo kanila."
+                            "text": "Ang Ginoo miingon kang Moises, “Mao kini ang mga lagda nga ipatuman mo sa akong katawhan: "
                         },
                         {
                             "verse": 2,
-                            "text": "Kong magpalit ka ug sulogoon nga Hebreohanon, unom ka tuig magaalagad siya; apan sa ikapito makagawas siya sa pagkaulipon sa walay bayad."
+                            "text": "Kon mopalit kamog ulipon nga Hebreo, paalagara siyag unom ka tuig. Buhii siya sa ikapitong tuig ug ayaw pabayra."
                         },
                         {
                             "verse": 3,
-                            "text": "Kong siya mosulod nga usa ra, makagawas siya nga usa ra: Kong siya adunay asawa, nan makagawas siya ug ang iyang asawa uban kaniya."
+                            "text": "Kon ulitawo siya sa pagkahimo niyang ulipon, dili niya madala ang iyang naasawa inigbiya niya. Apan kon minyo siya sa pagkahimo niyang ulipon, mahimo nga dad-on niya ang iyang asawa. "
                         },
                         {
                             "verse": 4,
-                            "text": "Kong ang iyang agalon magahatag kaniya ug asawa, ug ang asawa magaanak kaniya ug mga anak nga lalake kun mga anak nga babaye; ang asawa ug ang iyang mga anak mapanag-iya sa ilang agalon, ug siya makagawas nga usa ra."
+                            "text": "Kon ang iyang agalon mohatag kaniyag asawa ug manganak siya, ang agalon mao nay tag-iya sa iyang asawa ug sa iyang mga anak ug ang ulipon lamang maoy mobiya."
                         },
                         {
                             "verse": 5,
-                            "text": "Apan kong ang alagad magaingon: ako nahagugma sa akong agalon, sa akong asawa ug sa akong mga anak; ako dili mogawas nga walay bayad:"
+                            "text": "Apan kon ang ulipon moingon, ‘Gihigugma ko ang akong agalon ug ang akong asawa ingon man ang akong mga anak ug dili ako buot mobiya dinhi,’ "
                         },
                         {
                             "verse": 6,
-                            "text": "Nan pagadad-on siya sa iyang agalon ngadto sa Dios, ug pagadad-on siya ngadto sa pultahan kun ngadto sa haligi sa pultahan; ug ang iyang agalon magapalungag sa iyang dalunggan sa hilihod, ug siya maiyang alagad nga sa walay katapusan."
+                            "text": "dad-on siya sa iyang agalon ngadto sa dapit diin gisimba ang Dios ug didto sa pultahan o sa haligi sa pultahan lungagan niya ang dalunggan sa ulipon ug maulipon siya sa iyang agalon sa tibuok niyang kinabuhi."
                         },
                         {
                             "verse": 7,
-                            "text": "Ug kong ang usa ka tawo magabaligya sa iyang anak nga babaye sa pagkaulipon, dili makagawas siya ingon sa pagpakagawas sa mga ulipon nga lalake."
+                            "text": "“Kon ibaligya sa usa ka tawo ang iyang anak nga babaye aron mahimong ulipon, dili siya buhian sama sa mga ulipong lalaki."
                         },
                         {
                             "verse": 8,
-                            "text": "Kong siya dili makapahamuot sa iyang agalon, nga nangasawa kaniya, nan igatugot kaniya nga paglukaton siya; ang pagbaligya niining babaye sa katawohan nga dumuloong wala itugot sa lalake, sa nakita nga gilimbongan niya ang babaye."
+                            "text": "Kon dili siya makapahimuot sa iyang agalon nga nagtinguha sa pagpangasawa kaniya, kinahanglan nga ipalukat siya. Apan ang agalon walay katungod sa pagbaligya sa maong ulipon ngadto sa mga langyaw kay wala kini mahisubay sa kaangayan."
                         },
                         {
                             "verse": 9,
-                            "text": "Ug kong siya igapaasawa sa iyang anak nga lalake, siya magabuhat alang kaniya ingon nga usa sa mga anak nga babaye."
+                            "text": "Kon ang agalon naglaraw sa paghatag sa maong ulipon ngadto sa iyang anak, kinahanglan nga isipon niya siya sama sa iyang anak nga babaye."
                         },
                         {
                             "verse": 10,
-                            "text": "Kong siya magapili ug lain nga asawa, dili pag-ibanan ang iyang kalan-on, ang iyang bisti, ang katungdanan sa pagkaminyo."
+                            "text": "Kon maminyo siyag laing babaye, kinahanglan magpadayon siya sa paghatag sa una niyang asawa sa samang gidaghanon sa pagkaon ug bisti. Ang iyang mga katungod kaniadto isip asawa magpadayon nga mao gihapon. "
                         },
                         {
                             "verse": 11,
-                            "text": "Ug kong ang lalake dili makabuhat niining totolo ka mga butang alang sa babaye, nan siya mahagula sa walay bayad."
+                            "text": "Kon dili niya tumanon kining maong mga katungdanan ngadto sa unang asawa, kinahanglan iyang hatagag kagawasan ang maong babaye ug dili niya pabayron bisag diyutay."
                         },
                         {
                             "verse": 12,
-                            "text": "Kadtong makasamad sa usa ka tawo sa pagkaagi nga siya mamatay, pagapatyon gayud siya."
+                            "text": "“Ang makadagmal ug makapatayg tawo kinahanglan nga patyon usab. "
                         },
                         {
                             "verse": 13,
-                            "text": "Ug kong ang usa ka tawo dili maghupo kondili nga ang Dios ang mitugyan kaniya sa iyang mga kamot; nan ako magatudlo kanimo ug dapit nga pagakalagiwan niya."
+                            "text": "Apan kon makapatay siya nga dili tinuyo, makadangop siya sa usa ka dapit nga akong pilion alang kaninyo."
                         },
                         {
                             "verse": 14,
-                            "text": "Ug Kong ang usa ka tawo magapalabilabi batok sa iyang isigkatawo, aron sa pagpatay kaniya sa budhi, kuhaon mo siya gikan sa akong halaran aron mamatay siya."
+                            "text": "Apan kon tuyoon niya pagpatay ang usa ka tawo pinaagi sa lipot, mahimo nga kuhaon ninyo siya ug patyon bisan pag midangop siya didto sa akong halaran."
                         },
                         {
                             "verse": 15,
-                            "text": "Ug ang magasamad sa iyang amahan kun sa iyang inahan, pagapatyon gayud siya."
+                            "text": "“Ang modagmal sa iyang amahan o inahan kinahanglang patyon."
                         },
                         {
                             "verse": 16,
-                            "text": "Ug siya nga nagakawat ug usa ka tawo, ug nagabaligya kaniya, kun hikaplagan kini sa iyang mga kamot, pagapatyon gayud siya."
+                            "text": "“Ang modagit ug tawo aron ibaligya o tagoan kinahanglang patyon."
                         },
                         {
                             "verse": 17,
-                            "text": "Ug siya nga magatunglo sa iyang amahan kun sa iyang inahan, pagapatyon gayud siya."
+                            "text": "“Ang motunglo sa iyang amahan o inahan kinahanglang patyon."
                         },
                         {
                             "verse": 18,
-                            "text": "Ug kong may mga tawo nga manag-away, ug ang usa magasamad sa usa uban sa bato, kun sa iyang kinomo, ug siya dili mamatay, kondili magahigda siya sa banig;"
+                            "text": "“Kon may mag-away ug ang usa kanila hampakon ug bato o sumbagon ba hinuon apan dili siya mamatay, ang naghampak o nagsumbag dili silotan. Apan kon naangol ang tawong nasumbagan,"
                         },
                         {
                             "verse": 19,
-                            "text": "Kong makabangon ug makalakaw siya sa gawas nga magasungkod, nan ang nagsamad kaniya makagawas; siya magabayad lamang kaniya sa panahon nga nausik, ug siya pagapatambalan niya hangtud nga mamaayo na gayud."
+                            "text": "unya makatindog ug makasuroy na sa gawas bisag maggamit siyag sungkod, ang tawo nga nagdagmal kaniya kinahanglan nga mobayad sa iyang panahon nga nausik ug mag-atiman kaniya hangtod mamaayo siya."
                         },
                         {
                             "verse": 20,
-                            "text": "Ug kong ang usa ka tawo magasamad sa iyang ulipon nga lalake kun sa iyang ulipon nga babaye uban sa bunal, ug siya mamatay sa ilalum sa iyang kamot, pagasilotan gayud siya."
+                            "text": "“Kon bunalan sa usa ka tawo ang iyang ulipon nga lalaki o babaye ug dihadiha mamatay ang maong ulipon, silotan siya."
                         },
                         {
                             "verse": 21,
-                            "text": "Apan kong kini mabuhi sa usa kun duruha ka adlaw, dili siya pagasilotan, kay siya iyang salapi."
+                            "text": "Apan kon nagpabilin pang buhi ang maong ulipon sa usa o duha ka adlaw, dili silotan ang iyang agalon kay ang ulipon katigayonan man sa agalon."
                         },
                         {
                             "verse": 22,
-                            "text": "Kong may mga tawo nga manag-away ug makasamad sa usa ka babaye nga nagamabdos, sa pagkaagi nga kini siya makuhaan, ug walay kadaut nga nahitabo, ang nakasamad pagamultahan ingon sa igapahamtang kaniya sa bana sa babaye, ug magabayad siya sumala sa gimbut-an sa mga maghuhukom."
+                            "text": "“Kon may mag-away ug maangin ang usa ka mabdos ug makuhaan siya sa iyang gisabak apan walay kadaot nga miabot, ang nakaingon niini multahan sa kantidad nga pangayoon sa bana ug magbayad sumala sa hukom sa mga maghuhukom."
                         },
                         {
                             "verse": 23,
-                            "text": "Apan kong adunay kadaut nga mahinabo, nan magabayad ka ug kinabuhi tungod sa kinabuhi,"
+                            "text": "Apan kon nahiagom sa kadaot ang babaye, ang silot mao nga ang kinabuhi bayrag kinabuhi; "
                         },
                         {
                             "verse": 24,
-                            "text": "Mata tungod sa mata, ngipon tungod sa ngipon, kamot tungod sa kamot, tiil tungod sa tiil,"
+                            "text": "mata bayrag mata, ngipon bayrag ngipon, kamot bayrag kamot, tiil bayrag tiil, "
                         },
                         {
                             "verse": 25,
-                            "text": "Paso tungod sa paso, samad tungod sa samad, labud tungod sa labud."
+                            "text": "paso bayrag paso, samad bayrag samad, pangos bayrag pangos."
                         },
                         {
                             "verse": 26,
-                            "text": "Ug kong ang usa ka tawo makasamad sa mata sa iyang ulipon nga lalake, kun sa mata sa iyang ulipon nga babaye ug mabuta kini, pagabuhian siya sa walay bayad tungod sa iyang mata."
+                            "text": "“Kon ang usa ka tawo makasumbag sa iyang ulipong lalaki o babaye diha sa mata ug mabuta ang ulipon, kinahanglan nga buhian niya ang maong ulipon ingon nga bayad sa iyang mata."
                         },
                         {
                             "verse": 27,
-                            "text": "Ug kong mahingo ang ngipon sa iyang ulipon nga lalake, kun ang ngipon sa iyang ulipon nga babaye, tungod sa iyang ngipon, pagabuhian siya sa walay bayad."
+                            "text": "Kon makapangag siyag ulipon, kinahanglang buhian niya ang maong ulipon ingon nga bayad sa iyang ngipon."
                         },
                         {
                             "verse": 28,
-                            "text": "Kong ang usa ka lalake kun usa ka babaye pagasungayon sa usa ka vaca, nga unya mamatay, ang vaca pagabatoon, ug dili pagakan-on ang unod niini; apan ang tag-iya sa vaca pagabuhian."
+                            "text": "“Kon ang usa ka baka makasungag ug tawo ug mamatay ang tawo, batoon ang baka ug dili kan-on ang unod niini apan dili silotan ang tag-iya. "
                         },
                         {
                             "verse": 29,
-                            "text": "Apan kong ang maong vaca adunay batasan sa pagsungay sukad pa sa miaging panahon, ug kini gipahibalo na sa tag-iya, ug wala niya pagbantayi, apan kini nakamatay ug lalake kun babaye, ang vaca pagabatoon, ug ang tag-iya niini pagapatyon usab."
+                            "text": "Apan kon ang baka naanad na sa pagpanungag ug mga tawo ug gipahimangnoan na ang tag-iya niini apan wala niya kini ipasulod sa koral, kon makapatay kinig tawo batoon kini ug patyon usab ang tag-iya niini. "
                         },
                         {
                             "verse": 30,
-                            "text": "Kong pagapahamtangan siya ug lukat, nan igahatag ang lukat tungod sa iyang kinabuhi sumala sa igapahamtang kaniya:"
+                            "text": "Apan kon lukaton sa tag-iya ang iyang kinabuhi, bayran niya ang tibuok kantidad nga gipangayo tumbas sa iyang kinabuhi."
                         },
                         {
                             "verse": 31,
-                            "text": "Bisan kong kini makasungay ug anak nga lalake kun makasungay ug anak nga babaye, sama niini nga paghukom pagabuhaton kaniya."
+                            "text": "Kon ang baka makapatay ug bata, lalaki man o babaye, sundon gihapon ang maong lagda."
                         },
                         {
                             "verse": 32,
-                            "text": "Kong ang vaca makasungay ug ulipon nga lalake kun ulipon nga babaye, magabayad ug katloan ka siclo nga salapi ang iyang agalon, ug ang vaca pagabatoon."
+                            "text": "Kon ang baka makapatay ug ulipon, lalaki man o babaye, ang tag-iya sa baka magbayad ug 30 ka buok nga plata ngadto sa tag-iya sa ulipon ug batoon ang baka hangtod nga mamatay."
                         },
                         {
                             "verse": 33,
-                            "text": "Ug kong ang usa ka tawo makalukab ug gahong, kun magakalot ug gahong, ug dili niya pagtabonan, ug mahulog didto ang vaca kun asno,"
+                            "text": "“Kon ang usa ka tawo magkuha sa tabon sa usa ka lungag o kon maglungag siya ug dili niya kini tabonan ug mahulog niini ang usa ka baka o asno,"
                         },
                         {
                             "verse": 34,
-                            "text": "Ang tag-iya sa gahong magabayad niini; magahatag siya ug salapi sa tag-iya niini ug ang namatay nga mananap mamaiya."
+                            "text": "bayran niya ang tag-iya sa maong mananap ug siya na ang tag-iya sa patayng mananap. "
                         },
                         {
                             "verse": 35,
-                            "text": "Ug kong ang vaca sa usa ka tawo makasamad sa vaca sa iyang isigkatawo, sa pagkaagi nga kini mamatay, unya igabaligya nila ang vaca nga buhi, ug pagabahinon nila ang bili niini, ug pagabahinon usab nila ang patay."
+                            "text": "Kon ang baka sa usa ka tawo makapatay ug baka sa laing tawo, ibaligya nila ang baka nga buhi ug bahinon nila ang halin. Bahinon usab nila ang karne sa patayng mananap. "
                         },
                         {
                             "verse": 36,
-                            "text": "Apan kong hibaloan nga ang vaca nga nakasungay adunay taras sa pagpanungay sukad pa sa miaging panahon, ug ang iyang tag-iya wala magabantay niini, magabayad siya ug vaca tungod sa vaca, ug ang patay maiya."
+                            "text": "Apan kon masayran nga ang nakapatay nga mananap naanad na sa pagpanungag apan wala kini korala sa tag-iya, magbayad siya ug maghatag siyag buhing baka ilis sa namatay ug iyaha na ang patay nga baka."
                         }
                     ]
                 },
@@ -8808,7 +8808,7 @@ const myBibleData = {
                     "verses": [
                         {
                             "verse": 1,
-                            "text": "Kong ang usa ka tawo mangawat ug vaca kun carnero, ug pagaihawon niya kun igabaligya niya, magabayad siya ug lima ka vaca tungod niadtong usa ka vaca, ug upat ka carnero tungod niadtong usa ka carnero."
+                            "text": "“Kon ang usa ka tawo mangawat ug baka o karnero ug patyon o ibaligya niya kini, kinahanglan nga ilisan niyag lima ka baka ang usa ka baka ug upat ka karnero ang iilis sa usa ka karnero."
                         },
                         {
                             "verse": 2,
@@ -8820,79 +8820,79 @@ const myBibleData = {
                         },
                         {
                             "verse": 4,
-                            "text": "Kong hikaplagan nga buhi ang kinawat sa iyang kamot, bisan vaca, kun asno kun carnero, magabayad siya sa pilo."
+                            "text": "Kong hikaplagan nga buhi ang kinawat sa iyang kamot, bisan baca, kun asno kun carnero, magabayad siya sa pilo."
                         },
                         {
                             "verse": 5,
-                            "text": "Kong ang usa ka tawo magapasibsib sa uma kun parrasan, ug magabuhi sa iyang hayupan, ug kini makasibsib sa uma sa uban; nan magabayad siya gikan sa labing maayo sa iyang uma, ug sa labing maayo sa iyang parrasan."
+                            "text": "“Kon pasibsibon sa usa ka tawo ang iyang kahayopan diha sa usa ka uma o parasan ug kon makabuhi kini ug manibsib sa uma sa laing tawo, kinahanglan nga bayran sa tag-iya sa hayop ang nasibsib nga tanom sa labing maayo nga abot gikan sa iyang uma o parasan."
                         },
                         {
                             "verse": 6,
-                            "text": "Kong may sunog ug kini makadangat sa mga tonok, ang pinondok nga uhay kun ang uhay nga nagatindog, kun ang tibook nga uma masunog, ang nagduslit sa kalayo magabayad."
+                            "text": "“Kon ang usa ka tawo magdaob didto sa iyang uma ug mokuyanap kini sa kasagbotan ngadto sa uma sa laing tawo ug makasunog sa tanom nga nagtubo pa o sa mga gihabas ug gitapok na, ang nakaingon sa sunog hingpit nga magbayad sibo sa kadaot nga iyang nahimo."
                         },
                         {
                             "verse": 7,
-                            "text": "Kong ang usa ka tawo magatugyan sa iyang isigkatawo ug salapi kun kataigayonan nga patipigan, ug pagakawaton sa balay niadtong tawohana, kong ang kawatan hikaplagan, magabayad siya sa pilo."
+                            "text": "“Kon patipigan sa usa ka tawo ang iyang kuwarta o mahalon nga butang ngadto sa laing tawo ug kawaton kini gikan sa balay sa maong tawo, ang kawatan kon madakpan kinahanglan nga pabayrog doble."
                         },
                         {
                             "verse": 8,
-                            "text": "Kong ang kawatan dili hikaplagan, unya ang tag-iya sa balay magaduol sa mga maghuhukom aron pagasusihon kong wala ba niya ibutang ang iyang kamot sa bahandi sa iyang isigkatawo."
+                            "text": "Apan kon dili madakpan ang kawatan, ang tag-iya sa balay dad-on sa atubangan sa halaran sa Dios ug didto kinahanglan manumpa siya nga wala siya mangawat sa kabtangan sa iyang isigkatawo."
                         },
                         {
                             "verse": 9,
-                            "text": "Alang sa tanan nga hulosayon sa paglapas, mahatungod sa vaca, mahatungod sa asno, mahatungod sa carnero, mahatungod sa bisti, kun mahatungod sa bisan unsa nga butang nga nawala, nga ang usa magaingon: Mao kini, ang buruka sa duruha pagadad-on sa atubangan sa mga maghuhukom; ug siya nga pagahukman sa silot sa mga maghuhukom, magabayad sa pilo sa iyang isigkatawo."
+                            "text": "“Sa tanang panaglalis bahin sa kabtangan sama sa baka, asno, karnero, bisti o bisan unsang butanga nga nawala ug giangkon sa laing tawo, kinahanglan nga ang ilang panaglalis husayon sa atubangan sa halaran sa Dios. Ang tawo nga hukman sa Dios nga sad-an kinahanglan magbayad ug doble sa iyang gikalalis."
                         },
                         {
                             "verse": 10,
-                            "text": "Kong ang usa ka tawo makatugyan sa iyang isigkatawo ug asno, kun vaca, kun carnero, bisan unsa nga mananap nga pagabantayan, ug kini mamatay, kun madaut, kun pagaabugon sa halayo nga walay bisan kinsa nga nakakita niini,"
+                            "text": "“Kon ipiyal sa usa ka tawo ngadto sa laing tawo ang iyang asno, baka, karnero o bisan unsang hayop aron atimanon niya, unya mamatay kini, masamad o kawaton ug walay laing nakakita sa pagkahitabo niini, "
                         },
                         {
                             "verse": 11,
-                            "text": "Ang panumpa ni Jehova magapataliwala kanilang duruha nga wala niya ibutang ang iyang kamot sa bahandi sa iyang isigkatawo: ug ang tag-iya niadto magadawat niana, ug ang usa dili magabayad."
+                            "text": "ang maong tawo kinahanglan moadto sa dapit nga alampoanan ug manumpa sa Ginoo nga wala siya mangawat sa maong hayop. Kon wala kini kawata, isipon kini sa tag-iya nga nawala ug ang tawo nga nakawala niini dili kinahanglan nga magbayad. "
                         },
                         {
                             "verse": 12,
-                            "text": "Apan kong kini gikawat gikan kaniya magabayad siya sa tag-iya niana."
+                            "text": "Apan kon gikawat ang maong hayop gikan kaniya, kinahanglan nga magbayad siya sa tag-iya. "
                         },
                         {
                             "verse": 13,
-                            "text": "Ug kong nakuniskunis kini siya magadala niini aron ikapamatuod, ug dili siya magabayad niadtong nakunis kunis."
+                            "text": "Kon ang hayop gipatay sa ihalas nga mananap, kinahanglang dad-on niya ang patayng lawas ingon nga kamatuoran ug dili kinahanglan nga bayran niya kini."
                         },
                         {
                             "verse": 14,
-                            "text": "Ug kong ang usa ka tawo makahulam ug hayup sa iyang isigkatawo, ug kini madaut kun mamatay, nga wala diha ang tag-iya niini kinahanglan nga siya magabayad gayud."
+                            "text": "“Kon ang usa ka tawo mohulam ug hayop sa laing tawo, ug masamad o mamatay samtang wala diha ang tag-iya niini, kinahanglang bayran niya kini. "
                         },
                         {
                             "verse": 15,
-                            "text": "Kong ang tag-iya diha uban niini, kini dili niya pagabayran: kong kini inabangan, kini nagaadto tungod sa iyang abang."
+                            "text": "Apan kon kuyog ang tag-iya sa pagkahitabo niini, ang tawo nga mihulam dili kinahanglang mobayad niini. Kon giabangan ang hayop, ang kadaot mataplan sa abang."
                         },
                         {
                             "verse": 16,
-                            "text": "Ug kong ang usa ka lalake maglimbong sa usa ka ulay nga dili pa kinasal ug motipon sa paghigda kaniya, kinahanglan nga magabayad siya ug bugay aron kini maasawa niya."
+                            "text": "“Kon tintalon sa usa ka lalaki ang usa ka dalagang ulay nga dili sinayoran ug makighilawas siya kaniya, bayran niya ang bayranan sa kasal ug pangasaw-on niya ang babaye. "
                         },
                         {
                             "verse": 17,
-                            "text": "Kong ang iyang amahan dili gayud mobuot nga ihatag siya sa lalake, siya magabayad ug salapi sumala sa bugay sa mga ulay."
+                            "text": "Apan kon ang amahan sa babaye dili mosugot nga pangasaw-on ang iyang anak, kinahanglan nga bayran sa lalaki ang kantidad nga tukma sa bili sa bugay sa kaminyoon sa usa ka ulay."
                         },
                         {
                             "verse": 18,
-                            "text": "Sa malamaton nga babaye dili ka magtugot nga mabuhi."
+                            "text": "“Patya ninyo ang babayeng diwatahan o barangan."
                         },
                         {
                             "verse": 19,
-                            "text": "Bisan kinsa nga magpakighilawas sa mananap, pagapatyon gayud siya."
+                            "text": "“Kinahanglan patyon si bisan kinsa nga makighilawas ug mananap."
                         },
                         {
                             "verse": 20,
-                            "text": "Kadtong magahalad sa bisan unsang dios gawas kang Jehova lamang pagalaglagon gayud siya."
+                            "text": "“Ang maghalad ngadto sa laing dios gawas kanako, ang Ginoo, kinahanglan patyon."
                         },
                         {
                             "verse": 21,
-                            "text": "Ug sa dumuloong dili ka magpanamastamas, dili mo usab paglupigan siya; kay kamo nanagdumuloong sa yuta sa Egipto."
+                            "text": "“Ayaw ninyo palabilabihi o daugdaoga ang usa ka langyaw kay kamo usab mga langyaw man kaniadto didto sa Ehipto."
                         },
                         {
                             "verse": 22,
-                            "text": "Dili mo pagsakiton ang bisan kinsa nga balo nga babaye kun ang ilo nga bata."
+                            "text": "Ayaw ninyo daugdaoga ang mga biyuda o ang mga wala nay ginikanan. "
                         },
                         {
                             "verse": 23,
@@ -8900,35 +8900,35 @@ const myBibleData = {
                         },
                         {
                             "verse": 24,
-                            "text": "Ug ang akong kaligutgut magadilaab, ug kamo pagapatyon ko sa espada, ug ang inyong mga asawa mangabalo, ug mangailo ang inyong mga anak."
+                            "text": "ug masuko ako pag-ayo ug pamatyon ko kamo pinaagi sa espada. Mabiyuda ang inyong mga asawa ug mawad-an ug amahan ang inyong mga anak."
                         },
                         {
                             "verse": 25,
-                            "text": "Kong ikaw magapahulam ug salapi sa bisan kinsa sa akong katawohan nga kabus nga anaa uban kanimo, dili ka makigsama sa magpapautang kaniya, ni magapaulos ka kaniya tungod sa tubo."
+                            "text": "“Kon magpahulam kamog salapi sa akong katawhan nga mga kabos, ayaw kamo pagpangayog tubo sama sa gihimo sa tigpatanto. "
                         },
                         {
                             "verse": 26,
-                            "text": "Kong magadawat ka ug prenda nga bisti sa imong isigkatawo, igauli mo kini kaniya sa dili pa mosalop ang adlaw:"
+                            "text": "Kon kuhaon ninyo ang kupo sa usa ka tawo ingon nga garantiya nga mobayad siya kaninyo, kinahanglan nga iuli ninyo kini kaniya sa dili pa mosalop ang adlaw"
                         },
                         {
                             "verse": 27,
-                            "text": "Kay kini mao lamang ang iyang igatabon, kini mao ang iyang bisti nga igatabon sa iyang panit: unsa man ang pagakatulgan niya? ug mahitabo nga kong siya magatu-aw kanako, unya ako magapatalinghug kaniya, kay ako maloloy-on man."
+                            "text": "kay mao ra kini ang iyang magamit aron mainitan siya inigkatulog niya. Tabangan ko siya inigpakitabang niya kanako kay ako maluluy-on man."
                         },
                         {
                             "verse": 28,
-                            "text": "Dili mo pagdauton ang mga maghuhukom, dili ka usab magtunglo sa pangulo sa imong katawohan."
+                            "text": "“Ayaw kamo pagsultig daotan batok sa Dios ug ayaw ninyo tungloha ang usa ka pangulo sa inyong katawhan."
                         },
                         {
                             "verse": 29,
-                            "text": "Dili mo paglanganon paghalad sa inunahan sa imong mga abut, ni ang inawas sa imong mga giukanan: igahatag mo kanako ang panganay sa imong mga anak."
+                            "text": "“Ayaw ninyo ihikaw kanako ang paghalad sa inyong ani ug sa bino ug lana.“Ihatag kanako ang inyong kamagulangang anak nga lalaki."
                         },
                         {
                             "verse": 30,
-                            "text": "Mao usab kini ang pagabuhaton mo sa imong mga vaca, ug sa imong mga carnero; pito ka adlaw nga kini magauban sa iyang inahan, ug sa ikawalo ka adlaw, kini igahatag mo kanako."
+                            "text": "Ihatag usab kanako ang panganay sa inyong baka ug karnero. Magpabilin usa kini uban sa inahan sulod sa pito ka adlaw ug sa ikawalo ihalad ninyo kini kanako."
                         },
                         {
                             "verse": 31,
-                            "text": "Ug kamo mahimo nga mga tawo nga balaan alang kanako; busa dili kamo managpangaon ug unod nga kinuniskunis sa mga mananap nga ihalas sa kapatagan; igalabay ninyo kini ngadto sa mga iro."
+                            "text": "“Kinahanglan nga ihalad ninyo kanako ang inyong kinabuhi. Busa ayaw kamo pagkaon sa karne sa bisan unsang mananap nga gipatay sa ihalas nga mananap. Ipakaon kini sa mga iro."
                         }
                     ]
                 },
@@ -8937,135 +8937,135 @@ const myBibleData = {
                     "verses": [
                         {
                             "verse": 1,
-                            "text": "Dili ka magdawat sa balita nga bakak. Dili mo ipataral ang imong kamot uban sa dautan aron dili mahimong saksi nga bakakon."
+                            "text": "“Ayaw kamo pagsulti ug tinumotumo nga taho. Ayaw pakig-abin sa tawong sad-an pinaagi sa pagsaksig bakak. "
                         },
                         {
                             "verse": 2,
-                            "text": "Dili ka magsunod sa usa ka panon sa katawohan sa pagbuhat ug dautan; dili ka usab magsaksi sa usa ka buruka kuyog sa usa ka panon sa katawohan aron sa pagtuis sa katarungan;"
+                            "text": "Ayaw kamo pagpahiuyon sa kadaghanan sa pagbuhat ug daotan ug ayaw pagsaksi sukwahi sa hustisya aron lamang sa pagpahimuot sa kadaghanan. "
                         },
                         {
                             "verse": 3,
-                            "text": "Ni magdapig ka sa usa ka tawong kabus mahitungod sa iyang buruka;"
+                            "text": "Ayaw kamo pagpakitag dili makatarunganong pagdapig sa kabos kon husayon siya."
                         },
                         {
                             "verse": 4,
-                            "text": "Kong hikaplagan mo ang vaca sa imong kaaway, kun ang iyang asno nga nahasalaag, dad-on mo gayud kini sa pagbalik ngadto kaniya."
+                            "text": "“Kon makit-an ninyo ang nakabuhi nga baka o asno sa inyong kaaway, dad-a kini balik kaniya. "
                         },
                         {
                             "verse": 5,
-                            "text": "Kong makita mo ang asno sa nagadumot kanimo nga napukan sa ilalum sa iyang lulan, ug ikaw andam unta sa paghaw-as niini alang kaniya, niini: haw-asan mo gayud kini uban kaniya."
+                            "text": "Kon ang asno sa nagdumot kanimo natumba tungod sa kabug-at sa karga niini, ayaw siyag pasagdi. Tabangi hinuon siya sa pagpatindog niini."
                         },
                         {
                             "verse": 6,
-                            "text": "Dili mo pagtuison ang katarungan nga iya sa imong kabus sa iyang buruka."
+                            "text": "“Ayaw hikawi ug hustisya ang mga kabos diha sa hukmanan. "
                         },
                         {
                             "verse": 7,
-                            "text": "Magpahilayo ka sa mga buruka nga malimbongon, ug dili ka magpatay sa walay sala ug sa matarung; kay dili ko pagapaka-matarungon ang dautan."
+                            "text": "Likayi ang pagpamasangil. Ayaw patya ang tawo nga dili sad-an kay silotan ko ang tawo nga maghimo niining daotang buhat. "
                         },
                         {
                             "verse": 8,
-                            "text": "Dili ka magdawat ug hiphip, kay ang hiphip nagabuta sa mga adunay igtatan-aw, ug nagtuis sa mga pulong sa matarung."
+                            "text": "Ayaw kamo pagdawat ug suborno kay ang suborno makabuta sa mga tawo nga anaa sa katungdanan ug makatuis sa katarongan niadtong dili sad-an."
                         },
                         {
                             "verse": 9,
-                            "text": "Ug dili mo lupigan ang dumuloong: kay kamo nanghibalo kong unsa ang kasingkasing sa dumuloong, kay nagdumuloong na kamo sa yuta sa Egipto."
+                            "text": "“Ayaw palabilabihi ang usa ka langyaw. Nasayod kamo sa bation sa usa ka langyaw tungod kay kamo mga langyaw man usab didto sa Ehipto."
                         },
                         {
                             "verse": 10,
-                            "text": "Ug sa unom ka tuig magapugas ka sa imong yuta, ug magatigum ka sa mga abut niana:"
+                            "text": "“Sulod sa unom ka tuig tamni ninyo ang inyong yuta ug aniha ang abot niini. "
                         },
                         {
                             "verse": 11,
-                            "text": "Apan sa ikapito ka tuig pagabiyaan mo kini nga walay pugas ug pasagdan mo, aron managpangaon ang mga kabus sa imong katawohan; ug unsa ang igabilin nila pagakan-on sa kahayupan sa kapatagan; mao kini ang pagabuhaton mo sa imong parrasan, ug sa imong olivahan."
+                            "text": "Apan papahulaya kini sa ikapito nga tuig ug ayaw aniha ang bisan unsa nga motubo niini aron nga ang mga kabos kaninyo makakaon sa mga tanom nga motubo niini ug ang mga ihalas nga mananap makapahimulos sa salin niini. Mao usab kini ang buhaton ninyo sa inyong parasan ug mga olibo."
                         },
                         {
                             "verse": 12,
-                            "text": "Unom ka adlaw pagabuhaton mo ang imong mga bulohaton, ug sa ikapito ka adlaw mopahulay ikaw; aron makapahulay ang imong vaca, ug ang imong asno ug makapahayahay ang anak nga lalake sa imong ulipon nga babaye, ug ang dumuloong."
+                            "text": "“Pagtrabaho kamo sulod sa unom ka adlaw apan ayaw pagtrabaho sa ikapito aron makapahulay ang inyong baka ug asno ug mahibalik ang kabaskog sa inyong mga ulipon ug sa mga langyaw nga nagtrabaho alang kanimo."
                         },
                         {
                             "verse": 13,
-                            "text": "Ug sa tanan nga giingon ko kanimo bantayan mo. Ug dili magahisgut sa ngalan sa uban nga mga dios, ni ipadungog kini gikan sa imong baba."
+                            "text": "“Pamatia ang tanan kong gisulti kaninyo ug ayaw pag-ampo ngadto sa ubang mga diosdios o maghisgot bisan sa ilang ngalan."
                         },
                         {
                             "verse": 14,
-                            "text": "Makatolo sa usa ka tuig magafiesta ikaw alang kanako."
+                            "text": "“Paghimo ug kasaulogan katulo sa usa ka tuig aron pagpasidungog kanako. "
                         },
                         {
                             "verse": 15,
-                            "text": "Ang fiesta sa mga tinapay nga walay levadura pagabantayan mo: pito ka adlaw nga magakaon ka ug mga tinapay nga walay levadura, ingon sa akong gisugo kanimo, sa panahon nga tinudlo sulod sa bulan sa Abib, kay niini migula ka gikan sa Egipto; ug walay bisan kinsa nga mangatubang nga walay dala sa atubangan ko:"
+                            "text": "Tumana ninyo ang Kasaulogan sa Pan nga Walay Patubo. Pan nga walay patubo ang inyong kan-on sulod sa pito ka adlaw sa gitagal nga panahon sa bulan sa Abib kay sa maong bulan mibiya kamo sa Ehipto. Ang tanan nga moatubang kanako kinahanglan nga magdalag halad."
                         },
                         {
                             "verse": 16,
-                            "text": "Ug ang fiesta sa ani, ang mga inunahang bunga sa imong mga paghago, nga imong gipugas sa uma; ug ang fiesta sa paghipos sa abut sa katapusan sa tuig, kong ikaw magatigum sa imong kahago sa uma."
+                            "text": "“Himoa ninyo ang Kasaulogan sa Pagpangani pinaagi sa paghalad ninyo sa unang bunga sa inyong gitanom sa kaumahan. “Himoa ninyo ang Kasaulogan sa mga Balongbalong inigkatapos sa tuig sa dihang pupuon ninyo ang mga bunga sa inyong kaparasan ug kakahoyan. "
                         },
                         {
                             "verse": 17,
-                            "text": "Makatolo sa usa ka tuig mangatubang ang tanan mong lalake sa atubangan sa Ginoo nga si Jehova."
+                            "text": "Sa tulo ka higayon matag tuig, ang tanan ninyong mga lalaki moatubang kanako, ang inyong Ginoo nga Dios."
                         },
                         {
                             "verse": 18,
-                            "text": "Dili mo pag-ihalad nga adunay tinapay nga may levadura ang dugo sa akong halad, ni ibilin sa gabii hangtud sa pagkabuntag ang tambok sa giihaw sa akong fiesta."
+                            "text": "“Ayaw kamo paggamit ug pan nga may patubo sa dihang maghalad kamo kanakog mga mananap nga sunogon. Ayaw pagsalin ug tambok sa mananap hangtod sa buntag."
                         },
                         {
                             "verse": 19,
-                            "text": "Ang mga inunahan sa mga unang abut sa imong yuta dad-on mo sa balay ni Jehova nga imong Dios. Dili mo paglat-an ang nating kanding sa gatas sa inahan niini."
+                            "text": "“Dad-a ninyo sa balay sa Ginoo nga inyong Dios ang labing maayo sa unang ani gikan sa inyong kaumahan. “Ayaw ninyo lutoa ang nating karnero o nating kanding sa gatas sa inahan niini."
                         },
                         {
                             "verse": 20,
-                            "text": "Ania karon, ginasugo ko ang usa ka Manolonda sa atubangan mo, aron sa pagbantay kanimo sa dalan, ug sa pagdala kanimo ngadto sa dapit nga akong gitagana."
+                            "text": "“Paanhaon ko ang usa ka anghel aron mag-una ug manalipod kaninyo diha sa dalan ug magdala kaninyo ngadto sa dapit nga akong giandam."
                         },
                         {
                             "verse": 21,
-                            "text": "Magbantay kamo sa atubangan niya, ug magpatalinghug kamo sa iyang tingog; dili ninyo pagsuk-on siya; kay siya dili magapasaylo sa inyong paglapas: kay ang akong ngalan anaa kaniya."
+                            "text": "Pamati kamo kaniya ug tumana ang iyang isulti. Ayaw kamo pagsupak kaniya kay ako mao ang nagsugo kaniya ug dili niya pasayloon ang mosupak kaniya. "
                         },
                         {
                             "verse": 22,
-                            "text": "Apan kong sa pagkamatuod magapatalinghug ka sa iyang tingog, ug pagabuhaton mo ang tanan nga akong igaingon, nan ako mamahimong kaaway sa imong mga kaaway, ug magabatok ako sa imong mga kabatok."
+                            "text": "Apan kon mamati kamo kaniya ug buhaton ninyo ang akong isugo kaninyo, makigbatok ako sa mga nakigbatok kaninyo ug makig-atbang ako sa mga nakig-atbang kaninyo. "
                         },
                         {
                             "verse": 23,
-                            "text": "Kay ang akong Manolonda magalakaw sa unahan mo, ug pagapasudlon ka niya sa Amorehanon, ug sa Hetahanon, ug sa Persehanon, ug sa Canaanhon, ug sa Hebehanon, ug sa Jebusehanon, ug ako magalaglag kanila."
+                            "text": "Mag-una kaninyo ang akong anghel ug giyahan kamo niya ngadto sa yuta sa mga Amorihanon, Hitihanon, Perisihanon, Canaanhon, Hibihanon, Jebusihanon ug laglagon ko sila. "
                         },
                         {
                             "verse": 24,
-                            "text": "Dili ka magayukbo sa ilang mga dios, ni mag-alagad kanila, ni magbuhat ingon sa ginabuhat nila; kondili hinoon laglagon mo sila ngatanan, ug panugmokon mo gayud ang ilang mga haligi nga larawan."
+                            "text": "Ayaw kamo pagyukbo o pagsimba sa ilang mga diosdios ug ayaw ninyo sunda ang mga buhat niining mga tawhana. Laglaga ninyo sa hingpit ang ilang mga diosdios ug gub-a ang ilang sagradong mga haligi. "
                         },
                         {
                             "verse": 25,
-                            "text": "Ug manag-alagad kamo kang Jehova nga inyong Dios, ug siya magapanalangin sa imong tinapay, ug sa imong tubig; ug pagakuhaon ko ang sakit gikan sa taliwala mo."
+                            "text": "Simbaha ako ninyo nga inyong Dios ug hatagan ko kamog pagkaon ug tubig ug ayohon ko ang tanan ninyong mga sakit. "
                         },
                         {
                             "verse": 26,
-                            "text": "Walay bisan kinsa nga kakuhaan sa iyang anak, ni maapuli diha sa imong yuta; ug pagatumanon ko ang gidaghanon sa imong mga adlaw."
+                            "text": "Sa inyong nasod walay babaye nga makuhaan sa iyang gisabak ug ang tanan makabaton ug anak. Hatagan ko kamog taas nga kinabuhi."
                         },
                         {
                             "verse": 27,
-                            "text": "Igapadala ko ang akong kahadlok sa unahan mo, ug pagalisangon ko ang tanan nga katawohan nga imong pagaadtoan, ug pagahimoon ko nga ang tanan mong mga kaaway motalikod kanimo."
+                            "text": "“Himoon ko nga mangahadlok kanako ang mga tawo nga mosukol kaninyo. Libogon ko ang mga tawo nga makig-away kaninyo ug pasibugon ko ang tanan ninyong mga kaaway. "
                         },
                         {
                             "verse": 28,
-                            "text": "Ug magapadala ako ug tamboboan sa unahan mo nga magaabog sa Hebehanon, ug Canaanhon, ug sa Hetehanon gikan sa atubangan mo."
+                            "text": "Sa dili pa kamo moabot lisangon ko sila pinaagi sa mga putyokan ug abugon ko palayo kaninyo ang mga Hibihanon ug mga Canaanhon ug ang mga Hitihanon. "
                         },
                         {
                             "verse": 29,
-                            "text": "Dili ko sila papahawaon gikan sa atubangan mo sulod sa usa ka tuig; tingali ang yuta mahimo nga kamingawan ug modaghan ang mga mananap sa kapatagan batok kanimo."
+                            "text": "Dili ko sila abugon sulod lamang sa usa ka tuig aron dili kawad-ag tawo ang maong yuta ug mamiligro kamo tungod sa pagdaghan sa ihalas nga mga mananap."
                         },
                         {
                             "verse": 30,
-                            "text": "Sa hinayhinay pagaabugon ko sila gikan sa atubangan mo, hangtud nga magadaghan ka, ug magapanunod sa yuta."
+                            "text": "Abugon ko sila sa hinayhinay hangtod nga modaghan na kamo ug makapanag-iya sa yuta. "
                         },
                         {
                             "verse": 31,
-                            "text": "Ug igabutang ko ang imong utlanan gikan sa dagat nga Mapula hangtud sa dagat sa mga Filistehanon, ug gikan sa kamingawan hangtud sa suba sa Eufrates: kay igabutang ko sa imong mga kamot ang mga pumoluyo sa yuta, ug ikaw magapapahawa kanila gikan sa atubangan mo."
+                            "text": "Himoon ko nga ang utlanan sa inyong mga yuta moabot gikan sa Dagat nga Pula hangtod sa Dagat sa Mediteraneo ug gikan sa kamingawan hangtod sa Suba sa Eufrates. Hatagan ko kamog gahom sa pagbuntog sa mga molupyo sa maong yuta ug abugon ninyo sila."
                         },
                         {
                             "verse": 32,
-                            "text": "Dili ka magbuhat ug pakigsaad uban kanila, ni sa ilang mga dios."
+                            "text": "Ayaw kamo paghimog kasabotan uban kanila ug sa ilang mga diosdios. "
                         },
                         {
                             "verse": 33,
-                            "text": "Sa imong yuta dili sila magapuyo, tingali unya nga ikaw makasala batok kanako; kay kong magaalagad ka sa ilang mga dios: kini gayud mamahimong usa ka lit-ag alang kanimo."
+                            "text": "Ayaw sila papuy-a sa inyong nasod aron nga dili sila mag-angin kaninyo sa pagpakasala batok kanako. Malaglag gayod kamo kon mag-alagad kamo sa ilang mga diosdios.”"
                         }
                     ]
                 },
