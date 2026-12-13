@@ -658,7 +658,7 @@ const myBibleData = {
                             "text": "apan magbuhat akog kasabotan tali kanimo ug kanako. Sakay sa arka uban sa imong asawa ug mga anak ug sa ilang mga asawa. "
                         },
                         {
-                            "verse": 19-20,
+                            "verse": "19-20",
                             "text": "Pagdalag laki ug baye sa tanang matang sa mga mananap ug sa matag matang sa mga langgam aron dili sila mapuo. "
                         },
                         {
@@ -1718,7 +1718,7 @@ const myBibleData = {
                             "text": "Ang kalalakin-an ninyo ug sa umaabot ninyong kaliwatan kinahanglan nga magpatuli."
                         },
                         {
-                            "verse": 11-12,
+                            "verse": "11-12",
                             "text": "Sukad karon kinahanglan tulion ninyo ang matag lalaki kon siya walo na ka adlaw, lakip ang mga ulipon nga natawo sa inyong balay ug ang mga napalit ninyo gikan sa mga langyaw. Magmatuod kini nga adunay kasabotan tali kaninyo ug kanako. "
                         },
                         {
@@ -3713,7 +3713,7 @@ const myBibleData = {
                             "text": "Ang tanang bahandi nga gikuha sa Dios gikan sa among amahan amoa ug sa among mga anak. Busa buhata ang giingon sa Dios kanimo.”"
                         },
                         {
-                            "verse": 17-18,
+                            "verse": "17-18",
                             "text": "Busa nangandam si Jacob sa pagpauli ngadto sa iyang amahan nga nagpuyo sa yuta sa Canaan. Iyang gipakabayo sa mga kamelyo ang iyang mga anak ug mga asawa ug giabog niya ang tanan niyang kahayopan aron mag-una kaniya. Gidala usab niya ang tanan nga napanag-iya niya sa Mesopotamia. "
                         
                         },
@@ -3923,7 +3923,7 @@ const myBibleData = {
                             "text": "Human siya magpalabay sa gabii niadtong dapita, nagpili siyag gasa alang sa iyang igsoon nga si Esau. "
                         },
                         {
-                            "verse": 14-15,
+                            "verse": "14-15",
                             "text": "Kini ang iyang gigasa: 200 ka baye ug 20 ka laking kanding, 200 ka baye ug 20 ka laking karnero, 30 ka gatasan nga kamelyo lakip ang mga anak nila, 40 ka baye nga baka ug 10 ka toro ug 20 ka baye ug 10 ka laking asno."
                        
                         },
@@ -5628,7 +5628,7 @@ const myBibleData = {
                             "text": "Busa kon kining anak nga nahibilin kanako karon inyong dad-on ug may daotan nga mahitabo kaniya, mamatay gayod ako sa kaguol kay tigulang na man ako.’”"
                         },
                         {
-                            "verse": 30-31,
+                            "verse": "30-31",
                             "text": "Mipadayon si Juda, “Busa kon dili mahikuyog kanako ang bata inigbalik ko sa akong amahan, mamatay gayod siya kay gimahal man niya pag-ayo kining bataa. Kami unya ang makahatag sa among amahan ug kaguol nga makapatay kaniya kay tigulang na man siya. "
                        
                         },
@@ -6457,7 +6457,7 @@ const myBibleData = {
                             "text": "Mitubag sila, “Ang mga babayeng Hebreo dili sama sa mga babayeng Ehiptohanon. Dali kaayo silang manganak ug mahimugso na ang bata sa dili pa kami moabot.”"
                         },
                         {
-                            "verse": 20-21,
+                            "verse": "20-21",
                             "text": "Tungod kay ang mga mananabang mahadlokon man sa Dios, ang Dios naluoy kanila ug gihatagan silag mga anak. Ug ang mga Israelita nagpadayon sa pagsanay ug nahimong gamhanan."
                        
                         },
@@ -69707,7 +69707,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 9,
-                            "text": "Sa tawo nga maayog panabot, tin-aw kini;sa tawo nga daghag nahibaloan tataw kining tanan."
+                            "text": "Sa tawo nga maayog panabot, tin-aw kini; sa tawo nga daghag nahibaloan tataw kining tanan."
                         },
                         {
                             "verse": 10,
@@ -70034,127 +70034,127 @@ const myBibleData = {
                     "verses": [
                         {
                             "verse": 1,
-                            "text": "Gikasilagan sa Ginoo ang mga tawo nga naggamit ug dili hustong timbangan,apan malipay siya sa husto nga timbang."
+                            "text": "Gikasilagan sa Ginoo ang mga tawo nga naggamit ug dili hustong timbangan, apan malipay siya sa husto nga timbang."
                         },
                         {
                             "verse": 2,
-                            "text": "Maulawan gayod ang garboso.Mas maayo ang pagpaubos. "
+                            "text": "Maulawan gayod ang garboso. Mas maayo ang pagpaubos. "
                         },
                         {
                             "verse": 3,
-                            "text": "Dili gayod manlimbong ang maayong tawo.Ang pagpanglimbong mao ray molaglag niadtong dili kasaligan."
+                            "text": "Dili gayod manlimbong ang maayong tawo. Ang pagpanglimbong mao ray molaglag niadtong dili kasaligan."
                         },
                         {
                             "verse": 4,
-                            "text": "Dili magpulos kanimo ang bahandi sa adlaw nga ikaw hapit na mamatay,apan ang katarong magluwas kanimo gikan sa kamatayon. "
+                            "text": "Dili magpulos kanimo ang bahandi sa adlaw nga ikaw hapit na mamatay, apan ang katarong magluwas kanimo gikan sa kamatayon. "
                         },
                         {
                             "verse": 5,
-                            "text": "Ang pagkamatarong makahimo nga mas masayon sa kinabuhi sa maayong tawo,apan ang pagkadaotan sa tawo maoy hinungdan sa iyang kaugalingong pagkapukan. "
+                            "text": "Ang pagkamatarong makahimo nga mas masayon sa kinabuhi sa maayong tawo, apan ang pagkadaotan sa tawo maoy hinungdan sa iyang kaugalingong pagkapukan. "
                         },
                         {
                             "verse": 6,
-                            "text": "Ang pagkamatarong makaluwas sa tawo nga dili limbongan,apan ang tawo nga limbongan malit-ag sa iyang kaugalingong kadalo."
+                            "text": "Ang pagkamatarong makaluwas sa tawo nga dili limbongan, apan ang tawo nga limbongan malit-ag sa iyang kaugalingong kadalo."
                         },
                         {
                             "verse": 7,
-                            "text": "Inigkamatay sa tawong daotan,mamatay usab ang iyang paglaom;kawang lamang ang iyang mga pangandoy. "
+                            "text": "Inigkamatay sa tawong daotan, mamatay usab ang iyang paglaom; kawang lamang ang iyang mga pangandoy. "
                         },
                         {
                             "verse": 8,
-                            "text": "Ang tawong matarong mahilikay sa kasamokapan dili ang daotan."
+                            "text": "Ang tawong matarong mahilikay sa kasamok apan dili ang daotan."
                         },
                         {
                             "verse": 9,
-                            "text": "Ang gipanulti sa mga tawo nga wala moila sa Diosmakalaglag sa uban.Apan ang matarong maluwas tungod sa kahibalo. "
+                            "text": "Ang gipanulti sa mga tawo nga wala moila sa Dios makalaglag sa uban. Apan ang matarong maluwas tungod sa kahibalo. "
                         },
                         {
                             "verse": 10,
-                            "text": "Ikalipay sa tibuok siyudadang maayong kinabuhi sa mga tawong matarong,ug magmalipayon usab ang siyudad inig kamatay sa mga tawong daotan."
+                            "text": "Ikalipay sa tibuok siyudad ang maayong kinabuhi sa mga tawong matarong, ug magmalipayon usab ang siyudad inig kamatay sa mga tawong daotan."
                         },
                         {
                             "verse": 11,
-                            "text": "Mouswag ang usa ka siyudadkon may mga tawo nga matarong nga maghatag niini sa ilang panalangin. Apan daoton kini sa mga pulong sa mga tawong daotan."
+                            "text": "Mouswag ang usa ka siyudad kon may mga tawo nga matarong nga maghatag niini sa ilang panalangin. Apan daoton kini sa mga pulong sa mga tawong daotan."
                         },
                         {
                             "verse": 12,
-                            "text": "Ang buangbuang magtamay sa uban,apan ang tawo nga maalamon magpakahilom lamang. "
+                            "text": "Ang buangbuang magtamay sa uban, apan ang tawo nga maalamon magpakahilom lamang. "
                         },
                         {
                             "verse": 13,
-                            "text": "Walay tiglibak nga kapiyalag sikretoapan kasaligan ang tawong matarong. "
+                            "text": "Walay tiglibak nga kapiyalag sikreto, apan kasaligan ang tawong matarong. "
                         },
                         {
                             "verse": 14,
-                            "text": "Mahugno ang usa ka nasod kon walay maggiya niini.Makaayo sa siyudad ang daghang magtatambag. "
+                            "text": "Mahugno ang usa ka nasod kon walay maggiya niini. Makaayo sa siyudad ang daghang magtatambag. "
                         },
                         {
                             "verse": 15,
-                            "text": "Basolan mo unya kon mobarog kaalang sa utang sa usa ka langyaw.Mas makaayo kanimo kon dili mo kini buhaton. "
+                            "text": "Basolan mo unya kon mobarog kaalang sa utang sa usa ka langyaw. Mas makaayo kanimo kon dili mo kini buhaton. "
                         },
                         {
                             "verse": 16,
-                            "text": "Tahoron ang buotang babayeapan makapaulaw ang babayeng walay hinungdan.Dili makasapi ang tapolanapan madato ang makugihon. "
+                            "text": "Tahoron ang buotang babaye apan makapaulaw ang babayeng walay hinungdan. Dili makasapi ang tapolan apan madato ang makugihon. "
                         },
                         {
                             "verse": 17,
-                            "text": "Kon maluoy ka sa ubangikaluy-an mo usab ang imong kaugalingon.Kon mapalabilabihon ka,nagdaot ka lang sa imong kaugalingon."
+                            "text": "Kon maluoy ka sa ubang ikaluy-an mo usab ang imong kaugalingon. Kon mapalabilabihon ka, nagdaot ka lang sa imong kaugalingon."
                         },
                         {
                             "verse": 18,
-                            "text": "Sa pagkatinuod wala gayoy maani ang tawong daotan,apan kon buhaton mo ang matarong,may ganti ka gayod nga madawat."
+                            "text": "Sa pagkatinuod wala gayoy maani ang tawong daotan, apan kon buhaton mo ang matarong, may ganti ka gayod nga madawat."
                         },
                         {
                             "verse": 19,
-                            "text": "Mabuhi ang tawo nga may hugot nga tinguha sa pagbuhat sa matarong,apan mamatay ang magbuhat sa daotan. "
+                            "text": "Mabuhi ang tawo nga may hugot nga tinguha sa pagbuhat sa matarong, apan mamatay ang magbuhat sa daotan. "
                         },
                         {
                             "verse": 20,
-                            "text": "Nasilag ang Ginoo sa mga naghunahuna lag daotan,apan nalipay siya sa nagbuhat sa matarong." 
+                            "text": "Nasilag ang Ginoo sa mga naghunahuna lag daotan, apan nalipay siya sa nagbuhat sa matarong." 
                         },
                         {
                             "verse": 21,
-                            "text": "Makasalig ka nga silotan gayod ang mga tawong daotan,apan ang matarong luwason."
+                            "text": "Makasalig ka nga silotan gayod ang mga tawong daotan, apan ang matarong luwason."
                         },
                         {
                             "verse": 22,
-                            "text": "Ang kaanyag sa babaye nga walay maayong panghukomsama ra sa singsing nga bulawan diha sa ilong sa baboy."
+                            "text": "Ang kaanyag sa babaye nga walay maayong panghukom sama ra sa singsing nga bulawan diha sa ilong sa baboy."
                         },
                         {
                             "verse": 23,
-                            "text": "Ang tinguha sa tawong matarong mosangpot sa maayo,apan ang tinguha sa mga daotan mosangpot sa kalaglagan."
+                            "text": "Ang tinguha sa tawong matarong mosangpot sa maayo, apan ang tinguha sa mga daotan mosangpot sa kalaglagan."
                         },
                         {
                             "verse": 24,
-                            "text": "May mga tawo nga walay pugongpugong sa pagpanghatagapan nag-anam silag kadato.Adunay naghikaw sa angay unta niyang ihatagapan nag-anam hinuon siyag kakabos."
+                            "text": "May mga tawo nga walay pugongpugong sa pagpanghatag, apan nag-anam silag kadato. Adunay naghikaw sa angay unta niyang ihatag, apan nag-anam hinuon siyag kakabos."
                         },
                         {
                             "verse": 25,
-                            "text": "Pagmanggihatagon ug magmauswagon ka.Tabangi ang uban ug tabangan ka usab."
+                            "text": "Pagmanggihatagon ug magmauswagon ka. Tabangi ang uban ug tabangan ka usab."
                         },
                         {
                             "verse": 26,
-                            "text": "Balikason sa mga tawo ang nagtipig ug bugasapan daygon nila ang magbaligya niini. "
+                            "text": "Balikason sa mga tawo ang nagtipig ug bugas apan daygon nila ang magbaligya niini. "
                         },
                         {
                             "verse": 27,
-                            "text": "Kon maayo ang imong tuyo, tahoron ka,apan kon mangita kag kasamok, kini imong maaguman. "
+                            "text": "Kon maayo ang imong tuyo, tahoron ka, apan kon mangita kag kasamok, kini imong maaguman. "
                         },
                         {
                             "verse": 28,
-                            "text": "Molambo ang matarong sama sa lunhaw nga dahon,apan ang nagsalig sa ilang bahandi malaragsama sa mga dahon sa tingtugnaw. "
+                            "text": "Molambo ang matarong sama sa lunhaw nga dahon, apan ang nagsalig sa ilang bahandi malarag sama sa mga dahon sa tingtugnaw. "
                         },
                         {
                             "verse": 29,
-                            "text": "Ang tawo nga magdalag kasamok sa iyang panimalaymahimong walay nahot.Ang walay alamagkanunayng mahimong sulugoon sa maalamon."
+                            "text": "Ang tawo nga magdalag kasamok sa iyang panimalay mahimong walay nahot. Ang walay alamag kanunayng mahimong sulugoon sa maalamon."
                         },
                         {
                             "verse": 30,
-                            "text": "Naghatag ug kinabuhi ang pagkamatarong,apan ang kabangis magwagtang sa kinabuhi."
+                            "text": "Naghatag ug kinabuhi ang pagkamatarong, apan ang kabangis magwagtang sa kinabuhi."
                         },
                         {
                             "verse": 31,
-                            "text": "Kay gantihan man dinhi sa kalibotan ang mga maayong tawo,labaw na nga silotan ang mga daotan ug ang mga makasasala."
+                            "text": "Kay gantihan man dinhi sa kalibotan ang mga maayong tawo, labaw na nga silotan ang mga daotan ug ang mga makasasala."
                         }
                     ]
                 },
@@ -70163,115 +70163,115 @@ const myBibleData = {
                     "verses": [
                         {
                             "verse": 1,
-                            "text": "Ang tawo nga nagmahal sa kaalam buot nga pahibaloon siya kon masayop siya.Apan ang buangbuang masuko kon badlongon."
+                            "text": "Ang tawo nga nagmahal sa kaalam buot nga pahibaloon siya kon masayop siya. Apan ang buangbuang masuko kon badlongon."
                         },
                         {
                             "verse": 2,
-                            "text": "Kahimut-an sa Ginoo ang mga maayong tawo,apan hukman niya ang naglarawg daotan. "
+                            "text": "Kahimut-an sa Ginoo ang mga maayong tawo, apan hukman niya ang naglarawg daotan. "
                         },
                         {
                             "verse": 3,
-                            "text": "Ang tawo dili motunhay pinaagi sa pagkadaotan,apan ang migamot diha sa pagkamatarong dili gayod matarog."
+                            "text": "Ang tawo dili motunhay pinaagi sa pagkadaotan, apan ang migamot diha sa pagkamatarong dili gayod matarog."
                         },
                         {
                             "verse": 4,
-                            "text": "Garbo ug kalipay sa bana ang maayong asawa.Apan kon may buhat siya nga makaulaw sa iyang bana,sama ra nga giut-ot niya ang kabukogan sa iyang bana. "
+                            "text": "Garbo ug kalipay sa bana ang maayong asawa. Apan kon may buhat siya nga makaulaw sa iyang bana, sama ra nga giut-ot niya ang kabukogan sa iyang bana. "
                         },
                         {
                             "verse": 5,
-                            "text": "Ang tambag sa matarong makaayo kanimoapan ang mga daotan buot lamang molimbong kanimo. "
+                            "text": "Ang tambag sa matarong makaayo kanimo apan ang mga daotan buot lamang molimbong kanimo. "
                         },
                         {
                             "verse": 6,
-                            "text": "Makapatay ang mga pulong sa daotang tawo,apan ang mga pulong sa matarong makaluwas niadtong gihulga."
+                            "text": "Makapatay ang mga pulong sa daotang tawo, apan ang mga pulong sa matarong makaluwas niadtong gihulga."
                         },
                         {
                             "verse": 7,
-                            "text": "Mahiagom sa katalagman ang tawong daotanug wala siyay ikabiling kaliwat,apan mabuhi ang panimalay sa mga tawong matarong."
+                            "text": "Mahiagom sa katalagman ang tawong daotan ug wala siyay ikabiling kaliwat, apan mabuhi ang panimalay sa mga tawong matarong."
                         },
                         {
                             "verse": 8,
-                            "text": "Daygon ka kon ikaw maayog panghunahuna,apan kon hungog ka, tamayon ka nila. "
+                            "text": "Daygon ka kon ikaw maayog panghunahuna, apan kon hungog ka, tamayon ka nila. "
                         },
                         {
                             "verse": 9,
-                            "text": "Maayo pa ang kabos nga nagtrabaho aron mabuhikay sa nagpakaaron-ingnon nga dakong tawo apan nag-antos sa kagutom."
+                            "text": "Maayo pa ang kabos nga nagtrabaho aron mabuhi kay sa nagpakaaron-ingnon nga dakong tawo apan nag-antos sa kagutom."
                         },
                         {
                             "verse": 10,
-                            "text": " Amomahon sa maayong tawo ang iyang mga hayop,apan ang mga tawong daotan dili maluoy sa ilang mga hayop."
+                            "text": "Amomahon sa maayong tawo ang iyang mga hayop, apan ang mga tawong daotan dili maluoy sa ilang mga hayop."
                         },
                         {
                             "verse": 11,
-                            "text": "Naghinobra ang pagkaon sa kugihang mag-uuma.Apan usik kaayo ang panahon sa mga nagbuhat ug walay hinungdan."
+                            "text": "Naghinobra ang pagkaon sa kugihang mag-uuma. Apan usik kaayo ang panahon sa mga nagbuhat ug walay hinungdan."
                         },
                         {
                             "verse": 12,
-                            "text": "Ang tawo nga gustong magbuhat ug daotan mahiagom sa kadaotan,apan ang matarong magpabilin sa iyang maayong gibarogan."
+                            "text": "Ang tawo nga gustong magbuhat ug daotan mahiagom sa kadaotan, apan ang matarong magpabilin sa iyang maayong gibarogan."
                         },
                         {
                             "verse": 13,
-                            "text": "Ang tawong daotan malit-ag sa iyang kaugalingong mga pulong,apan ang matarong makalikay sa kasamok."
+                            "text": "Ang tawong daotan malit-ag sa iyang kaugalingong mga pulong, apan ang matarong makalikay sa kasamok."
                         },
                         {
                             "verse": 14,
-                            "text": "Ang ganti sa tawomag-agad sa iyang gipamulong ug gibuhat,ug maiya gayod ang angay kaniya."
+                            "text": "Ang ganti sa tawo mag-agad sa iyang gipamulong ug gibuhat, ug maiya gayod ang angay kaniya."
                         },
                         {
                             "verse": 15,
-                            "text": "Ang buangbuang nagtuo nga kanunay siyang husto,apan ang maalamon mamatig tambag. "
+                            "text": "Ang buangbuang nagtuo nga kanunay siyang husto, apan ang maalamon mamatig tambag. "
                         },
                         {
                             "verse": 16,
-                            "text": "Kon samukon ang buangbuang, iya kining ipahibalo dayon,apan ang tawong maalamon dili motagad sa insulto."
+                            "text": "Kon samukon ang buangbuang, iya kining ipahibalo dayon, apan ang tawong maalamon dili motagad sa insulto."
                         },
                         {
                             "verse": 17,
-                            "text": "Naghimo ka sa buhat nga matarong kon isulti mo ang matuod,apan ang pagpamakak dili makahatag ug hustisya."
+                            "text": "Naghimo ka sa buhat nga matarong kon isulti mo ang matuod, apan ang pagpamakak dili makahatag ug hustisya."
                         },
                         {
                             "verse": 18,
-                            "text": "Ang pagpatakag sulti makahimoglalom nga samad sama sa espada,apan ang mga pulong nga maalamonmakaalim sa mga samad. "
+                            "text": "Ang pagpatakag sulti makahimoglalom nga samad sama sa espada, apan ang mga pulong nga maalamon makaalim sa mga samad. "
                         },
                         {
                             "verse": 19,
-                            "text": "Walay pagkausab ang kamatuoran,apan dili molungtad ug dugay ang bakak. "
+                            "text": "Walay pagkausab ang kamatuoran, apan dili molungtad ug dugay ang bakak. "
                         },
                         {
                             "verse": 20,
-                            "text": "Pagpanglimbong lamang ang naa sa hunahuna sa naglaraw ug daotan,apan ang nagbuhat ug maayo makakaplag ug kalipay."
+                            "text": "Pagpanglimbong lamang ang naa sa hunahuna sa naglaraw ug daotan, apan ang nagbuhat ug maayo makakaplag ug kalipay."
                         },
                         {
                             "verse": 21,
-                            "text": "Walay daotan nga mahitabo sa tawong matarong,apan kasamok lamang ang maangkon sa tawong daotan. "
+                            "text": "Walay daotan nga mahitabo sa tawong matarong, apan kasamok lamang ang maangkon sa tawong daotan. "
                         },
                         {
                             "verse": 22,
-                            "text": "Gikasilagan sa Ginoo ang mga bakakon,apan gikahimut-an niya ang matinud-anon."
+                            "text": "Gikasilagan sa Ginoo ang mga bakakon, apan gikahimut-an niya ang matinud-anon."
                         },
                         {
                             "verse": 23,
-                            "text": "Dili magpasibantog sa iyang kaalam ang tawong maalamon,apan ang mga hungog magmantala sa ilang pagkawalay alamag."
+                            "text": "Dili magpasibantog sa iyang kaalam ang tawong maalamon, apan ang mga hungog magmantala sa ilang pagkawalay alamag."
                         },
                         {
                             "verse": 24,
-                            "text": "Ang pagkugi makahimong gamhanan sa tawo,apan ang katapol makahimo kaniyang ulipon."
+                            "text": "Ang pagkugi makahimong gamhanan sa tawo, apan ang katapol makahimo kaniyang ulipon."
                         },
                         {
                             "verse": 25,
-                            "text": "Ang kabalaka makapasubo,apan makalipay ang malumong pulong. "
+                            "text": "Ang kabalaka makapasubo, apan makalipay ang malumong pulong. "
                         },
                         {
                             "verse": 26,
-                            "text": "Ang matarong nga tawo maoy usa ka giya nga kanunayng nagbantay sa iyang higala,apan ang dalan sa mga daotan magpahisalaag kanila."
+                            "text": "Ang matarong nga tawo maoy usa ka giya nga kanunayng nagbantay sa iyang higala, apan ang dalan sa mga daotan magpahisalaag kanila."
                         },
                         {
                             "verse": 27,
-                            "text": "Dili gayod makab-ot sa tawong tapolan ang iyang gitinguha,apan masapian ang kugihan. "
+                            "text": "Dili gayod makab-ot sa tawong tapolan ang iyang gitinguha, apan masapian ang kugihan. "
                         },
                         {
                             "verse": 28,
-                            "text": "Ang pagkamatarong mao ang dalan paingon sa kinabuhi,apan ang pagkadaotan dalan paingon sa kamatayon."
+                            "text": "Ang pagkamatarong mao ang dalan paingon sa kinabuhi, apan ang pagkadaotan dalan paingon sa kamatayon."
                         }
                     ]
                 },
@@ -70280,19 +70280,19 @@ const myBibleData = {
                     "verses": [
                         {
                             "verse": 1,
-                            "text": "Ang maalamong anak mamati kon badlongon sa iyang amahan,apan ang hambugirodili gayod moangkon sa iyang sayop."
+                            "text": "Ang maalamong anak mamati kon badlongon sa iyang amahan, apan ang hambugiro dili gayod moangkon sa iyang sayop."
                         },
                         {
                             "verse": 2,
-                            "text": "Ang mga maayong tawo gantihan tungod sa ilang gisulti,apan ang mga malimbongon mangandoy ug kasamok. "
+                            "text": "Ang mga maayong tawo gantihan tungod sa ilang gisulti, apan ang mga malimbongon mangandoy ug kasamok. "
                         },
                         {
                             "verse": 3,
-                            "text": "Ang magmatngon sa iyang sinultihan magapanalipod sa iyang kinabuhi,ang magpataka lag sulti makadaot sa kaugalingon. "
+                            "text": "Ang magmatngon sa iyang sinultihan magapanalipod sa iyang kinabuhi, ang magpataka lag sulti makadaot sa kaugalingon. "
                         },
                         {
                             "verse": 4,
-                            "text": "Ang tawong tapolan mangandoy sa usa ka butangapan dili niya kini maangkon;ang kugihan makabatonsa tanan niyang gikinahanglan."
+                            "text": "Ang tawong tapolan mangandoy sa usa ka butang apan dili niya kini maangkon; ang kugihan makabaton sa tanan niyang gikinahanglan."
                         },
                         {
                             "verse": 5,
@@ -70320,7 +70320,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 11,
-                            "text": "Ang bahandi nga mabatonan mo sa sayon nga paagidali rang mahanaw. Apan modaghan kini kon nakuha mo kini sa inanay."
+                            "text": "Ang bahandi nga mabatonan mo sa sayon nga paagi dali rang mahanaw. Apan modaghan kini kon nakuha mo kini sa inanay."
                         },
                         {
                             "verse": 12,
@@ -70340,7 +70340,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 16,
-                            "text": "Hunahunaon una sa tawong but-an ang tanan nga iyang buhaton,apan ang tawong buangbuang magpasundayag sa iyang pagkawalay alamag."
+                            "text": "Hunahunaon una sa tawong but-an ang tanan nga iyang buhaton, apan ang tawong buangbuang magpasundayag sa iyang pagkawalay alamag."
                         },
                         {
                             "verse": 17,
@@ -70364,11 +70364,11 @@ const myBibleData = {
                         },
                         {
                             "verse": 22,
-                            "text": "Ang maayong tawo may bahanding ikabilin sa iyang mga apo,apan ang bahandi sa mga makasasala mapanag-iya sa mga matarong."
+                            "text": "Ang maayong tawo may bahanding ikabilin sa iyang mga apo, apan ang bahandi sa mga makasasala mapanag-iya sa mga matarong."
                         },
                         {
                             "verse": 23,
-                            "text": "Ang yuta nga wala matikad makahatag untag igong abot sa mga kabos,apan babagan sa mga daotan ang buot motikad niini. "
+                            "text": "Ang yuta nga wala matikad makahatag untag igong abot sa mga kabos, apan babagan sa mga daotan ang buot motikad niini. "
                         },
                         {
                             "verse": 24,
@@ -70473,11 +70473,11 @@ const myBibleData = {
                         },
                         {
                             "verse": 23,
-                            "text": "Pagbuhat ug maangkon mo ang hamugawayng kinabuhi,apan pagsigi lang ug tabi ug maalaot ka gayod"
+                            "text": "Pagbuhat ug maangkon mo ang hamugawayng kinabuhi, apan pagsigi lang ug tabi ug maalaot ka gayod"
                         },
                         {
                             "verse": 24,
-                            "text": "Ang mga maalamon gantihag bahandi,apan mailhan ang buangbuang tungod sa iyang binuang."
+                            "text": "Ang mga maalamon gantihag bahandi, apan mailhan ang buangbuang tungod sa iyang binuang."
                         },
                         {
                             "verse": 25,
@@ -70542,7 +70542,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 4,
-                            "text": "Ang malumong mga pulong naghatag ug kinabuhi,apan ang sakit nga sulti makapalong sa kadasig."
+                            "text": "Ang malumong mga pulong naghatag ug kinabuhi, apan ang sakit nga sulti makapalong sa kadasig."
                         },
                         {
                             "verse": 5,
@@ -70570,11 +70570,11 @@ const myBibleData = {
                         },
                         {
                             "verse": 11,
-                            "text": "Nasayran man gani sa Ginooang atua sa kalibotan sa mga patay, unsa pa kaha ang hunahuna sa tawo? "
+                            "text": "Nasayran man gani sa Ginoo ang atua sa kalibotan sa mga patay, unsa pa kaha ang hunahuna sa tawo? "
                         },
                         {
                             "verse": 12,
-                            "text": "Ang tawong mabugalbugalon dili buot sawayon,ug dili siya magpakitambag sa mga maalamon."
+                            "text": "Ang tawong mabugalbugalon dili buot sawayon, ug dili siya magpakitambag sa mga maalamon."
                         },
                         {
                             "verse": 13,
@@ -70598,7 +70598,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 18,
-                            "text": "Ang pagkadali rang masuko maoy makaingon sa panag-away,apan ang pailob maoy magdalag kalinaw."
+                            "text": "Ang pagkadali rang masuko maoy makaingon sa panag-away, apan ang pailob maoy magdalag kalinaw."
                         },
                         {
                             "verse": 19,
@@ -70622,19 +70622,19 @@ const myBibleData = {
                         },
                         {
                             "verse": 24,
-                            "text": "Ang maalamon mosubay sa dalan paingon sa kinabuhidili paingon sa kamatayon."
+                            "text": "Ang maalamon mosubay sa dalan paingon sa kinabuhi dili paingon sa kamatayon."
                         },
                         {
                             "verse": 25,
-                            "text": "Gun-obon sa Ginoo ang mga balay sa mga tawong garboso,apan panalipdan niya ang kabtangan sa biyuda."
+                            "text": "Gun-obon sa Ginoo ang mga balay sa mga tawong garboso, apan panalipdan niya ang kabtangan sa biyuda."
                         },
                         {
                             "verse": 26,
-                            "text": "Kasilagan sa Ginoo ang mga hunahuna sa mga daotan,apan ikalipay niya ang malumong pulong. "
+                            "text": "Kasilagan sa Ginoo ang mga hunahuna sa mga daotan, apan ikalipay niya ang malumong pulong. "
                         },
                         {
                             "verse": 27,
-                            "text": "Kon manlimbong ka sa imong pagpamatigayon,maangin sa kasamok ang imong banay.Ayaw pagdawat ug subornoaron dili ka mamatay pagdali."
+                            "text": "Kon manlimbong ka sa imong pagpamatigayon, maangin sa kasamok ang imong banay. Ayaw pagdawat ug suborno aron dili ka mamatay pagdali."
                         },
                         {
                             "verse": 28,
@@ -70642,7 +70642,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 29,
-                            "text": "Patalinghogan sa Ginoo ang pag-ampo sa matarong,apan dili niya tagdon ang mga daotan."
+                            "text": "Patalinghogan sa Ginoo ang pag-ampo sa matarong, apan dili niya tagdon ang mga daotan."
                         },
                         {
                             "verse": 30,
@@ -70654,7 +70654,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 32,
-                            "text": "Kon dili ka magpatudlo,gihikawan mo sa kaayohan ang imong kaugalingon.Apan kon magpatudlo ka,modugang ang imong kaalam."
+                            "text": "Kon dili ka magpatudlo, gihikawan mo sa kaayohan ang imong kaugalingon. Apan kon magpatudlo ka, modugang ang imong kaalam."
                         },
                         {
                             "verse": 33,
@@ -70667,7 +70667,7 @@ const myBibleData = {
                     "verses": [
                         {
                             "verse": 1,
-                            "text": "Ang tawo maghimog mga laraw,apan ang Ginoo maoy magbuot sa tanan."
+                            "text": "Ang tawo maghimog mga laraw, apan ang Ginoo maoy magbuot sa tanan."
                         },
                         {
                             "verse": 2,
@@ -70675,7 +70675,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 3,
-                            "text": "Itugyan sa Ginoo ang imong mga larawug molampos ka sa pagtuman niini."
+                            "text": "Itugyan sa Ginoo ang imong mga laraw ug molampos ka sa pagtuman niini."
                         },
                         {
                             "verse": 4,
@@ -70683,15 +70683,15 @@ const myBibleData = {
                         },
                         {
                             "verse": 5,
-                            "text": "Gikasilagan sa Ginoo ang garboso;ang maong tawo silotan gayod. "
+                            "text": "Gikasilagan sa Ginoo ang garboso; ang maong tawo silotan gayod. "
                         },
                         {
                             "verse": 6,
-                            "text": "Pinaagi sa dili mopakyas nga pagkamatinud-anon,ang sala pasayloon;kahadloki ug tahora ang Ginooug walay daotan nga mahitabo kanimo."
+                            "text": "Pinaagi sa dili mopakyas nga pagkamatinud-anon, ang sala pasayloon; kahadloki ug tahora ang Ginoo ug walay daotan nga mahitabo kanimo."
                         },
                         {
                             "verse": 7,
-                            "text": "Kon ang imong pagkinabuhi nakapahimuot sa Ginoo,bisan ang imong mga kaaway mahimo nimong higala."
+                            "text": "Kon ang imong pagkinabuhi nakapahimuot sa Ginoo, bisan ang imong mga kaaway mahimo nimong higala."
                         },
                         {
                             "verse": 8,
@@ -70699,7 +70699,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 9,
-                            "text": "Ikaw ang maglaraw,apan ang Ginoo maoy maggiya kanimo sa imong pagbuhat niini. "
+                            "text": "Ikaw ang maglaraw, apan ang Ginoo maoy maggiya kanimo sa imong pagbuhat niini. "
                         },
                         {
                             "verse": 10,
@@ -70707,11 +70707,11 @@ const myBibleData = {
                         },
                         {
                             "verse": 11,
-                            "text": "Gusto sa Ginoo ang husto nga timbangan ug sukdananug ang tanang pagbaligya mahisubay sa kaangayan."
+                            "text": "Gusto sa Ginoo ang husto nga timbangan ug sukdanan ug ang tanang pagbaligya mahisubay sa kaangayan."
                         },
                         {
                             "verse": 12,
-                            "text": "Ang mga hari dili makatugot sa buhat nga daotan,kay ang hustisya mao may maghatag ug kalig-on sa usa ka pamunoan."
+                            "text": "Ang mga hari dili makatugot sa buhat nga daotan, kay ang hustisya mao may maghatag ug kalig-on sa usa ka pamunoan."
                         },
                         {
                             "verse": 13,
@@ -70723,31 +70723,31 @@ const myBibleData = {
                         },
                         {
                             "verse": 15,
-                            "text": "Ang pag-uyon gikan sa hari,nahisama sa panganod nga nagdalag ulan sa tingpugasug naghatag kinig kinabuhi."
+                            "text": "Ang pag-uyon gikan sa hari, nahisama sa panganod nga nagdalag ulan sa tingpugas ug naghatag kinig kinabuhi."
                         },
                         {
                             "verse": 16,
-                            "text": "Mas maayo pa kaayong batonan ang kaalam ug kahibalokay sa plata ug bulawan."
+                            "text": "Mas maayo pa kaayong batonan ang kaalam ug kahibalo kay sa plata ug bulawan."
                         },
                         {
                             "verse": 17,
-                            "text": "Ang tawong but-an mosubay sa dalan nga layo sa daotan,busa pagmatngon sa imong padulnganaron dili mamiligro ang imong kinabuhi."
+                            "text": "Ang tawong but-an mosubay sa dalan nga layo sa daotan, busa pagmatngon sa imong padulngan aron dili mamiligro ang imong kinabuhi."
                         },
                         {
                             "verse": 18,
-                            "text": "Ang garbo mosangpot sa kalaglagan,ug ang pagka mapahitas-on ngadto sa pagkapukan. "
+                            "text": "Ang garbo mosangpot sa kalaglagan, ug ang pagka mapahitas-on ngadto sa pagkapukan. "
                         },
                         {
                             "verse": 19,
-                            "text": "Mas maayo pa nga magmapaubsanon uban sa mga kabos,kay sa pagpakig-ambit sa mga inagaw sa mga mapahitas-on. "
+                            "text": "Mas maayo pa nga magmapaubsanon uban sa mga kabos, kay sa pagpakig-ambit sa mga inagaw sa mga mapahitas-on. "
                         },
                         {
                             "verse": 20,
-                            "text": "Matngoni ang gitudlo kanimo ug magmalampuson ka;salig sa Ginoo ug magmalipayon ka."
+                            "text": "Matngoni ang gitudlo kanimo ug magmalampuson ka; salig sa Ginoo ug magmalipayon ka."
                         },
                         {
                             "verse": 21,
-                            "text": "Ang maalamon ug hingkod maila tungod sa iyang panabot;ang pinahiluna niyang pagpanultimagdugang sa iyang gahom sa pagdani sa mga tawo."
+                            "text": "Ang maalamon ug hingkod maila tungod sa iyang panabot; ang pinahiluna niyang pagpanulti magdugang sa iyang gahom sa pagdani sa mga tawo."
                         },
                         {
                             "verse": 22,
@@ -70759,19 +70759,19 @@ const myBibleData = {
                         },
                         {
                             "verse": 24,
-                            "text": "Ang malumong mga pulong sama sa dugos,tam-is ug makaayo sa panglawas."
+                            "text": "Ang malumong mga pulong sama sa dugos, tam-is ug makaayo sa panglawas."
                         },
                         {
                             "verse": 25,
-                            "text": "Usahay ang gituohan mo nga hustong dalanmosangko diay sa kamatayon."
+                            "text": "Usahay ang gituohan mo nga hustong dalan mosangko diay sa kamatayon."
                         },
                         {
                             "verse": 26,
-                            "text": "Tungod sa tinguha niya nga makakaon,ang mamumuo maghago pag-ayo. "
+                            "text": "Tungod sa tinguha niya nga makakaon, ang mamumuo maghago pag-ayo. "
                         },
                         {
                             "verse": 27,
-                            "text": "Ang tawong gusto sa daotanmaglaraw gayod niini,ug bisan ang iyang pagpanulti makadaot."
+                            "text": "Ang tawong gusto sa daotan maglaraw gayod niini, ug bisan ang iyang pagpanulti makadaot."
                         },
                         {
                             "verse": 28,
@@ -70783,7 +70783,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 30,
-                            "text": "Pagbantay sa mga tawo nga mongisi ug mokidhat kanimokay daotan silag laraw. "
+                            "text": "Pagbantay sa mga tawo nga mongisi ug mokidhat kanimo kay daotan silag laraw. "
                         },
                         {
                             "verse": 31,
@@ -70791,11 +70791,11 @@ const myBibleData = {
                         },
                         {
                             "verse": 32,
-                            "text": "Mas maayo ang mapailubon kay sa gamhanan.Mas maayo ang makapugong sa kaugalingon kay sa naghari sa siyudad."
+                            "text": "Mas maayo ang mapailubon kay sa gamhanan. Mas maayo ang makapugong sa kaugalingon kay sa naghari sa siyudad."
                         },
                         {
                             "verse": 33,
-                            "text": "Magripa ang mga tawoaron masayran nila ang kabubut-on sa Dios, apan ang Ginoo ray magbuot sa tubag."
+                            "text": "Magripa ang mga tawo aron masayran nila ang kabubut-on sa Dios, apan ang Ginoo ray magbuot sa tubag."
                         }
                     ]
                 },
@@ -70812,11 +70812,11 @@ const myBibleData = {
                         },
                         {
                             "verse": 3,
-                            "text": "Ang sulugoon nga maalamonmaoy magmando sa hungog nga anak sa iyang agalonug bahinan siya sa kabilin sa iyang agalon."
+                            "text": "Ang sulugoon nga maalamon maoy magmando sa hungog nga anak sa iyang agalon ug bahinan siya sa kabilin sa iyang agalon."
                         },
                         {
                             "verse": 4,
-                            "text": "Ang daotang tawo gusto nga mamati sa daotang mga sulti,ug ang bakakon gustong mamati ug bakak."
+                            "text": "Ang daotang tawo gusto nga mamati sa daotang mga sulti, ug ang bakakon gustong mamati ug bakak."
                         },
                         {
                             "verse": 5,
@@ -70852,7 +70852,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 13,
-                            "text": "Kon baslan mog daotan ang maayo,ang daotan dili gayod mobiya sa imong panimalay."
+                            "text": "Kon baslan mog daotan ang maayo, ang daotan dili gayod mobiya sa imong panimalay."
                         },
                         {
                             "verse": 14,
@@ -70884,7 +70884,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 21,
-                            "text": "Ang anak nga daotan ug binuhatanmaghatag lamang ug kaguol sa ginikanan."
+                            "text": "Ang anak nga daotan ug binuhatan maghatag lamang ug kaguol sa ginikanan."
                         },
                         {
                             "verse": 22,
@@ -70904,7 +70904,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 26,
-                            "text": "Dili makatarunganon ang pagpamulta sa dili sad-an; usa ka pagtuis sa hustisyaang pagsilot sa tawong matarong."
+                            "text": "Dili makatarunganon ang pagpamulta sa dili sad-an; usa ka pagtuis sa hustisya ang pagsilot sa tawong matarong."
                         },
                         {
                             "verse": 27,
@@ -70912,7 +70912,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 28,
-                            "text": "Bisan gani ang hungog mura mag maalamon ug maayog panabotkon siya maghilom hilom lamang."
+                            "text": "Bisan gani ang hungog mura mag maalamon ug maayog panabot kon siya maghilom hilom lamang."
                         }
                     ]
                 },
@@ -70925,7 +70925,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 2,
-                            "text": "Ang buangbuang dili magsapayan kon may masabtan ba siya o walabasta lang nga maka padayag siya sa iyang panghunahuna."
+                            "text": "Ang buangbuang dili magsapayan kon may masabtan ba siya o wala basta lang nga maka padayag siya sa iyang panghunahuna."
                         },
                         {
                             "verse": 3,
@@ -70989,7 +70989,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 18,
-                            "text": "Kon ang duha ka tawo nga gamhanan maoy magkaatbang sa hukmananang ripa makasulbad sa ilang panagbingkil."
+                            "text": "Kon ang duha ka tawo nga gamhanan maoy magkaatbang sa hukmanan ang ripa makasulbad sa ilang panagbingkil."
                         },
                         {
                             "verse": 19,
@@ -71009,7 +71009,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 23,
-                            "text": "Kon ang mosulti kabos, mogamit siya sa maikugong mga pulongapan ang dato hait ug sinultihan. "
+                            "text": "Kon ang mosulti kabos, mogamit siya sa maikugong mga pulong apan ang dato hait ug sinultihan. "
                         },
                         {
                             "verse": 24,
@@ -71086,7 +71086,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 17,
-                            "text": "Kon mohatag ka sa mga kabos sama ra nga nagpahulam ka sa Ginooug mobalos siya kanimo."
+                            "text": "Kon mohatag ka sa mga kabos sama ra nga nagpahulam ka sa Ginoo ug mobalos siya kanimo."
                         },
                         {
                             "verse": 18,
@@ -71179,7 +71179,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 10,
-                            "text": "Gikasilagan sa Ginooang dili hustong mga timbangan ug taksanan."
+                            "text": "Gikasilagan sa Ginoo ang dili hustong mga timbangan ug taksanan."
                         },
                         {
                             "verse": 11,
@@ -71211,7 +71211,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 18,
-                            "text": "Pangitag maayong tambag ug molampos ka;ayaw pangahas pag-adto sa gubat kon wala kay maayong plano. "
+                            "text": "Pangitag maayong tambag ug molampos ka; ayaw pangahas pag-adto sa gubat kon wala kay maayong plano. "
                         },
                         {
                             "verse": 19,
@@ -71231,7 +71231,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 23,
-                            "text": "Kasilagan sa Ginooang dili hustong mga timbangan ug mga taksanan."
+                            "text": "Kasilagan sa Ginoo ang dili hustong mga timbangan ug mga taksanan."
                         },
                         {
                             "verse": 24,
@@ -71239,7 +71239,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 25,
-                            "text": "Hunahunaa pag-ayo sa dili ka pa magsaad ug halad ngadto sa Dioskay tingalig magbasol ka unya."
+                            "text": "Hunahunaa pag-ayo sa dili ka pa magsaad ug halad ngadto sa Dios kay tingalig magbasol ka unya."
                         },
                         {
                             "verse": 26,
@@ -71280,7 +71280,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 4,
-                            "text": "Ang mga tawong daotan, sa ilang pagkamapahitas-on ug garbo gigamhan,ug kini kasal-anan. "
+                            "text": "Ang mga tawong daotan, sa ilang pagkamapahitas-on ug garbo gigamhan, ug kini kasal-anan. "
                         },
                         {
                             "verse": 5,
@@ -71304,7 +71304,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 10,
-                            "text": "Ang mga daotang tawo kanunayng nangandoy sa daotanug wala silay kaluoy bisan sa ilang silingan. "
+                            "text": "Ang mga daotang tawo kanunayng nangandoy sa daotan ug wala silay kaluoy bisan sa ilang silingan. "
                         },
                         {
                             "verse": 11,
@@ -71336,7 +71336,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 18,
-                            "text": "Ang mga tawong daotan maoy mahiagom sa pag-antosnga ila untang ipahamtang sa mga tawo nga matarong."
+                            "text": "Ang mga tawong daotan maoy mahiagom sa pag-antos nga ila untang ipahamtang sa mga tawo nga matarong."
                         },
                         {
                             "verse": 19,
@@ -71376,7 +71376,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 28,
-                            "text": "Dili katuohan ang pagsaksi sa tawong bakakon,apan ang isulti sa tawo nga naghunahuna pag-ayo sa angay niyang isulti tuohan gayod."
+                            "text": "Dili katuohan ang pagsaksi sa tawong bakakon, apan ang isulti sa tawo nga naghunahuna pag-ayo sa angay niyang isulti tuohan gayod."
                         },
                         {
                             "verse": 29,
@@ -71388,7 +71388,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 31,
-                            "text": "Makaandam kamo sa mga kabayo alang sa gubat,apan ang Ginoo maoy mohatag sa kadaogan."
+                            "text": "Makaandam kamo sa mga kabayo alang sa gubat, apan ang Ginoo maoy mohatag sa kadaogan."
                         }
                     ]
                 },
@@ -71397,7 +71397,7 @@ const myBibleData = {
                     "verses": [
                         {
                             "verse": 1,
-                            "text": "Kon papilion kamo sa maayong kadungganan ug sa daghang bahandi, pilia ang maayong kadungganan.Ang maayong kabubut-on mas bililhon pa kay sa salapi ug bulawan."
+                            "text": "Kon papilion kamo sa maayong kadungganan ug sa daghang bahandi, pilia ang maayong kadungganan. Ang maayong kabubut-on mas bililhon pa kay sa salapi ug bulawan."
                         },
                         {
                             "verse": 2,
@@ -71413,7 +71413,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 5,
-                            "text": "Kon gimahal mo ang imong kinabuhi,palayo sa mga lit-ag nga maoy mobitik sa mga daotan."
+                            "text": "Kon gimahal mo ang imong kinabuhi, palayo sa mga lit-ag nga maoy mobitik sa mga daotan."
                         },
                         {
                             "verse": 6,
@@ -71457,7 +71457,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 16,
-                            "text": "Kon mohatag kag gasa ngadto sa mga dato o modaugdaog sa mga kabos aron ka madato,mapobre ka hinuon."
+                            "text": "Kon mohatag kag gasa ngadto sa mga dato o modaugdaog sa mga kabos aron ka madato, mapobre ka hinuon."
                         },
                         {
                             "verse": 17,
@@ -71634,7 +71634,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 30,
-                            "text": " Namula pag-ayo ang iyang mga mata ug may mga samad siya nga mahimo untang kalikayan."
+                            "text": "Namula pag-ayo ang iyang mga mata ug may mga samad siya nga mahimo untang kalikayan."
                         },
                         {
                             "verse": 31,
@@ -71929,7 +71929,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 3,
-                            "text": "Kinahanglan latigohon ang kabayo,bukadohan ang asno,ug hampakon ang buangbuang."
+                            "text": "Kinahanglan latigohon ang kabayo, bukadohan ang asno, ug hampakon ang buangbuang."
                         },
                         {
                             "verse": 4,
@@ -71953,7 +71953,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 9,
-                            "text": "Ang usa ka buangbuangnga mosulti sa panultihon sa mga maalamon sama sa usa ka hubog nga nag-ibot ug tunok nga diha sa iyang kamot."
+                            "text": "Ang usa ka buangbuang nga mosulti sa panultihon sa mga maalamon sama sa usa ka hubog nga nag-ibot ug tunok nga diha sa iyang kamot."
                         },
                         {
                             "verse": 10,
@@ -71973,7 +71973,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 14,
-                            "text": "Ang tapolan nga nag ligidligid sa higdaanan  sama sa pultahan nga mag-abli-abli diha sa bisagra niini. "
+                            "text": "Ang tapolan nga nag ligidligid sa higdaanan sama sa pultahan nga mag-abli-abli diha sa bisagra niini. "
                         },
                         {
                             "verse": 15,
@@ -72001,11 +72001,11 @@ const myBibleData = {
                         },
                         {
                             "verse": 21,
-                            "text": "Ang uling maoy makahimog baga,ang sugnod maoy makapasiga sa kalayo ug ang mga samokan maoy makahaling sa panaglalis. "
+                            "text": "Ang uling maoy makahimog baga, ang sugnod maoy makapasiga sa kalayo ug ang mga samokan maoy makahaling sa panaglalis. "
                         },
                         {
                             "verse": 22,
-                            "text": "Lami kaayo ang libak!Gusto gayod kita nga molamoy niini! "
+                            "text": "Lami kaayo ang libak! Gusto gayod kita nga molamoy niini! "
                         },
                         {
                             "verse": 23,
@@ -72017,7 +72017,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 25,
-                            "text": "Nindot kining pamation,apan ayaw siya tuohi, kay ang iyang kasingkasing puno sa pagdumot."
+                            "text": "Nindot kining pamation, apan ayaw siya tuohi, kay ang iyang kasingkasing puno sa pagdumot."
                         },
                         {
                             "verse": 26,
@@ -72050,7 +72050,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 4,
-                            "text": "Ang kasuko bangis ug makadaot,apan gamay ra kini kaayo kon itandi sa pangabubho."
+                            "text": "Ang kasuko bangis ug makadaot, apan gamay ra kini kaayo kon itandi sa pangabubho."
                         },
                         {
                             "verse": 5,
@@ -72078,7 +72078,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 11,
-                            "text": "Anak, pagmaalamon ug magmalipayon ako;aduna akoy ikatubag kang bisan kinsa nga mosaway kanako. "
+                            "text": "Anak, pagmaalamon ug magmalipayon ako; aduna akoy ikatubag kang bisan kinsa nga mosaway kanako. "
                         },
                         {
                             "verse": 12,
@@ -72102,11 +72102,11 @@ const myBibleData = {
                         },
                         {
                             "verse": 17,
-                            "text": "Ang tawo makakat-on gikan sa laing tawo,sama nga ang puthaw mahait pinaagi sa puthaw."
+                            "text": "Ang tawo makakat-on gikan sa laing tawo, sama nga ang puthaw mahait pinaagi sa puthaw."
                         },
                         {
                             "verse": 18,
-                            "text": "Atimana ang igera ug makakaon ka sa mga bunga niini.Atimana ang imong agalon ug pasidunggan ka niya."
+                            "text": "Atimana ang igera ug makakaon ka sa mga bunga niini. Atimana ang imong agalon ug pasidunggan ka niya."
                         },
                         {
                             "verse": 19,
@@ -72118,7 +72118,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 21,
-                            "text": "Ang bulawan ug plata sulayan pinaagi sa kalayo,ug ang usa ka tawo pinaagi sa pagdayeg."
+                            "text": "Ang bulawan ug plata sulayan pinaagi sa kalayo, ug ang usa ka tawo pinaagi sa pagdayeg."
                         },
                         {
                             "verse": 22,
@@ -72183,7 +72183,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 9,
-                            "text": "Kon dili mo tumanon ang balaod,bisan gani ang imong mga pag-ampo kasilagan sa Dios. "
+                            "text": "Kon dili mo tumanon ang balaod, bisan gani ang imong mga pag-ampo kasilagan sa Dios. "
                         },
                         {
                             "verse": 10,
@@ -72247,7 +72247,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 25,
-                            "text": "Ang pagkahakog naghaling lamag kasamok,apan ang nagsalig sa Ginoo mouswag. "
+                            "text": "Ang pagkahakog naghaling lamag kasamok, apan ang nagsalig sa Ginoo mouswag. "
                         },
                         {
                             "verse": 26,
@@ -72272,15 +72272,15 @@ const myBibleData = {
                         },
                         {
                             "verse": 2,
-                            "text": "Kon matarong ang nangulo,magmalipayon ang mga tawo.Apan kon daotan ang namunoan,mag-antos ang katawhan. "
+                            "text": "Kon matarong ang nangulo, magmalipayon ang mga tawo. Apan kon daotan ang namunoan, mag-antos ang katawhan. "
                         },
                         {
                             "verse": 3,
-                            "text": "Kon gimahal mo ang kaalam,ika pasigarbo ka sa imong amahan. Apan pag-usik-usik lamang ang pagpakig-uban sa mga babayeng nagbaligya sa iyang dungog. "
+                            "text": "Kon gimahal mo ang kaalam, ika pasigarbo ka sa imong amahan. Apan pag-usik-usik lamang ang pagpakig-uban sa mga babayeng nagbaligya sa iyang dungog. "
                         },
                         {
                             "verse": 4,
-                            "text": "Kon ang hari nagmahal sa hustisya, malig-on ang nasod,apan kon pakisapi siya, maalaot ang iyang nasod. "
+                            "text": "Kon ang hari nagmahal sa hustisya, malig-on ang nasod, apan kon pakisapi siya, maalaot ang iyang nasod. "
                         },
                         {
                             "verse": 5,
@@ -72328,7 +72328,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 16,
-                            "text": "Kon tawong daotan ang anaa sa gahom,modagsang ang pagpakasala,apan ang mga matarong makasaksi sa ilang pagkapukan."
+                            "text": "Kon tawong daotan ang anaa sa gahom, modagsang ang pagpakasala, apan ang mga matarong makasaksi sa ilang pagkapukan."
                         },
                         {
                             "verse": 17,
@@ -72368,11 +72368,11 @@ const myBibleData = {
                         },
                         {
                             "verse": 26,
-                            "text": "Ang tanan buot mopahimuot sa pangulo,apan sa Ginoo ka lamang makaangkon sa hustisya."
+                            "text": "Ang tanan buot mopahimuot sa pangulo, apan sa Ginoo ka lamang makaangkon sa hustisya."
                         },
                         {
                             "verse": 27,
-                            "text": "Ang matarong nagdumot sa mga daotan,ug ang mga daotan nagdumot usab sa mga matarong."
+                            "text": "Ang matarong nagdumot sa mga daotan, ug ang mga daotan nagdumot usab sa mga matarong."
                         }
                     ]
                 },
@@ -72441,7 +72441,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 16,
-                            "text": "ang kalibotan sa mga patay,ang babayeng walay anak,ang nagmalang yuta nga nagkinahanglag ulan ug ang kalayong nagdilaab. "
+                            "text": "ang kalibotan sa mga patay, ang babayeng walay anak, ang nagmalang yuta nga nagkinahanglag ulan ug ang kalayong nagdilaab. "
                         },
                         {
                             "verse": 17,
@@ -72453,7 +72453,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 19,
-                            "text": " ang agila nga naglupad, ang bitin nga anaa sa bato, ang barko nga naglawig sa dagat, ug ang babaye ug lalaking naghigugmaay."
+                            "text": "ang agila nga naglupad, ang bitin nga anaa sa bato, ang barko nga naglawig sa dagat, ug ang babaye ug lalaking naghigugmaay."
                         },
                         {
                             "verse": 20,
@@ -72469,7 +72469,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 23,
-                            "text": "ang pagkaminyo sa babayeng gidumtan,ug ang sulugoong babaye nga mopuli sa lugar sa agalon niyang babaye."
+                            "text": "ang pagkaminyo sa babayeng gidumtan, ug ang sulugoong babaye nga mopuli sa lugar sa agalon niyang babaye."
                         },
                         {
                             "verse": 24,
@@ -72501,7 +72501,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 31,
-                            "text": "ang kanding ug ang sunoy nga naglakaw,ug ang hari sa atubangan sa katawhan."
+                            "text": "ang kanding ug ang sunoy nga naglakaw, ug ang hari sa atubangan sa katawhan."
                         },
                         {
                             "verse": 32,
@@ -72530,7 +72530,7 @@ const myBibleData = {
                         },
                         {
                             "verse": 4,
-                            "text": " Lemuel, matngoni kini: Ang mga hari o mga pangulo angay nga maglikay sa bino. "
+                            "text": "Lemuel, matngoni kini: Ang mga hari o mga pangulo angay nga maglikay sa bino. "
                         },
                         {
                             "verse": 5,
@@ -118148,7 +118148,7 @@ const myBibleData = {
                             "text": "Dugang pa niini, gisamkon ni Rebecca ang kaluha nilang anak ni Isaac nga atong amahan."
                         },
                         {
-                            "verse": 11-12,
+                            "verse": "11-12",
                             "text": "Sa wala pa gani mahimugso ang mga bata giingnan na sa Dios si Rebecca, “Mag-alagad sa manghod ang magulang.” Niining panahona wala pa makabuhat ang mga bata ug bisan unsang maayo o daotan nga angay kapasikaran sa pagpili. Apan tumanon sa Dios ang iyang katuyoan sa pagpili, dili pinasikad sa buhat kondili pinaagi sa iyang pagtawag."
                         
                         },
