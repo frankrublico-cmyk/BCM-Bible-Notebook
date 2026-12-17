@@ -2,14 +2,14 @@
 // cebuano_bible.js awtomatik nga mo-update (dili na kinahanglan usbon ang VERSION).
 // Usbon ra ang VERSION kung giusab nimo ang ver_*.js (KJV, NIV, ug uban pa).
 try { importScripts('verse-notes.js', 'lang-en.js'); } catch (e) {}   // mubo nga pasabot sa matag bersikulo (self.BCM_NOTES)
-const VERSION = 'v4';
+const VERSION = 'v5';
 const CORE = `bcm-core-${VERSION}`;      // gamay nga mga file, ma-update dayon
 const DATA = `bcm-data-${VERSION}`;      // dagko nga Bibliya (cache-first)
 const EXT  = 'bcm-ext-v1';               // fonts, pdf.js gikan sa CDN
 
 const CORE_FILES = ['./', 'index.html', 'manifest.webmanifest', 'verse-notes.js', 'lang-en.js', 'i18n.js', 'i18n-en.js', 'icon-192.png', 'icon-512.png',
   'icon-maskable-512.png', 'apple-touch-icon.png',
-  'icons/logo.png', 'icons/bible.png', 'icons/search.png', 'icons/notebook.png', 'icons/microphone.png', 'icons/pdf.png', 'icons/notification-bell.png', 'icons/amen-praying-hands.png', 'icons/dark-light-toggle.png', 'icons/settings.png', 'icons/home.png', 'icons/pencil.png', 'icons/trash-bin.png', 'icons/paperclip.png', 'icons/document.png', 'icons/note-add.png', 'icons/download-file.png', 'icons/upload-file.png', 'icons/cloud-upload.png', 'icons/music-note.png', 'icons/folder.png', 'icons/note-edit-pencil.png', 'icons/bible-check.png', 'icons/bulb-search.png', 'icons/sparkles.png'];
+  'icons/logo.png', 'icons/bible.png', 'icons/search.png', 'icons/notebook.png', 'icons/microphone.png', 'icons/pdf.png', 'icons/notification-bell.png', 'icons/amen-praying-hands.png', 'icons/dark-light-toggle.png', 'icons/settings.png', 'icons/home.png', 'icons/pencil.png', 'icons/trash-bin.png', 'icons/paperclip.png', 'icons/document.png', 'icons/note-add.png', 'icons/download-file.png', 'icons/upload-file.png', 'icons/cloud-upload.png', 'icons/music-note.png', 'icons/folder.png', 'icons/note-edit-pencil.png', 'icons/bible-check.png', 'icons/bulb-search.png', 'icons/sparkles.png', 'backgrounds/01_warm_parchment.jpg', 'backgrounds/02_midnight_plum_gold.jpg', 'backgrounds/03_sage_cream.jpg', 'backgrounds/04_deep_teal_light.jpg', 'backgrounds/05_soft_sand_gold.jpg'];
 const DATA_FILES = ['cebuano_bible.js'];
 const LAZY_DATA = /\/(ver_[a-z]+\.js|pptxgen\.bundle\.js)$/;
 const CEB = /\/cebuano_bible\.js$/;
