@@ -76,7 +76,7 @@
   function sync() {
     const v = $('#sV').value, b = +$('#sB').value, c = +$('#sC').value + 1;
     const ok = (v === 'ceb' && b >= 39) || v === 'kjv' || v === 'nlt';
-    const tg = v === 'tgl' || v === 'tab';
+    const tg = false; // gitangtang ang Tagalog text-to-speech
     box.style.display = (ok || tg || v === 'niv') ? '' : 'none';
     btn.style.display = ok ? '' : 'none';
     tts.style.display = tg ? '' : 'none';
