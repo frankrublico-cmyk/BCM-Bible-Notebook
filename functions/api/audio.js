@@ -22,7 +22,16 @@ export async function onRequestGet({ request, env }) {
   const key = env.BIBLE_BRAIN_KEY;
   if (!key) return out(500, { error: 'Wala pa gibutang ang BIBLE_BRAIN_KEY' });
   try {
-    if (q.has('list')) return out(200, { filesets: await filesets(key) });
+    if (q.has('list')) {
+      const lang = /^[a-z]{3}$/.test(q.get('list')) ? q.get('list') : 'ceb';
+      if (lang === 'ceb') return out(200, { filesets: await filesets(key) });
+      // Diagnostiko: unsa nga audio ang anaa sa usa ka pinulongan (pananglit ?list=eng)
+      const j = await dbp('/bibles?language_code=' + lang + '&limit=100', key);
+      const rows = (j.data || []).map(b => ({ bible: b.abbr + ' ' + (b.name || ''),
+        audio: Object.values(b.filesets || {}).flat().filter(f => /^audio/.test(f.type)).map(f => f.id + ' ' + f.size) }))
+        .filter(r => r.audio.length);
+      return out(200, { rows });
+    }
     const book = q.get('book') || '', chapter = q.get('chapter') || '';
     if (!/^[1-3A-Z]{3}$/.test(book) || !/^\d{1,3}$/.test(chapter)) return out(400, { error: 'Sayop nga libro o kapitulo' });
     let id = env.CEB_FILESET;
