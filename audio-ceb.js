@@ -11,6 +11,43 @@
   $('#vs').before(box);
   const btn = box.querySelector('button'), msg = box.querySelector('span'), au = box.querySelector('audio'), note = box.querySelector('div');
   let now = '';
+  // Basahon gamit ang voice sa device (Tagalog): tukma sa teksto nga gipakita
+  const tts = document.createElement('button');
+  tts.className = 'pri'; tts.textContent = '🔊 Basahon'; tts.style.display = 'none';
+  btn.after(tts);
+  let talking = false, token = 0;
+  function stop() {
+    token++; talking = false;
+    if ('speechSynthesis' in window) speechSynthesis.cancel();
+    tts.textContent = '🔊 Basahon'; mark(-1);
+  }
+  async function pickVoice() {
+    const find = () => speechSynthesis.getVoices().find(x => /^(fil|tl)/i.test(x.lang));
+    if (!speechSynthesis.getVoices().length) await new Promise(r => { speechSynthesis.onvoiceschanged = r; setTimeout(r, 1000); });
+    return find();
+  }
+  tts.onclick = async () => {
+    if (talking) return stop();
+    if (!('speechSynthesis' in window)) { msg.textContent = 'Walay voice niini nga browser.'; return; }
+    msg.textContent = '';
+    const voice = await pickVoice();
+    if (!voice) { msg.textContent = 'Walay Filipino nga voice niini nga device.'; return; }
+    const vs = [...document.querySelectorAll('#vs .v')], my = ++token;
+    talking = true; tts.textContent = '⏹ Hunonon';
+    let i = 0;
+    const next = () => {
+      if (my !== token) return;
+      if (i >= vs.length) return stop();
+      const el = vs[i].cloneNode(true);
+      el.querySelectorAll('sup').forEach(e => e.remove());
+      mark(i);
+      const u = new SpeechSynthesisUtterance(el.textContent.trim());
+      u.voice = voice; u.lang = voice.lang;
+      u.onend = u.onerror = () => { if (my === token) { i++; next(); } };
+      speechSynthesis.speak(u);
+    };
+    next();
+  };
 
   // Pagsunod sa teksto samtang nagplay (gibanabana base sa gitas-on sa matag bersikulo)
   let cur = -1, hold = 0;
@@ -38,14 +75,16 @@
 
   function sync() {
     const v = $('#sV').value, b = +$('#sB').value, c = +$('#sC').value + 1;
-    const ok = ((v === 'ceb' || v === 'tgl' || v === 'tab') && b >= 39) || v === 'kjv' || v === 'nlt';
-    box.style.display = (ok || v === 'niv') ? '' : 'none';
+    const ok = (v === 'ceb' && b >= 39) || v === 'kjv' || v === 'nlt';
+    const tg = v === 'tgl' || v === 'tab';
+    box.style.display = (ok || tg || v === 'niv') ? '' : 'none';
     btn.style.display = ok ? '' : 'none';
-    note.textContent = v === 'niv' ? 'Walay NIV audio sa Bible Brain. Gamita ang KJV o NLT kung gusto nimo paminawon.'
-      : 'Audio: ' + ({ ceb: 'Cebuano RPV', tgl: 'Tagalog Magandang Balita Biblia', tab: 'Tagalog Magandang Balita Biblia' }[v] || v.toUpperCase()) + ', Faith Comes By Hearing (Bible Brain). Mahimong lahi ang pulong sa teksto.';
-    const k = ok ? v + '.' + IDS[b] + '.' + c : '';
+    tts.style.display = tg ? '' : 'none';
+    note.textContent = tg ? 'Gibasa sa voice sa imong device ang mismong teksto. Dili kini tinuod nga tawo.' : v === 'niv' ? 'Walay NIV audio sa Bible Brain. Gamita ang KJV o NLT kung gusto nimo paminawon.'
+      : 'Audio: ' + ({ ceb: 'Cebuano RPV' }[v] || v.toUpperCase()) + ', Faith Comes By Hearing (Bible Brain). Mahimong lahi ang pulong sa teksto.';
+    const k = (ok || tg) ? v + '.' + IDS[b] + '.' + c : '';
     if (k === now) return;
-    now = k; mark(-1); au.pause(); au.removeAttribute('src'); au.load(); au.hidden = true; msg.textContent = '';
+    now = k; stop(); au.pause(); au.removeAttribute('src'); au.load(); au.hidden = true; msg.textContent = '';
   }
 
   btn.onclick = async () => {
