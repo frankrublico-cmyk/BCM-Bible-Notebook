@@ -1,6 +1,16 @@
 // Cloudflare Pages Function: /api/audio?book=MAT&chapter=1
 // Secret: BIBLE_BRAIN_KEY   (opsyonal: CEB_FILESET)
 const API = 'https://4.dbt.io/api';
+// Mga fileset para sa English (gikan sa ?list=eng); sulayan sunod-sunod hangtod naay mugana
+const TGL = { NT: ['TGLPBSN2DA', 'TGLPBSN1DA', 'TGLPBSN2DA-opus16', 'TGLPBSN1DA-opus16'] };
+const PREF = {
+  tgl: TGL, tab: TGL,
+  kjv: { NT: ['ENGKJVN2DA', 'ENGKJVN1DA', 'ENGKJVN2DA-opus16', 'ENGKJVN1DA-opus16'],
+         OT: ['ENGKJVO2DA', 'ENGKJVO1DA', 'ENGKJVO2DA-opus16', 'ENGKJVO1DA-opus16'] },
+  nlt: { NT: ['ENGNLTN2DA', 'ENGNLTN2DA-opus16'],
+         OT: ['ENGNLTO2DA', 'ENGNLTO2DA-opus16'] }
+};
+const NT = 'MAT MRK LUK JHN ACT ROM 1CO 2CO GAL EPH PHP COL 1TH 2TH 1TI 2TI TIT PHM HEB JAS 1PE 2PE 1JN 2JN 3JN JUD REV'.split(' ');
 const out = (status, body) => new Response(JSON.stringify(body), {
   status, headers: { 'Content-Type': 'application/json', 'Cache-Control': 'no-store' } });
 
@@ -34,15 +44,27 @@ export async function onRequestGet({ request, env }) {
     }
     const book = q.get('book') || '', chapter = q.get('chapter') || '';
     if (!/^[1-3A-Z]{3}$/.test(book) || !/^\d{1,3}$/.test(chapter)) return out(400, { error: 'Sayop nga libro o kapitulo' });
-    let id = env.CEB_FILESET;
-    if (!id) {
-      const ids = await filesets(key);
-      id = ids.find(x => /^CEBRPVN2/.test(x)) || ids.find(x => /^CEBRPV/.test(x)) || ids[0];
+    const ver = q.get('ver') || 'ceb';
+    let ids;
+    if (ver === 'ceb') {
+      let id = env.CEB_FILESET;
+      if (!id) {
+        const all = await filesets(key);
+        id = all.find(x => /^CEBRPVN2/.test(x)) || all.find(x => /^CEBRPV/.test(x)) || all[0];
+      }
+      ids = id ? [id] : [];
+    } else if (PREF[ver]) {
+      ids = PREF[ver][NT.includes(book) ? 'NT' : 'OT'];
+    } else return out(400, { error: 'Walay audio para niining bersyona' });
+    if (!ids.length) return out(404, { error: 'Walay audio para sa imong key' });
+    for (const id of ids) {
+      try {
+        const j = await dbp('/bibles/filesets/' + encodeURIComponent(id) + '/' + book + '/' + chapter, key);
+        const url = j.data && j.data[0] && j.data[0].path;
+        if (url) return out(200, { url, fileset: id });
+      } catch (e) { /* sunod nga fileset */ }
     }
-    if (!id) return out(404, { error: 'Walay Cebuano audio para sa imong key' });
-    const j = await dbp('/bibles/filesets/' + encodeURIComponent(id) + '/' + book + '/' + chapter, key);
-    const url = j.data && j.data[0] && j.data[0].path;
-    return url ? out(200, { url, fileset: id }) : out(404, { error: 'Walay audio niining kapituloha' });
+    return out(404, { error: 'Walay audio niining kapituloha' });
   } catch (e) {
     return out(502, { error: e.message });
   }
