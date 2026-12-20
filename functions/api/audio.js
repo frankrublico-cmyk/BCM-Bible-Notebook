@@ -2,9 +2,7 @@
 // Secret: BIBLE_BRAIN_KEY   (opsyonal: CEB_FILESET)
 const API = 'https://4.dbt.io/api';
 // Mga fileset para sa English (gikan sa ?list=eng); sulayan sunod-sunod hangtod naay mugana
-const TGL = { NT: ['TGLPBSN2DA', 'TGLPBSN1DA', 'TGLPBSN2DA-opus16', 'TGLPBSN1DA-opus16'] };
 const PREF = {
-  tgl: TGL, tab: TGL,
   kjv: { NT: ['ENGKJVN2DA', 'ENGKJVN1DA', 'ENGKJVN2DA-opus16', 'ENGKJVN1DA-opus16'],
          OT: ['ENGKJVO2DA', 'ENGKJVO1DA', 'ENGKJVO2DA-opus16', 'ENGKJVO1DA-opus16'] },
   nlt: { NT: ['ENGNLTN2DA', 'ENGNLTN2DA-opus16'],
@@ -34,12 +32,13 @@ export async function onRequestGet({ request, env }) {
   try {
     if (q.has('list')) {
       const lang = /^[a-z]{3}$/.test(q.get('list')) ? q.get('list') : 'ceb';
-      if (lang === 'ceb') return out(200, { filesets: await filesets(key) });
+      if (lang === 'ceb' && !q.has('all')) return out(200, { filesets: await filesets(key) });
       // Diagnostiko: unsa nga audio ang anaa sa usa ka pinulongan (pananglit ?list=eng)
       const j = await dbp('/bibles?language_code=' + lang + '&limit=100', key);
       const rows = (j.data || []).map(b => ({ bible: b.abbr + ' ' + (b.name || ''),
-        audio: Object.values(b.filesets || {}).flat().filter(f => /^audio/.test(f.type)).map(f => f.id + ' ' + f.size) }))
-        .filter(r => r.audio.length);
+        audio: Object.values(b.filesets || {}).flat().filter(f => /^audio/.test(f.type)).map(f => f.id + ' ' + f.size),
+        text: Object.values(b.filesets || {}).flat().filter(f => /^text/.test(f.type)).map(f => f.id + ' ' + f.size) }))
+        .filter(r => r.audio.length || r.text.length);
       return out(200, { rows });
     }
     const book = q.get('book') || '', chapter = q.get('chapter') || '';
@@ -61,7 +60,14 @@ export async function onRequestGet({ request, env }) {
       try {
         const j = await dbp('/bibles/filesets/' + encodeURIComponent(id) + '/' + book + '/' + chapter, key);
         const url = j.data && j.data[0] && j.data[0].path;
-        if (url) return out(200, { url, fileset: id });
+        if (url) {
+          let times = [];
+          try { // tinuod nga oras sa matag bersikulo (kung naa)
+            const t = await dbp('/timestamps/' + encodeURIComponent(id) + '/' + book + '/' + chapter, key);
+            times = (t.data || []).map(x => ({ verse_start: x.verse_start, timestamp: x.timestamp }));
+          } catch (e) { /* walay timing: banabana na lang */ }
+          return out(200, { url, fileset: id, times });
+        }
       } catch (e) { /* sunod nga fileset */ }
     }
     return out(404, { error: 'Walay audio niining kapituloha' });

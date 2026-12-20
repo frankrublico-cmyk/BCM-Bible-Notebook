@@ -15,6 +15,10 @@
     '<button style="border:0;border-radius:999px;padding:9px 14px;font:600 13px Outfit,sans-serif;color:#fff;background:rgba(255,255,255,.16);cursor:pointer">' + x + '</button>').join('');
   $('.vd').appendChild(bar);
   const [bShare, bSave, bTheme] = bar.children;
+  const pv = document.createElement('img'); // preview sa wallpaper sulod sa kard
+  pv.alt = 'Wallpaper sa bersikulo karon';
+  pv.style.cssText = 'display:none;margin:14px auto 0;width:min(46%,210px);border-radius:14px;box-shadow:0 6px 18px rgba(0,0,0,.4)';
+  $('.vd').insertBefore(pv, bar);
 
   function wrap(g, text, w) {
     const out = []; let line = '';
@@ -52,9 +56,15 @@
     return new Promise(r => c.toBlob(r, 'image/png'));
   }
 
+  let pt = 0;
+  const preview = () => { clearTimeout(pt); pt = setTimeout(async () => {
+    if (!$('#hVq').textContent.trim()) return;
+    const u = URL.createObjectURL(await draw()); if (pv.src) URL.revokeObjectURL(pv.src);
+    pv.src = u; pv.style.display = 'block';
+  }, 250); };
   const file = async () => new File([await draw()], 'bersikulo-karon.png', { type: 'image/png' });
 
-  bTheme.onclick = async () => { t = (t + 1) % TH.length; bTheme.textContent = '🎨 ' + TH[t][0]; };
+  bTheme.onclick = () => { t = (t + 1) % TH.length; bTheme.textContent = '🎨 ' + TH[t][0]; preview(); };
   bSave.onclick = async () => {
     const f = await file(), a = document.createElement('a');
     a.href = URL.createObjectURL(f); a.download = f.name; a.click();
@@ -67,4 +77,6 @@
     }
     bSave.onclick(); // kung dili suportado ang share, i-download na lang
   };
+  new MutationObserver(preview).observe($('#hVq'), { childList: true, characterData: true, subtree: true });
+  preview();
 })();
