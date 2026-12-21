@@ -384,13 +384,10 @@ body.actOn #rdNav{display:none}
 #home .fx{position:fixed;left:0;top:0;width:100%;height:100%;pointer-events:none}
 /* silaw sa adlaw nga molabang sa mga button */
 @media (prefers-reduced-motion:no-preference){
-#home #hLang,#home .hTh,#home .vd .vdB button{overflow:hidden}
-#home .vd .vdB button{position:relative}
-#home .cd::after,#home #hLang::after,#home .hTh::after,#home .vd .vdB button::after{content:"";position:absolute;inset:0;pointer-events:none;transform:translateX(-110%);background:linear-gradient(115deg,transparent 30%,rgba(255,196,70,.28) 42%,rgba(255,244,200,.95) 50%,rgba(255,196,70,.28) 58%,transparent 70%);animation:sunFlare 5s ease-in-out infinite}
+#home #hLang,#home .hTh{overflow:hidden}
+#home .cd::after,#home #hLang::after,#home .hTh::after{content:"";position:absolute;inset:0;pointer-events:none;transform:translateX(-110%);background:linear-gradient(115deg,transparent 30%,rgba(255,196,70,.12) 42%,rgba(255,236,180,.45) 50%,rgba(255,196,70,.12) 58%,transparent 70%);animation:sunFlare 5s ease-in-out infinite}
 #home .cd:nth-of-type(2n)::after{animation-delay:.5s}
 #home .cd:nth-of-type(3n)::after{animation-delay:1s}
-#home .vd .vdB button:nth-child(2)::after{animation-delay:1.3s}
-#home .vd .vdB button:nth-child(3)::after{animation-delay:1.6s}
 #home #hLang::after{animation-delay:2.2s}
 #home .hTh::after{animation-delay:2.6s}
 }
