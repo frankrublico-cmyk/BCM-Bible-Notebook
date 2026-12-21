@@ -53,7 +53,7 @@
 
   // ---- wallpaper sa kard ----
   const paint = () => {
-    card.style.background = 'linear-gradient(180deg,rgba(8,14,44,0) 0%,rgba(8,14,44,0) 40%,rgba(8,14,44,.26) 100%),url(votd/l' + (t + 1) + '.jpg) center/cover no-repeat';
+    card.style.background = 'linear-gradient(180deg,rgba(8,14,44,.30) 0%,rgba(8,14,44,.38) 50%,rgba(8,14,44,.52) 100%),url(votd/l' + (t + 1) + '.jpg) center/cover no-repeat';
   };
   const tg = document.createElement('button'); tg.className = 'vdT'; card.appendChild(tg);
   let hid = false; try { hid = localStorage.getItem('bcm-vd-hide') === '1'; } catch (e) {}

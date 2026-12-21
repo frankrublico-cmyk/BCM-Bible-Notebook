@@ -2,7 +2,7 @@
 // cebuano_bible.js awtomatik nga mo-update (dili na kinahanglan usbon ang VERSION).
 // Usbon ra ang VERSION kung giusab nimo ang ver_*.js (KJV, NIV, ug uban pa).
 try { importScripts('verse-notes.js', 'lang-en.js'); } catch (e) {}   // mubo nga pasabot sa matag bersikulo (self.BCM_NOTES)
-const VERSION = 'v12';
+const VERSION = 'v13';
 const CORE = `bcm-core-${VERSION}`;      // gamay nga mga file, ma-update dayon
 const DATA = `bcm-data-${VERSION}`;      // dagko nga Bibliya (cache-first)
 const EXT  = 'bcm-ext-v1';               // fonts, pdf.js gikan sa CDN
