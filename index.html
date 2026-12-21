@@ -382,6 +382,19 @@ body.actOn #rdNav{display:none}
 #home .hTh:focus-visible{outline:3px solid #ffb454;outline-offset:2px}
 #home .vd,#home.lt .vd{box-shadow:inset 0 0 0 999px rgba(16,12,48,.5),0 12px 36px rgba(0,0,0,.35)}
 #home .fx{position:fixed;left:0;top:0;width:100%;height:100%;pointer-events:none}
+/* silaw sa adlaw nga molabang sa mga button */
+@media (prefers-reduced-motion:no-preference){
+#home #hLang,#home .hTh,#home .vd .vdB button{overflow:hidden}
+#home .vd .vdB button{position:relative}
+#home .cd::after,#home #hLang::after,#home .hTh::after,#home .vd .vdB button::after{content:"";position:absolute;inset:0;pointer-events:none;transform:translateX(-110%);background:linear-gradient(115deg,transparent 30%,rgba(255,196,70,.28) 42%,rgba(255,244,200,.95) 50%,rgba(255,196,70,.28) 58%,transparent 70%);animation:sunFlare 5s ease-in-out infinite}
+#home .cd:nth-of-type(2n)::after{animation-delay:.5s}
+#home .cd:nth-of-type(3n)::after{animation-delay:1s}
+#home .vd .vdB button:nth-child(2)::after{animation-delay:1.3s}
+#home .vd .vdB button:nth-child(3)::after{animation-delay:1.6s}
+#home #hLang::after{animation-delay:2.2s}
+#home .hTh::after{animation-delay:2.6s}
+}
+@keyframes sunFlare{0%{transform:translateX(-110%)}22%,100%{transform:translateX(110%)}}
 </style>
 <div id="home"><div class="sky"></div><div class="hill"></div><div class="au"><i></i><i></i><i></i></div><div class="sp" id="hSp"></div><div class="w"><div class="hero"><img class="cr" src="icons/logo.png" alt="BCM"><div class="gr" id="hGr"></div><h2>BCM Notebook &amp; Bible</h2><div class="sb">Ang Pulong sa Dios, tapad nimo matag adlaw</div></div><div class="vd"><small>✦ Bersikulo karon</small><q id="hVq"></q><em id="hVr"></em><div class="vx" id="hVn" style="display:none"><div class="vxH"><img src="icons/bulb-search.png" alt=""><span>Pasabot</span></div><p id="hVx"></p></div></div><div class="gd"><button class="cd wide" data-h="bDev" style="--c:#ffb454;--c2:rgba(255,180,84,.45);--c3:#e0661f;animation-delay:0.15s"><div class="ic"><img src="icons/amen-praying-hands.png" alt=""></div><div><b>Devotional Karon</b><span id="hDvS">Basaha ang gisugo karong adlawa</span></div></button><button class="cd" data-h="read" style="--c:#7b8cff;--c2:rgba(123,140,255,.45);--c3:#4b3fd6;animation-delay:0.23s"><div class="ic"><img src="icons/bible.png" alt=""></div><div><b>Bibliya</b><span>Cebuano, Tagalog, KJV, NIV</span></div></button><button class="cd" data-h="find" style="--c:#2fd0c4;--c2:rgba(47,208,196,.45);--c3:#0f8f9a;animation-delay:0.31s"><div class="ic"><img src="icons/search.png" alt=""></div><div><b>Pangita</b><span>Pangitaa ang bersikulo</span></div></button><button class="cd" data-h="note" style="--c:#ff7ab6;--c2:rgba(255,122,182,.45);--c3:#b3326f;animation-delay:0.39s"><div class="ic"><img src="icons/notebook.png" alt=""></div><div><b>Notebook</b><span>Notes, letters, lyrics</span></div></button><button class="cd" data-h="aiSer" style="--c:#ffd670;--c2:rgba(255,214,112,.45);--c3:#c9871a;animation-delay:0.47s"><div class="ic"><img src="icons/microphone.png" alt=""></div><div><b>Biblical Sermon</b><span>Himoa ang sermon nga outline</span></div></button><button class="cd" data-h="nPdf" style="--c:#9be36b;--c2:rgba(155,227,107,.4);--c3:#3f9a2f;animation-delay:0.55s"><div class="ic"><img src="icons/pdf.png" alt=""></div><div><b>Mga PDF</b><span>I-upload ug tan-awa sa app</span></div></button><button class="cd" data-h="bell" style="--c:#c58bff;--c2:rgba(197,139,255,.45);--c3:#6d35c9;animation-delay:0.63s"><div class="ic"><img src="icons/notification-bell.png" alt=""></div><div><b>Pahinumdom</b><span>I-on ang notification matag adlaw</span></div></button></div><div class="ft">Breaking Chain Ministry</div></div></div>
 
