@@ -41,7 +41,7 @@
   const root = document.documentElement, mq = matchMedia('(prefers-color-scheme:dark)');
   const light = () => (root.dataset.theme ? root.dataset.theme === 'light' : !mq.matches);
   const th = document.createElement('button'); th.className = 'hTh'; th.setAttribute('aria-label', 'Light / Dark mode');
-  home.appendChild(th);
+  // wala na i-append ang daang bulan nga button; ang icon button sa index.html na ang gamiton
   const sync = () => { const l = light(); home.classList.toggle('lt', l); th.textContent = l ? '🌙' : '☀️'; };
   th.onclick = () => { const b = $('#bTh'); if (b) b.click(); setTimeout(sync, 50); };
   new MutationObserver(sync).observe(root, { attributes: true, attributeFilter: ['data-theme'] });
