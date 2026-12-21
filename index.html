@@ -1706,9 +1706,9 @@ function vodX(){try{const p=bcmDev(),en=!!(window.i18n&&i18n.lang()==='en');let 
  list.forEach(r=>{const [b,cv]=r.split(':'),[c,n]=cv.split('.').map(Number),a=document.createElement('button');a.type='button';a.textContent='📖 '+nm(+b)+' '+c+':'+n;
   a.onclick=e=>{e.stopPropagation();hide();setTimeout(()=>{q('nav button[data-t="read"]').click();bi=+b;ci=c-1;clearSel();chap();pkGoV(n-1,12);backBtn(true)},120)};w.appendChild(a)});
  if(list.length){const t=document.createElement('button');t.type='button';t.className='svT';
-  let off=false;try{off=localStorage.getItem('bcm-sv-hide')==='1'}catch(e){}
+  let off=true;try{off=localStorage.getItem('bcm-sv-show')!=='1'}catch(e){}
   const set=()=>{w.classList.toggle('off',off);t.textContent=off?'▸ Ipakita':'▾ Tagoa'};
-  t.onclick=e=>{e.stopPropagation();off=!off;set();try{localStorage.setItem('bcm-sv-hide',off?'1':'0')}catch(x){}};set();w.firstChild.after(t)}
+  t.onclick=e=>{e.stopPropagation();off=!off;set();try{localStorage.setItem('bcm-sv-show',off?'0':'1')}catch(x){}};set();w.firstChild.after(t)}
  q('#hVn').style.display=note||list.length?'':'none'}catch(e){console.warn(e)}}
 // Pinili nga supporting verses (1-4), gibulag og comma sa SUP
 function supList(b,c,v,s){return s?s.split(',').slice(0,4):[]}
@@ -1752,7 +1752,7 @@ window.addEventListener('bcm-lang',()=>{vod()});
 vod();show();
 })();</script>
 <script src="i18n-en.js?v=9"></script>
-<script src="i18n.js"></script><script src="audio-ceb.js"></script><script src="votd-wall.js?v=10"></script><script>
+<script src="i18n.js"></script><script src="audio-ceb.js"></script><script src="votd-wall.js?v=11"></script><script>
 (()=>{const H=document.querySelector('#home'),T=document.querySelector('#bTh'),m=matchMedia('(prefers-color-scheme:dark)'),r=document.documentElement;
 const b=document.createElement('button');b.type='button';b.id='hThm';b.className='hTh';b.innerHTML='<img src="icons/dark-light-toggle.png" alt="">';(H.querySelector('.w')||H).appendChild(b);let n=0;
 function sync(){const d=r.dataset.theme?r.dataset.theme==='dark':m.matches;H.classList.toggle('lt',!d);b.title=d?'Usba ngadto sa Light mode':'Usba ngadto sa Dark mode';b.setAttribute('aria-label',b.title)}

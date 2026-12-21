@@ -21,9 +21,9 @@
 #home.lt .hTh{background:rgba(255,255,255,.75);border-color:rgba(120,90,50,.3);color:#8a3b12}
 /* ===== Kard sa Bersikulo Karon (hulagway) ===== */
 #home .vd{padding:22px 24px 20px;overflow:hidden;color:#fff7e6;border:1px solid rgba(255,214,112,.65);box-shadow:0 12px 36px rgba(0,0,0,.32);backdrop-filter:none;-webkit-backdrop-filter:none;background-color:#1a2a5a}
-#home .vd::before{content:"\\201C";position:absolute;top:-14px;left:12px;font:700 150px/1 Georgia,serif;color:#fff;opacity:.14;pointer-events:none}
+#home .vd::before{content:none;display:none}
 #home .vd small{color:#ffe08a;text-shadow:0 1px 6px rgba(0,0,0,.7)}
-#home .vd q{font-size:1.16em;line-height:1.6;color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.7)}
+#home .vd q{font-size:1.16em;line-height:1.6;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.85),0 2px 12px rgba(0,0,0,.65)}
 #home .vd em{display:block;width:fit-content;margin:12px 0 0 auto;padding:4px 14px;border-radius:999px;color:#ffd670;background:rgba(0,0,0,.38);border:1px solid rgba(255,214,112,.75)}
 #home .vd .vx{border-top-color:rgba(255,255,255,.4)}
 #home .vd .vx p{color:#fff;opacity:1;text-shadow:0 1px 6px rgba(0,0,0,.75)}
@@ -34,9 +34,9 @@
 #home .vd .vdB button:active{transform:scale(.97)}
 #home .vd.cl .vdB{display:none!important}
 #home .vd .ani{position:absolute;inset:0;overflow:hidden;pointer-events:none;border-radius:inherit}
-#home .vd .ani i{position:absolute;width:6px;height:6px;border-radius:50%;background:#fbffb0;box-shadow:0 0 8px 3px rgba(220,255,90,.75),0 0 18px 7px rgba(255,220,90,.3);opacity:0;animation:aniFly 8s ease-in-out infinite,aniGlow 2.6s ease-in-out infinite}
-@keyframes aniFly{0%,100%{translate:0 0}25%{translate:18px -22px}50%{translate:-8px -38px}75%{translate:-22px -12px}}
-@keyframes aniGlow{0%,100%{opacity:.1}50%{opacity:.95}}
+#home .vd .ani i{position:absolute;width:2.5px;height:2.5px;border-radius:50%;background:#fff8c4;box-shadow:0 0 3px 1px rgba(255,240,150,.75);opacity:0;animation:aniFly 10s ease-in-out infinite,aniGlow 3.4s ease-in-out infinite}
+@keyframes aniFly{0%,100%{translate:0 0}25%{translate:8px -10px}50%{translate:-4px -18px}75%{translate:-10px -6px}}
+@keyframes aniGlow{0%,100%{opacity:0}50%{opacity:.8}}
 @media (prefers-reduced-motion:reduce){#home .vd .ani{display:none}}`;
   document.head.appendChild(st);
 
@@ -53,7 +53,7 @@
 
   // ---- wallpaper sa kard ----
   const paint = () => {
-    card.style.background = 'linear-gradient(180deg,rgba(8,14,44,.08),rgba(8,14,44,.42)),url(votd/l' + (t + 1) + '.jpg) center/cover no-repeat';
+    card.style.background = 'linear-gradient(180deg,rgba(8,14,44,0) 0%,rgba(8,14,44,0) 40%,rgba(8,14,44,.26) 100%),url(votd/l' + (t + 1) + '.jpg) center/cover no-repeat';
   };
   const tg = document.createElement('button'); tg.className = 'vdT'; card.appendChild(tg);
   let hid = false; try { hid = localStorage.getItem('bcm-vd-hide') === '1'; } catch (e) {}
@@ -62,7 +62,7 @@
   apply(); paint();
 
   const ani = document.createElement('div'); ani.className = 'ani'; ani.setAttribute('aria-hidden', 'true');
-  for (let i = 0; i < 18; i++) { const f = document.createElement('i'); f.style.cssText = 'left:' + (4 + Math.random() * 90) + '%;top:' + (10 + Math.random() * 85) + '%;animation-duration:' + (6 + Math.random() * 7) + 's,' + (2 + Math.random() * 2) + 's;animation-delay:-' + Math.random() * 8 + 's,-' + Math.random() * 3 + 's'; ani.appendChild(f); }
+  for (let i = 0; i < 7; i++) { const f = document.createElement('i'); f.style.cssText = 'left:' + (4 + Math.random() * 90) + '%;top:' + (10 + Math.random() * 85) + '%;animation-duration:' + (8 + Math.random() * 8) + 's,' + (3 + Math.random() * 3) + 's;animation-delay:-' + Math.random() * 8 + 's,-' + Math.random() * 3 + 's'; ani.appendChild(f); }
   card.appendChild(ani);
 
   const bar = document.createElement('div'); bar.className = 'vdB';
