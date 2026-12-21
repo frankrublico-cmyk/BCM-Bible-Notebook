@@ -32,9 +32,7 @@
 #home .vd .vdB{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:14px;position:relative;z-index:1}
 #home .vd .vdB button{border:1px solid rgba(255,214,112,.8);border-radius:999px;padding:9px 16px;font:600 13px Outfit,sans-serif;color:#fff;background:rgba(0,0,0,.4);cursor:pointer}
 #home .vd .vdB button:active{transform:scale(.97)}
-#home .vd.cl{padding:12px 18px}
-#home .vd.cl>:not(small):not(.vdT){display:none!important}
-#home .vd.cl small{margin:0}`;
+#home .vd.cl .vdB{display:none!important}`;
   document.head.appendChild(st);
 
   // ---- light / dark (sunod sa tema sa app) ----
