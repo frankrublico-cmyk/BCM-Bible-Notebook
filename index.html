@@ -1303,7 +1303,7 @@ function plan(d){
   return{n,ot:pick(OT,OA,off),pr:[PR,Math.min(d.getDate(),B[PR].c.length)-1],nt:pick(NT,NA,off),
     label:DAYS[d.getDay()]+', '+MON[d.getMonth()]+' '+d.getDate()+', '+d.getFullYear()}
 }
-const today=()=>plan(new Date());
+const today=()=>plan(new Date());window.bcmDev=today;
 const rows=p=>[['Lumang Tugon',p.ot],['Panultion (adlaw '+(p.pr[1]+1)+')',p.pr],['Bag-ong Tugon',p.nt]];
 function st(){const p=today();if(!S.dev||S.dev.n!==p.n||!Array.isArray(S.dev.r))S.dev={n:p.n,r:[0,0,0]};return S.dev}
 const cnt=()=>st().r.filter(Boolean).length;
@@ -1634,7 +1634,13 @@ const q=x=>document.querySelector(x),H=q('#home');
 const sp=q('#hSp');for(let i=0;i<26;i++){const b=document.createElement('b');b.style.cssText='left:'+Math.random()*100+'%;--dx:'+(Math.random()*80-40)+'px;animation-duration:'+(9+Math.random()*12)+'s;animation-delay:-'+Math.random()*14+'s';sp.appendChild(b)}
 const REF=[['Psalms',23,1],['John',3,16],['Philippians',4,13],['Isaiah',41,10],['Proverbs',3,5],['Jeremiah',29,11],['Romans',8,28],['Joshua',1,9],['Psalms',46,1],['Matthew',11,28],['Psalms',91,1],['Isaiah',40,31],['Romans',12,2],['Psalms',121,1]];
 const BN={Psalms:'Salmo',John:'Juan',Philippians:'Filipos',Isaiah:'Isaias',Proverbs:'Panultihon',Jeremiah:'Jeremias',Romans:'Roma',Joshua:'Josue',Matthew:'Mateo'};
-function vod(){try{const d=Math.floor((Date.now()-new Date().getTimezoneOffset()*6e4)/864e5),r=REF[d%REF.length],bk=myBibleData.books.find(b=>b.name===r[0]),v=bk.chapters.find(c=>c.chapter===r[1]).verses.find(v=>v.verse===r[2]);q('#hVq').textContent='“'+v.text.trim()+'”';const ref=(BN[r[0]]||r[0])+' '+r[1]+':'+r[2];q('#hVr').textContent='— '+ref;let x=(self.BCM_NOTES||{})[ref]||'';
+// Bersikulo karon: gikan sa tulo ka kapitulo sa Daily Devotional karong adlawa
+function devVerse(){const p=bcmDev(),N=self.BCM_NOTES||{};let best=null;
+ [p.nt,p.pr,p.ot].forEach(([b,c])=>B[b].c[c].forEach((t,i)=>{if(!t)return;const ref=B[b].n+' '+(c+1)+':'+(i+1),hit=(t.match(/Ginoo|Dios|Jesus|Cristo|gugma|salig|pagtuo|kaluwas|grasya|kalooy|kalinaw|paglaum|ayaw kahadlok|panalangin/gi)||[]).length,
+  score=(N[ref]?100:0)+Math.min(hit,3)*10+(t.length>=50&&t.length<=190?25:0)+(/[.!”"]$/.test(t)?8:0)-(/^(Ug |Unya|Apan |Kay |Busa|Ngani)/.test(t)?12:0);
+  if(!best||score>best.score)best={score,ref,t}}));
+ return best}
+function vod(){try{const v=devVerse(),ref=v.ref;q('#hVq').textContent='“'+v.t.replace(/^[“"]|[”"]$/g,'')+'”';q('#hVr').textContent='— '+ref;let x=(self.BCM_NOTES||{})[ref]||'';
   const er=self.BCM_EN_MAP&&BCM_EN_MAP[ref];if(window.i18n&&i18n.lang()==='en'&&er&&BCM_EN_V[er]){q('#hVq').textContent='“'+BCM_EN_V[er]+'”';q('#hVr').textContent='— '+er;x=(self.BCM_EN_NOTES||{})[er]||x}q('#hVx').textContent=x;q('#hVn').style.display=x?'':'none'}catch(e){q('.vd').style.display='none'}}
 function show(){const h=new Date().getHours();q('#hGr').textContent=h<12?'Maayong buntag':h<18?'Maayong hapon':'Maayong gabii';const dn=q('#bDev').classList.contains('dn');q('#hDvS').textContent=dn?'✔ Nahuman na karon. Salamat sa Ginoo!':'Basaha ang gisugo karong adlawa';H.style.display='';requestAnimationFrame(()=>H.classList.remove('out'));H.scrollTop=0}
 function hide(){H.classList.add('out');setTimeout(()=>{H.style.display='none'},450)}
