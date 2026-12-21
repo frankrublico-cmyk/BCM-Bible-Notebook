@@ -380,6 +380,8 @@ body.actOn #rdNav{display:none}
 #home .hTh{position:absolute;left:0;top:2px;z-index:3;width:42px;height:42px;padding:0;border:1px solid rgba(255,214,112,.55);border-radius:50%;background:rgba(255,255,255,.14);box-shadow:0 4px 14px rgba(0,0,0,.28);cursor:pointer;display:grid;place-items:center}
 #home .hTh img{width:34px;height:34px;border-radius:50%;transition:transform .5s}
 #home .hTh:focus-visible{outline:3px solid #ffb454;outline-offset:2px}
+#home .vd,#home.lt .vd{box-shadow:inset 0 0 0 999px rgba(16,12,48,.5),0 12px 36px rgba(0,0,0,.35)}
+#home .fx{position:fixed;left:0;top:0;width:100%;height:100%;pointer-events:none}
 </style>
 <div id="home"><div class="sky"></div><div class="hill"></div><div class="au"><i></i><i></i><i></i></div><div class="sp" id="hSp"></div><div class="w"><div class="hero"><img class="cr" src="icons/logo.png" alt="BCM"><div class="gr" id="hGr"></div><h2>BCM Notebook &amp; Bible</h2><div class="sb">Ang Pulong sa Dios, tapad nimo matag adlaw</div></div><div class="vd"><small>✦ Bersikulo karon</small><q id="hVq"></q><em id="hVr"></em><div class="vx" id="hVn" style="display:none"><div class="vxH"><img src="icons/bulb-search.png" alt=""><span>Pasabot</span></div><p id="hVx"></p></div></div><div class="gd"><button class="cd wide" data-h="bDev" style="--c:#ffb454;--c2:rgba(255,180,84,.45);--c3:#e0661f;animation-delay:0.15s"><div class="ic"><img src="icons/amen-praying-hands.png" alt=""></div><div><b>Devotional Karon</b><span id="hDvS">Basaha ang gisugo karong adlawa</span></div></button><button class="cd" data-h="read" style="--c:#7b8cff;--c2:rgba(123,140,255,.45);--c3:#4b3fd6;animation-delay:0.23s"><div class="ic"><img src="icons/bible.png" alt=""></div><div><b>Bibliya</b><span>Cebuano, Tagalog, KJV, NIV</span></div></button><button class="cd" data-h="find" style="--c:#2fd0c4;--c2:rgba(47,208,196,.45);--c3:#0f8f9a;animation-delay:0.31s"><div class="ic"><img src="icons/search.png" alt=""></div><div><b>Pangita</b><span>Pangitaa ang bersikulo</span></div></button><button class="cd" data-h="note" style="--c:#ff7ab6;--c2:rgba(255,122,182,.45);--c3:#b3326f;animation-delay:0.39s"><div class="ic"><img src="icons/notebook.png" alt=""></div><div><b>Notebook</b><span>Notes, letters, lyrics</span></div></button><button class="cd" data-h="aiSer" style="--c:#ffd670;--c2:rgba(255,214,112,.45);--c3:#c9871a;animation-delay:0.47s"><div class="ic"><img src="icons/microphone.png" alt=""></div><div><b>Biblical Sermon</b><span>Himoa ang sermon nga outline</span></div></button><button class="cd" data-h="nPdf" style="--c:#9be36b;--c2:rgba(155,227,107,.4);--c3:#3f9a2f;animation-delay:0.55s"><div class="ic"><img src="icons/pdf.png" alt=""></div><div><b>Mga PDF</b><span>I-upload ug tan-awa sa app</span></div></button><button class="cd" data-h="bell" style="--c:#c58bff;--c2:rgba(197,139,255,.45);--c3:#6d35c9;animation-delay:0.63s"><div class="ic"><img src="icons/notification-bell.png" alt=""></div><div><b>Pahinumdom</b><span>I-on ang notification matag adlaw</span></div></button></div><div class="ft">Breaking Chain Ministry</div></div></div>
 
@@ -1677,5 +1679,40 @@ const b=document.createElement('button');b.type='button';b.id='hThm';b.className
 function sync(){const d=r.dataset.theme?r.dataset.theme==='dark':m.matches;H.classList.toggle('lt',!d);b.title=d?'Usba ngadto sa Light mode':'Usba ngadto sa Dark mode';b.setAttribute('aria-label',b.title)}
 b.onclick=()=>{T.click();b.firstChild.style.transform='rotate('+(n+=360)+'deg)'};
 new MutationObserver(sync).observe(r,{attributes:true,attributeFilter:['data-theme']});m.addEventListener&&m.addEventListener('change',sync);sync()})();
+</script>
+<script id="homeFx">
+(()=>{const H=document.querySelector('#home'),sky=H&&H.querySelector('.sky');if(!sky||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+const c=document.createElement('canvas');c.className='fx';c.setAttribute('aria-hidden','true');sky.after(c);const g=c.getContext('2d');
+let W=0,H2=0,last=0;const R=Math.random;
+const glow=document.createElement('canvas');glow.width=glow.height=32;{const x=glow.getContext('2d'),q=x.createRadialGradient(16,16,0,16,16,16);q.addColorStop(0,'rgba(255,255,220,1)');q.addColorStop(.18,'rgba(255,232,110,.95)');q.addColorStop(.45,'rgba(220,255,90,.25)');q.addColorStop(1,'rgba(220,255,90,0)');x.fillStyle=q;x.fillRect(0,0,32,32)}
+const flies=Array.from({length:34},()=>({x:R(),y:.35+R()*.65,a:R()*7,s:8+R()*14,p:R()*7,v:.6+R()}));
+const doves=[[.1,.2,.75,55],[-.25,.12,.5,40],[-.55,.3,.38,32],[.6,.08,.3,26]].map(([x,y,k,v])=>({x,y,k,v,p:R()*7}));
+function wing(f,far){const s=Math.sin(f),t=Math.sin(f-.8);
+ const ex=2,ey=-30*s-4,tx=-30-6*Math.abs(t),ty=-66*t-6;
+ g.beginPath();g.moveTo(16,-5);g.quadraticCurveTo(14,ey-6,ex,ey);g.quadraticCurveTo(-10,ty-4,tx,ty);
+ const bx=-18,by=2,n=6;
+ for(let i=1;i<=n;i++){const u=i/n,x=tx+(bx-tx)*u,y=ty+(by-ty)*u+Math.sin(u*Math.PI)*13,pu=(i-.5)/n;
+  g.quadraticCurveTo(tx+(bx-tx)*pu-9*(1-u*.6),ty+(by-ty)*pu+Math.sin(pu*Math.PI)*13+5,x,y)}
+ g.closePath();const q=g.createLinearGradient(8,0,tx,ty);q.addColorStop(0,far?'#c9cfe6':'#fff');q.addColorStop(1,far?'#8f98bd':'#dfe5fa');g.fillStyle=q;g.fill();
+ g.strokeStyle='rgba(90,100,150,.28)';g.lineWidth=.8;g.beginPath();for(let i=1;i<5;i++){const u=i/5;g.moveTo(ex,ey*.8);g.lineTo(tx+(bx-tx)*u,ty+(by-ty)*u+Math.sin(u*Math.PI)*8)}g.stroke()}
+function dove(d){g.save();g.translate(d.x*W,d.y*H2+Math.sin(d.p*.5)*10*d.k);const k=d.k*Math.min(1,.55+W/1600);g.scale(k,k);g.rotate(-.08+Math.sin(d.p-1)*.04);g.translate(0,Math.sin(d.p)*4);
+ g.shadowColor='rgba(255,236,190,.8)';g.shadowBlur=9;
+ g.save();g.translate(7,-3);g.scale(.88,.88);wing(d.p+.25,true);g.restore();
+ g.fillStyle='#f6f8ff';g.beginPath();g.moveTo(-22,-1);g.quadraticCurveTo(-42,-4,-56,-9);g.quadraticCurveTo(-52,0,-57,9);g.quadraticCurveTo(-40,8,-20,8);g.quadraticCurveTo(8,18,26,3);g.quadraticCurveTo(30,-2,33,-4);g.quadraticCurveTo(42,-4,43,-9);g.quadraticCurveTo(40,-18,30,-15);g.quadraticCurveTo(22,-10,14,-8);g.quadraticCurveTo(-4,-9,-22,-1);g.fill();
+ g.shadowBlur=0;g.fillStyle='#e8a24a';g.beginPath();g.moveTo(42,-11);g.lineTo(50,-8);g.lineTo(42,-7);g.fill();
+ g.fillStyle='#1b1b2e';g.beginPath();g.arc(36,-11,1.4,0,7);g.fill();
+ wing(d.p,false);g.restore()}
+function frame(now){requestAnimationFrame(frame);
+ const dt=Math.min(.06,(now-last)/1000);if(now-last<32)return;last=now;
+ if(!c.offsetWidth)return;
+ const r=Math.min(1.5,devicePixelRatio||1);
+ if(W!==c.clientWidth||H2!==c.clientHeight){W=c.clientWidth;H2=c.clientHeight;c.width=W*r;c.height=H2*r}
+ g.setTransform(r,0,0,r,0,0);g.clearRect(0,0,W,H2);
+ const lt=H.classList.contains('lt');
+ for(const f of flies){f.p+=dt*f.v*2;f.a+=(R()-.5)*dt*5;f.x+=Math.cos(f.a)*dt*.015;f.y+=Math.sin(f.a)*dt*.012;f.x=(f.x+1)%1;if(f.y<.3||f.y>1)f.a=-f.a;
+  g.globalAlpha=(lt?.45:1)*Math.max(.05,Math.sin(f.p));g.drawImage(glow,f.x*W-f.s/2,f.y*H2-f.s/2,f.s,f.s)}
+ g.globalAlpha=1;
+ for(const d of doves){d.p+=dt*(6.5+d.k*2);d.x+=d.v*dt/W;if(d.x*W>W+90){d.x=-90/W-R()*.4;d.y=.07+R()*.3}dove(d)}}
+requestAnimationFrame(frame)})();
 </script>
 </body></html>
