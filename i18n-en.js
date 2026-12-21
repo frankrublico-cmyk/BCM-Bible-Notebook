@@ -2,6 +2,8 @@
 // Key = the Cebuano text exactly as it appears in the app. Value = English.
 // To fix or add a translation, just edit/add a line here. (Whitespace at the ends is ignored.)
 self.BCM_I18N = {
+"▸ Ipakita":"▸ Show","▾ Tagoa":"▾ Hide","📤 I-share":"📤 Share","⬇️ I-download":"⬇️ Download","🎨 Lain nga wallpaper":"🎨 Another wallpaper",
+"← Balik sa Verse of the Day":"← Back to Verse of the Day","Usba ngadto sa Light mode":"Switch to Light mode","Usba ngadto sa Dark mode":"Switch to Dark mode",
 // ---------- Home ----------
 "Maayong buntag":"Good morning","Maayong hapon":"Good afternoon","Maayong gabii":"Good evening",
 "Ang Pulong sa Dios, tapad nimo matag adlaw":"The Word of God, beside you every day",

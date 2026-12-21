@@ -380,7 +380,7 @@ body.actOn #rdNav{display:none}
 #home .hTh{position:absolute;left:0;top:2px;z-index:3;width:42px;height:42px;padding:0;border:1px solid rgba(255,214,112,.55);border-radius:50%;background:rgba(255,255,255,.14);box-shadow:0 4px 14px rgba(0,0,0,.28);cursor:pointer;display:grid;place-items:center}
 #home .hTh img{width:34px;height:34px;border-radius:50%;transition:transform .5s}
 #home .hTh:focus-visible{outline:3px solid #ffb454;outline-offset:2px}
-#home .vd,#home.lt .vd{box-shadow:inset 0 0 0 999px rgba(16,12,48,.5),0 12px 36px rgba(0,0,0,.35)}
+#home .vd,#home.lt .vd{box-shadow:0 12px 36px rgba(0,0,0,.35)}
 #home .fx{position:fixed;left:0;top:0;width:100%;height:100%;pointer-events:none}
 /* silaw sa adlaw nga molabang sa mga button */
 @media (prefers-reduced-motion:no-preference){
@@ -392,7 +392,10 @@ body.actOn #rdNav{display:none}
 #home .hTh::after{animation-delay:2.6s}
 }
 @keyframes sunFlare{0%{transform:translateX(-110%)}22%,100%{transform:translateX(110%)}}
-#home #hVs{display:inline-block;margin-top:10px;padding:6px 12px;border-radius:999px;border:1px solid rgba(255,214,112,.6);background:rgba(0,0,0,.25);color:#ffe08a;font:inherit;font-size:.9em;font-weight:700;text-decoration:underline;cursor:pointer}
+#home #hVsW{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+#home #hVsW span{flex-basis:100%;font-size:.8em;font-weight:700;color:#ffe08a;text-shadow:0 1px 6px #000}
+#home #hVsW button{padding:7px 12px;border-radius:999px;border:1px solid rgba(255,214,112,.7);background:rgba(0,0,0,.45);color:#ffe08a;font:inherit;font-size:.86em;font-weight:700;cursor:pointer}
+#bVod{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(env(safe-area-inset-bottom,0px) + 76px);z-index:40;white-space:nowrap;padding:12px 20px;border-radius:999px;border:1px solid #ffd670;background:#241a52;color:#ffe08a;font:700 14px Outfit,sans-serif;box-shadow:0 8px 24px rgba(0,0,0,.4);cursor:pointer}
 </style>
 <div id="home"><div class="sky"></div><div class="hill"></div><div class="au"><i></i><i></i><i></i></div><div class="sp" id="hSp"></div><div class="w"><div class="hero"><img class="cr" src="icons/logo.png" alt="BCM"><div class="gr" id="hGr"></div><h2>BCM Notebook &amp; Bible</h2><div class="sb">Ang Pulong sa Dios, tapad nimo matag adlaw</div></div><div class="vd"><small>✦ Bersikulo karon</small><q id="hVq"></q><em id="hVr"></em><div class="vx" id="hVn" style="display:none"><div class="vxH"><img src="icons/bulb-search.png" alt=""><span>Pasabot</span></div><p id="hVx"></p></div></div><div class="gd"><button class="cd wide" data-h="bDev" style="--c:#ffb454;--c2:rgba(255,180,84,.45);--c3:#e0661f;animation-delay:0.15s"><div class="ic"><img src="icons/amen-praying-hands.png" alt=""></div><div><b>Devotional Karon</b><span id="hDvS">Basaha ang gisugo karong adlawa</span></div></button><button class="cd" data-h="read" style="--c:#7b8cff;--c2:rgba(123,140,255,.45);--c3:#4b3fd6;animation-delay:0.23s"><div class="ic"><img src="icons/bible.png" alt=""></div><div><b>Bibliya</b><span>Cebuano, Tagalog, KJV, NIV</span></div></button><button class="cd" data-h="find" style="--c:#2fd0c4;--c2:rgba(47,208,196,.45);--c3:#0f8f9a;animation-delay:0.31s"><div class="ic"><img src="icons/search.png" alt=""></div><div><b>Pangita</b><span>Pangitaa ang bersikulo</span></div></button><button class="cd" data-h="note" style="--c:#ff7ab6;--c2:rgba(255,122,182,.45);--c3:#b3326f;animation-delay:0.39s"><div class="ic"><img src="icons/notebook.png" alt=""></div><div><b>Notebook</b><span>Notes, letters, lyrics</span></div></button><button class="cd" data-h="aiSer" style="--c:#ffd670;--c2:rgba(255,214,112,.45);--c3:#c9871a;animation-delay:0.47s"><div class="ic"><img src="icons/microphone.png" alt=""></div><div><b>Biblical Sermon</b><span>Himoa ang sermon nga outline</span></div></button><button class="cd" data-h="nPdf" style="--c:#9be36b;--c2:rgba(155,227,107,.4);--c3:#3f9a2f;animation-delay:0.55s"><div class="ic"><img src="icons/pdf.png" alt=""></div><div><b>Mga PDF</b><span>I-upload ug tan-awa sa app</span></div></button><button class="cd" data-h="bell" style="--c:#c58bff;--c2:rgba(197,139,255,.45);--c3:#6d35c9;animation-delay:0.63s"><div class="ic"><img src="icons/notification-bell.png" alt=""></div><div><b>Pahinumdom</b><span>I-on ang notification matag adlaw</span></div></button></div><div class="ft">Breaking Chain Ministry</div></div></div>
 
@@ -1695,12 +1698,30 @@ function vodX(){try{const p=bcmDev(),en=!!(window.i18n&&i18n.lang()==='en');let 
  if(!k)return;const key=k[0]+':'+k[1],v=KEY[k[0]+':'+(k[1]+1)],nm=b=>en?ENB[b]:B[b].n;
  if(en)loadVer('kjv').then(()=>{if(i18n.lang()!=='en')return;const t=LV.kjv[k[0]][k[1]][v-1];q('#hVq').textContent='“'+t+'”';q('#hVr').textContent='— '+ENB[k[0]]+' '+(k[1]+1)+':'+v}).catch(()=>{});
  const note=en?ENN[key]:q('#hVx').textContent,s=SUP[key];q('#hVx').textContent=note||'';
- let a=q('#hVs');if(!a){a=document.createElement('button');a.id='hVs';a.type='button';q('#hVx').after(a)}
- a.style.display=s?'':'none';
- if(s){const [b,r]=s.split(':'),[c,w]=r.split('.').map(Number);a.textContent='📖 '+(en?'Supporting verse: ':'Dugang basaha: ')+nm(+b)+' '+c+':'+w;
-  a.onclick=e=>{e.stopPropagation();hide();setTimeout(()=>{q('nav button[data-t="read"]').click();bi=+b;ci=c-1;clearSel();chap();pkGoV(w-1,12)},120)}}
- q('#hVn').style.display=note||s?'':'none'}catch(e){console.warn(e)}}
-function show(){const h=new Date().getHours();q('#hGr').textContent=h<12?'Maayong buntag':h<18?'Maayong hapon':'Maayong gabii';const dn=q('#bDev').classList.contains('dn');q('#hDvS').textContent=dn?'✔ Nahuman na karon. Salamat sa Ginoo!':'Basaha ang gisugo karong adlawa';H.style.display='';requestAnimationFrame(()=>H.classList.remove('out'));H.scrollTop=0}
+ let w=q('#hVsW');if(!w){w=document.createElement('div');w.id='hVsW';q('#hVx').after(w)}
+ const list=supList(k[0],k[1],v,s);w.textContent='';
+ if(list.length){const h=document.createElement('span');h.textContent=en?(list.length>1?'Supporting verses':'Supporting verse'):'Dugang basaha';w.appendChild(h)}
+ list.forEach(r=>{const [b,cv]=r.split(':'),[c,n]=cv.split('.').map(Number),a=document.createElement('button');a.type='button';a.textContent='📖 '+nm(+b)+' '+c+':'+n;
+  a.onclick=e=>{e.stopPropagation();hide();setTimeout(()=>{q('nav button[data-t="read"]').click();bi=+b;ci=c-1;clearSel();chap();pkGoV(n-1,12);backBtn(true)},120)};w.appendChild(a)});
+ q('#hVn').style.display=note||list.length?'':'none'}catch(e){console.warn(e)}}
+// 1 ngadto sa 4 ka supporting verse, depende sa adlaw. Ang SUP pwede butangan og daghan, gibulag og comma.
+const TEMA=[
+[/gugma|hinigugma|higugma/i,'45:13.4 61:4.7 42:13.34 44:5.8'],
+[/pagtuo|mituo|motuo|tumuo|salig/i,'57:11.1 44:10.17 19:3.5 46:5.7'],
+[/ampo|pangayo/i,'49:4.6 51:5.17 39:7.7 58:5.16'],
+[/kahadlok|kahadlok|mahadlok|kusog|lig-on/i,'22:41.10 5:1.9 54:1.7 18:46.1'],
+[/pasaylo|sala|kaluoy|grasya/i,'61:1.9 48:4.32 48:2.8 18:103.12'],
+[/paglaum|kalipay|paglipay|kalinaw/i,'44:15.13 23:29.11 49:4.4 42:14.27'],
+[/kaalam|maalam|pagtulon|kasingkasing/i,'58:1.5 19:2.6 19:4.23 18:90.12'],
+[/alagad|buhat|trabaho/i,'50:3.23 48:2.10 58:1.22 47:6.9'],
+[/./,'18:119.105 54:3.16 5:1.8 39:4.4']];
+function supList(b,c,v,s){const t=B[b].c[c][v-1]||'',self1=b+':'+(c+1)+'.'+v,own=s?s.split(','):[];
+ const n=Math.max(own.length,1+(b*3+c)%4),m=TEMA.find(x=>x[0].test(t))[1].split(' ');
+ return [...new Set(own.concat(m))].filter(r=>r!==self1).slice(0,Math.min(n,4))}
+function backBtn(on){let x=q('#bVod');if(!x){if(!on)return;x=document.createElement('button');x.id='bVod';x.type='button';x.textContent='← Balik sa Verse of the Day';x.onclick=show;document.body.appendChild(x);
+  document.querySelectorAll('nav button:not([data-t="read"])').forEach(n=>n.addEventListener('click',()=>backBtn(false)))}
+ x.style.display=on?'':'none'}
+function show(){backBtn(false);const h=new Date().getHours();q('#hGr').textContent=h<12?'Maayong buntag':h<18?'Maayong hapon':'Maayong gabii';const dn=q('#bDev').classList.contains('dn');q('#hDvS').textContent=dn?'✔ Nahuman na karon. Salamat sa Ginoo!':'Basaha ang gisugo karong adlawa';H.style.display='';requestAnimationFrame(()=>H.classList.remove('out'));H.scrollTop=0}
 function hide(){H.classList.add('out');setTimeout(()=>{H.style.display='none'},450)}
 H.querySelectorAll('[data-h]').forEach(b=>b.onclick=()=>{const k=b.dataset.h;hide();setTimeout(()=>{if(k==='read'||k==='find'||k==='note')q('nav button[data-t="'+k+'"]').click();else if(k==='bell')q('#bDev').click();else q('#'+k).click()},k==='bDev'||k==='bell'?120:200)});
 const hb=document.createElement('button');hb.id='bHome';hb.title='Home';hb.innerHTML='<img class="bi bl" src="icons/home.png" alt="">';hb.onclick=show;q('header').insertBefore(hb,q('#bTh'));
