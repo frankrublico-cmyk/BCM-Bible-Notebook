@@ -3,7 +3,7 @@
   const $ = s => document.querySelector(s);
   const home = $('#home'), card = $('.vd');
   if (!home || !card) return;
-  const N = 7;                                   // 7 landscape (kard) + 7 portrait (i-share)
+  const N = 3;                                   // 3 ra ka wallpaper (l1-l3 kard, p1-p3 i-share)
   let t = Math.floor((Date.now() - new Date().getTimezoneOffset() * 6e4) / 864e5) % N;
 
   const st = document.createElement('style');
